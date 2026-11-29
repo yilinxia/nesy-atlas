@@ -3274,5 +3274,59 @@
     "sourceUrl": "https://www.unlikely.ai/newsroom",
     "discovered": "2026-11-25",
     "status": "needs-review"
+  },
+  {
+    "company": "Lakmoos",
+    "title": "OCT 8, 2026 8 průzkumů, které si jako marketér uděláte ještě tento týden CZ",
+    "date": "2026-10-08",
+    "url": "https://lakmoos.com/blog/8-pr%C5%AFzkum%C5%AF-kter%C3%A9-si-jako-market%C3%A9r-ud%C4%9Bl%C3%A1te-je%C5%A1t%C4%9B-tento-t%C3%BDden",
+    "sourceUrl": "https://lakmoos.com/blog/",
+    "discovered": "2026-11-29",
+    "status": "needs-review"
+  },
+  {
+    "company": "Lakmoos",
+    "title": "OCT 8, 2026 Průzkum trhu v ChatGPT a Claude: syntetický panel přes MCP Lakmoos CZ",
+    "date": "2026-10-08",
+    "url": "https://lakmoos.com/blog/pr%C5%AFzkum-trhu-v-chatgpt-a-claude-syntetick%C3%BD-panel-p%C5%99es-mcp-lakmoos",
+    "sourceUrl": "https://lakmoos.com/blog/",
+    "discovered": "2026-11-29",
+    "status": "needs-review"
+  },
+  {
+    "company": "Lakmoos",
+    "title": "SEP 7, 2026 Esomar Congress 2026: Expertise in Metamorphosis EN",
+    "date": "2026-09-07",
+    "url": "https://lakmoos.com/blog/esomar-congress-2026",
+    "sourceUrl": "https://lakmoos.com/blog/",
+    "discovered": "2026-11-29",
+    "status": "needs-review"
+  },
+  {
+    "company": "Lakmoos",
+    "title": "APR 10, 2026 The 12× Problem: Why Teams Don’t Do Enough Research (And What Changes Now) EN",
+    "date": "2026-04-10",
+    "url": "https://lakmoos.com/blog/the-12%C3%97-problem-why-teams-don%E2%80%99t-do-enough-research-(and-what-changes-now)",
+    "sourceUrl": "https://lakmoos.com/blog/",
+    "discovered": "2026-11-29",
+    "status": "needs-review"
+  },
+  {
+    "company": "Lakmoos",
+    "title": "JUL 1, 2025 Jak poznat, že váš AI panel není výzkum, ale jen mluvka CZ",
+    "date": "2025-07-01",
+    "url": "https://lakmoos.com/blog/jak-poznat-%C5%BEe-v%C3%A1%C5%A1-ai-panel-nen%C3%AD-v%C3%BDzkum-ale-jen-mluvka",
+    "sourceUrl": "https://lakmoos.com/blog/",
+    "discovered": "2026-11-29",
+    "status": "needs-review"
+  },
+  {
+    "company": "Lakmoos",
+    "title": "JUL 1, 2025 Kde už ChatGPT nestačí: Jaký typ AI potřebujete pro výzkum chování? CZ",
+    "date": "2025-07-01",
+    "url": "https://lakmoos.com/blog/kde-u%C5%BE-chatgpt-nesta%C4%8D%C3%AD",
+    "sourceUrl": "https://lakmoos.com/blog/",
+    "discovered": "2026-11-29",
+    "status": "needs-review"
   }
 ]
