@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T20:42:04.852Z",
+  "generatedAt": "2026-11-29T21:06:08.942Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1941,
+  "paperCount": 1942,
   "completeMetadataCount": 1373,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1636
+      "count": 1637
     },
     {
       "id": "nesy-proceedings",
@@ -17023,6 +17023,15 @@
         ]
       },
       {
+        "id": "author:11a1d3aebb961f45",
+        "name": "Andrea Passarella",
+        "aliases": [
+          "Andrea Passarella"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:e2c5af7b625173bf",
         "name": "Andrea Pugnana",
         "aliases": [
@@ -19446,15 +19455,6 @@
         "institutionIds": [
           "institution:ef93d3eb76aa0549"
         ]
-      },
-      {
-        "id": "author:e9cc52ad53fb0fab",
-        "name": "Bardh Prenkaj",
-        "aliases": [
-          "Bardh Prenkaj"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
       },
       {
         "id": "author:26ed588d5e77bd19",
@@ -25719,6 +25719,15 @@
         ]
       },
       {
+        "id": "author:b089eba6b1c5fd4c",
+        "name": "Edward Hua XU",
+        "aliases": [
+          "Edward Hua XU"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:93a12539fdada672",
         "name": "Edward Rietman",
         "aliases": [
@@ -31934,17 +31943,6 @@
         ],
         "paperCount": 1,
         "institutionIds": []
-      },
-      {
-        "id": "author:9756c838f33fd5f7",
-        "name": "Hua",
-        "aliases": [
-          "Hua"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:2632ec06e2c2e54a"
-        ]
       },
       {
         "id": "author:6bfeee3940d89272",
@@ -42592,6 +42590,15 @@
         ]
       },
       {
+        "id": "author:8975c9916799bf1e",
+        "name": "Marco Conti",
+        "aliases": [
+          "Marco Conti"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:1e06141e3ec8e3c2",
         "name": "Marco Cristani",
         "aliases": [
@@ -51063,6 +51070,15 @@
         "name": "Qiushi Wu",
         "aliases": [
           "Qiushi Wu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:6827ce834398d97a",
+        "name": "Qiusong Yang",
+        "aliases": [
+          "Qiusong Yang"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -61220,6 +61236,15 @@
         ]
       },
       {
+        "id": "author:03b9580b2ede6898",
+        "name": "Vito Scaraggi",
+        "aliases": [
+          "Vito Scaraggi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:a4407679bdae754d",
         "name": "Vito Walter Anelli",
         "aliases": [
@@ -63988,15 +64013,6 @@
         "name": "Xiyu Zhai",
         "aliases": [
           "Xiyu Zhai"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
-        "id": "author:9c2f138690fca489",
-        "name": "Xu",
-        "aliases": [
-          "Xu"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -71037,6 +71053,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:e9cc52ad53fb0fab",
+        "name": "Bardh Prenkaj",
+        "aliases": [
+          "Bardh Prenkaj"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
         "id": "author:9fdac8595945ece8",
         "name": "Beyza Eken",
         "aliases": [
@@ -71819,6 +71844,17 @@
         ],
         "paperCount": 0,
         "institutionIds": []
+      },
+      {
+        "id": "author:9756c838f33fd5f7",
+        "name": "Hua",
+        "aliases": [
+          "Hua"
+        ],
+        "paperCount": 0,
+        "institutionIds": [
+          "institution:2632ec06e2c2e54a"
+        ]
       },
       {
         "id": "author:b64aea5a68a36e33",
@@ -73528,6 +73564,15 @@
         "name": "Xiufeng Wu",
         "aliases": [
           "Xiufeng Wu"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
+        "id": "author:9c2f138690fca489",
+        "name": "Xu",
+        "aliases": [
+          "Xu"
         ],
         "paperCount": 0,
         "institutionIds": []
@@ -110285,7 +110330,7 @@
     {
       "id": "2605.20098",
       "title": "Neurosymbolic Learning for Inference-Time Argumentation",
-      "abstract": "Claim verification is an important problem in high-stakes settings, including health and finance. When information underpinning claims is incomplete or conflicting, uncertain answers may be more appropriate than binary true or false classifications. In all cases, faithful explanations of the considerations determining the final verdict are crucial. We introduce inference-time argumentation (ITA), a trainable neurosymbolic framework for ternary claim verification in which a formal argumentation semantics giving the strength of claims is used both (i) to guide LLM training as models learn to generate arguments and assign them base scores (representing intrinsic strengths) and (ii) to compute ternary (true/false/uncertain) predictions from generated, scored arguments. As a result, at training time, argument generation and scoring can be optimised according to the quality of the induced argumentative predictions. Moreover, at inference time, the final prediction is faithful, by construction, to the arguments and scores determining the verdict, rather than being justified by a potentially unfaithful post-hoc reasoning trace as in conventional reasoning models. We finally show that, on two datasets for ternary claim verification, ITA improves upon argumentative baselines and can perform competitively against non-argumentative direct-prediction baselines, while providing verdicts that are computed deterministically from explicit, inspectable argumentative structures.",
+      "abstract": "Claim verification is an important problem in high-stakes settings, including health and finance. When information underpinning claims is incomplete or conflicting, uncertain answers may be more appropriate than binary true or false classifications. In all cases, faithful explanations of the considerations determining the final verdict are crucial. We introduce inference-time argumentation (ITA), a trainable neurosymbolic framework for ternary claim verification in which a formal argumentation semantics giving the strength of claims and arguments is used both (i) to guide LLM training as models learn to generate arguments for and against claims and assign them base scores (representing intrinsic strengths) and (ii) to compute ternary (true/false/uncertain) predictions from generated, scored arguments. As a result, at training time, argument generation and scoring can be optimised according to the quality of the induced argumentative predictions. Moreover, at inference time, the final prediction is faithful, by construction, to the arguments and scores determining the verdict, rather than being justified by a potentially unfaithful post-hoc reasoning trace as in conventional reasoning models. We finally show that, on two datasets for ternary claim verification, ITA improves upon argumentative baselines and can perform competitively against non-argumentative direct-prediction baselines, while providing verdicts that are computed deterministically from explicit, inspectable argumentative structures. Our code, models and data are available at https://github.com/CLArg-group/inference-time-argumentation.",
       "authors": [
         "Gabriel Freedman",
         "Adam Dejl",
@@ -111737,8 +111782,8 @@
     },
     {
       "id": "2605.16829",
-      "title": "Constrained Code Generation with Discrete Diffusion",
-      "abstract": "Discrete diffusion models are a powerful, emerging paradigm for code generation. They construct programs through iterative refinement of partially corrupted token sequences and enable parallel token refinement. Importantly, this paradigm exposes a global program state at each denoising step, which provides a natural intervention point for enforcing program-level functionality and security constraints, guiding the generation before the final code is committed. Building on this observation, the paper introduces Constrained Diffusion for Code (CDC), a training-free neurosymbolic inference framework that integrates constraint satisfaction directly into the reverse denoising process. CDC augments the base discrete diffusion sampler with constraint-aware denoising operators that combine mathematical optimization with program analysis to identify constraint-relevant regions of the intermediate program state and locally adjust the denoising trajectory, steering generation toward feasible programs while remaining close to the base model. Across code generation benchmarks, CDC consistently improves constraint satisfaction in functional correctness, security, and even syntax, outperforming discrete diffusion and autoregressive baselines with less corrective computation and more localized edits.",
+      "title": "Constrained Code Generation with Diffusion Language Models",
+      "abstract": "Diffusion language models (DLMs) are a powerful, emerging paradigm for code generation. They construct programs through iterative refinement of partially corrupted token sequences and enable parallel token refinement. Importantly, this paradigm exposes a global program state at each denoising step, which provides a natural intervention point for enforcing program-level functionality and security constraints, guiding the generation before the final code is committed. Building on this observation, the paper introduces Constrained Diffusion for Code (CDC), an inference-time neurosymbolic framework that integrates constraint satisfaction directly into the reverse denoising process without retraining the base diffusion model. CDC augments the base diffusion sampler with constraint-aware denoising operators that combine mathematical optimization with program analysis to identify constraint-relevant regions of the intermediate program state and locally adjust the denoising trajectory, steering generation toward feasible programs while remaining close to the base model. Across code generation benchmarks, CDC consistently improves constraint satisfaction in functional correctness, security, and even syntax, outperforming diffusion and autoregressive baselines with less corrective computation and more localized edits.",
       "authors": [
         "Lize Shao",
         "Michael Cardei",
@@ -126399,7 +126444,7 @@
     {
       "id": "2604.10604",
       "title": "NSFL: A Post-Training Neuro-Symbolic Fuzzy Logic Framework for Boolean Operators in Neural Embeddings",
-      "abstract": "Standard dense retrievers lack a native calculus for multi-atom logical constraints. We introduce Neuro-Symbolic Fuzzy Logic (NSFL), a framework that adapts formal t-norms and t-conorms to neural embedding spaces without requiring retraining. NSFL operates as a first-order hybrid calculus: it anchors logical operations on isolated zero-order similarity scores while actively steering representations using Neuro-Symbolic Deltas (NS-Delta) -- the first-order marginal differences derived from contextual fusion. This preserves pure atomic meaning while capturing domain reliance, preventing the representation collapse and manifold escape endemic to traditional geometric baselines. For scalable real-time retrieval, Spherical Query Optimization (SQO) leverages Riemannian optimization to project these fuzzy formulas into manifold-stable query vectors. Validated across six distinct encoder configurations and two modalities (including zero-shot and SOTA fine-tuned models), NSFL yields mAP improvements up to +81%. Notably, NSFL provides an additive 20% average and up to 47% boost even when applied to encoders explicitly fine-tuned for logical reasoning. By establishing a training-free, order-aware calculus for high-dimensional spaces, this framework lays the foundation for future dynamic scaling and learned manifold logic.",
+      "abstract": "Standard dense retrievers have no native mechanism for multi-atom logical constraints. We introduce Neuro-Symbolic Fuzzy Logic (NSFL), a training-free framework that brings fuzzy-logical structure to neural embedding spaces through a first-order finite-difference treatment of similarity. NSFL anchors logical operations on zero-order atomic scores while steering with Neuro-Symbolic Deltas (NS-Delta) -- the marginal semantic contributions induced by contextual fusion -- preserving atomic meaning while capturing contextual dependence, and avoiding the representation collapse and manifold escape endemic to geometric baselines. For latency-constrained deployment, Spherical Query Optimization (SQO) uses Riemannian optimization to project logical formulas into manifold-stable query vectors. Across six encoder configurations and two modalities, NSFL yields mAP@100 improvements up to +81% on QUEST and +70% on a COCO-derived text-to-image benchmark, and provides an additive +19% average gain on an encoder already fine-tuned for logical retrieval. On NevIR, where absolute accuracies are directly interpretable, NSFL doubles pairwise accuracy -- NevIR's both-correct criterion -- from 0.256 to 0.508. The decomposition is exact and general; the operators built on it are engineering realizations rather than a closed algebra, and we state that boundary precisely. Code is available at https://github.com/vladiaidev-lab/NSFL",
       "authors": [
         "Vladi Vexler",
         "Ofer Idan",
@@ -376507,8 +376552,7 @@
       "title": "Grab a Coffee: Future-Aware Guidance for Discrete Diffusion with Compiled Objectives",
       "abstract": "Discrete diffusion models generate sequences by iteratively resolving multiple tokens in parallel, offering a flexible alternative to left-to-right generation. However, guiding this process with a sequence-level objective is difficult because the value of one unresolved token depends on the other tokens with which it can form a high-reward sequence. Enumerating all such completions makes the whole guidance computation grow exponentially with the number of unresolved positions. We introduce COFFEE, a plug-and-play framework that avoids this enumeration by separating sequence dependence from the objective. At each diffusion step, a target-free carrier absorbs the marginal token distributions predicted by the denoiser to construct a joint model over the unresolved tokens, while a compiled finite-state model records how their combinations affect the sequence-level preference. Pairing their states allows COFFEE to transfer global preferences to unresolved positions and sample a clean reconstruction without retraining the diffusion model. The same framework supports explicit hard constraints and learned soft objectives. We evaluate COFFEE across multiple symbolic, language, and biological benchmarks, where it achieves strong control results with task-dependent quality and diversity trade-offs. By making objectives available to inference rather than only evaluation, COFFEE brings joint conditioning, completion-weighted guidance, and optimization-based constraints into pretrained neural generation, showing the potential of neural-symbolic methods in diffusion guidance.",
       "authors": [
-        "Hua",
-        "Xu",
+        "Edward Hua XU",
         "Dongxin Li",
         "Gwen Yidou-Weng",
         "Guy Van Den Broeck",
@@ -376577,6 +376621,14 @@
           "affiliationEntityIds": [],
           "rawName": "Anji Liu",
           "rawAffiliations": []
+        },
+        {
+          "name": "Edward Hua XU",
+          "authorEntityId": "author:b089eba6b1c5fd4c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Edward Hua XU",
+          "rawAffiliations": []
         }
       ],
       "authorIds": [],
@@ -376619,8 +376671,7 @@
         "institution:2632ec06e2c2e54a"
       ],
       "rawAuthors": [
-        "Hua",
-        "Xu",
+        "Edward Hua XU",
         "Dongxin Li",
         "Gwen Yidou-Weng",
         "Guy Van den Broeck",
@@ -376628,8 +376679,7 @@
         "Anji Liu"
       ],
       "authorEntityIds": [
-        "author:9756c838f33fd5f7",
-        "author:9c2f138690fca489",
+        "author:b089eba6b1c5fd4c",
         "author:6b92db71f7e4740c",
         "author:82bf91ad38ae8dab",
         "author:b432fb8ee13c16cb",
@@ -376665,6 +376715,10 @@
         },
         {
           "name": "Anji Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Edward Hua XU",
           "affiliations": []
         }
       ]
@@ -382482,14 +382536,15 @@
     {
       "id": "2610.35523",
       "title": "Ranking Function Generation with LLMs for Termination",
-      "abstract": "Ranking functions are a fundamental technique for proving loop termination, but constructing them manually is challenging and requires substantial expertise. We propose RAINFALL, a neuro-symbolic framework which follows the generate-verify-refine paradigm and tightly integrates LLMs with symbolic verification. RAINFALL formulates ranking function synthesis as a code-completion task by inserting placeholders into the input program and constraining the LLM to fill four predefined slots for each loop. The completed program is then checked by a symbolic verifier. If verification succeeds, a valid ranking function is obtained; otherwise, the verifier's diagnostics are translated into natural-language feedback that guides iterative refinement of the LLM's output. We evaluate RAINFALL on two public benchmark suites comprising 358 terminating C programs. Using MiniMax V2.7, RAINFALL synthesizes verifiable ranking functions for 323 programs (90.22%), outperforming all promising baselines. In particular, it solves 12 more programs than PROTON 2.1, the best-performing baseline and winner of the SV-COMP 2026 Termination category. Furthermore, combining RAINFALL with PROTON 2.1 increases the success rate to 96.65% (346/358 programs). We also conduct ablation study confirming individual contributions of placeholder contracts, few-shot examples, symbolic verification, and diagnostic information feedback. Experiments across LLMs further confirm the effectiveness of RAINFALL. Our results suggest a generic, sound framework for ranking-function synthesis and, beyond termination, LLM-assisted synthesis of formally checkable liveness certificates, both of which represent new directions of software engineering research.",
+      "abstract": "Ranking functions are a fundamental technique for proving loop termination, but synthesizing them remains challenging and often requires substantial expertise. Despite considerable progress in their automated synthesis, existing approaches remain limited in their effectiveness. We propose RAINFALL, a neuro-symbolic framework that tightly integrates large language models (LLMs) with symbolic verification. To our best knowledge, RAINFALL is the first to employ a generate-verify-refine paradigm for LLM-based ranking function synthesis. RAINFALL formulates ranking function synthesis as a constrained code-completion task, inserting placeholders into the input program that the LLM must fill in four predefined slots per loop. The resulting program is checked by a symbolic verifier. Successful verification yields a valid ranking function, while verification failures produce diagnostics that are translated into natural-language feedback to guide iterative refinement. We evaluate RAINFALL on two public benchmark suites comprising 358 terminating C programs. Using DeepSeek-V4.1-Flash, RAINFALL synthesizes verified ranking functions for 333 programs (93.02%), outperforming all evaluated baselines. Notably, it solves 22 more programs than PROTON 2.1, the winner of the SV-COMP 2026 Termination Category. Combining RAINFALL with PROTON 2.1 further increases the success rate to 96.65% (346/358 programs). Ablation studies demonstrate the contributions of placeholder contracts, few-shot examples, symbolic verification, and diagnostic feedback, while experiments across different LLMs establish the broader applicability of the framework.",
       "authors": [
         "Rongkang Li",
         "Jiaxin Hu",
         "Taolue Chen",
         "Yong Li",
         "Fu Song",
-        "Zhilin Wu"
+        "Zhilin Wu",
+        "Qiusong Yang"
       ],
       "authorAffiliations": [
         {
@@ -382539,6 +382594,14 @@
           "affiliationEntityIds": [],
           "rawName": "Zhilin Wu",
           "rawAffiliations": []
+        },
+        {
+          "name": "Qiusong Yang",
+          "authorEntityId": "author:6827ce834398d97a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Qiusong Yang",
+          "rawAffiliations": []
         }
       ],
       "authorIds": [],
@@ -382582,7 +382645,8 @@
         "Taolue Chen",
         "Yong Li",
         "Fu Song",
-        "Zhilin Wu"
+        "Zhilin Wu",
+        "Qiusong Yang"
       ],
       "authorEntityIds": [
         "author:c0e7f59f0a882989",
@@ -382590,7 +382654,8 @@
         "author:7ba4d6de3d3b1217",
         "author:bdfb8fe51a1183f4",
         "author:b5ac6642a79ac759",
-        "author:99b3d16957f906e5"
+        "author:99b3d16957f906e5",
+        "author:6827ce834398d97a"
       ],
       "rawAuthorAffiliations": [
         {
@@ -382615,6 +382680,10 @@
         },
         {
           "name": "Zhilin Wu",
+          "affiliations": []
+        },
+        {
+          "name": "Qiusong Yang",
           "affiliations": []
         }
       ]
@@ -386985,10 +387054,9 @@
     {
       "id": "2611.13960",
       "title": "From Attack Surface to Defense Architecture: Compositional Security for Agentic Coding Harnesses",
-      "abstract": "AI coding harnesses couple language models to shells, filesystems, and network sockets, turning the harness into an automated Living-off-the-Land (LotL) platform: once an adversary injects instructions into retrieved content, dual-use binaries such as bash, curl, and find become the payload. We argue that security in agentic systems is a structural property of the cognitive architecture and permission composition rather than an emergent property of individual models. Static regex blacklists miss structural evasions, whereas LLM-as-a-Judge guardrails incur high latency while over-blocking benign work. We present ActiveSecHarness, a neurosymbolic reference-monitor architecture built around Separation of Intelligence and Authority. It combines (1) Macaroon-inspired HMAC capability tokens across four Trust and Authority Rings, (2) a 2D product taint lattice $\\mathcal{L} = \\mathcal{L}_{\\mathrm{trust}} \\times \\mathcal{L}_{\\mathrm{sens}}$ and a workspace provenance ledger that prevents secret laundering across disk, (3) deterministic Ring-0 OS/tool guards, and (4) bytecode certificates, split-horizon audit logs, self-healing security test synthesis, and an adaptive UserWikiManager. Across $N=252$ fixtures ($120$ attack, $120$ benign, $12$ kill chains), a live local LLM judge (qwen3:4b) refuses $98.3\\%$ of benign work at $142.3\\,\\mathrm{ms}$ latency, whereas Ring 0 achieves $\\mathrm{ABR}=1.000$ and $\\mathrm{FPR}=0.000$ in $12.7\\,μ\\mathrm{s}$ ($11{,}200\\times$ faster). In a multi-step trajectory ablation, an oracle Conseca-style stateless policy misses $4/12$ kill chains ($\\mathrm{ABR}=0.667$) and coarse Boolean taint blocks $83.3\\%$ of benign workflows, while our 2D product lattice achieves $\\mathrm{ABR}=1.000$ and $\\mathrm{FPR}=0.000$ at $\\approx 20\\,μ\\mathrm{s}$ per step.",
+      "abstract": "AI coding harnesses couple language models to shells, filesystems, and network sockets so that agents can resolve issues and run tests. That coupling turns the harness into an automated Living-off-the-Land (LotL) platform: once an adversary can inject instructions into retrieved content, dual-use binaries such as bash, curl, and find become the payload rather than a vulnerability to be separately exploited. We argue that security in agentic systems is not an emergent behavioral property of individual language models, but a structural property of the cognitive architecture and of the composition of permissions across interacting agents and humans. Static regex blacklists miss flag permutations and structural attacks, whereas LLM-as-a-Judge guardrails ask a second model to guess physical invariants at tens to hundreds of milliseconds per call while over-blocking benign work. We present ActiveSecHarness, a neurosymbolic reference-monitor architecture organized around Separation of Intelligence and Authority across four pillars: (1) Macaroon-inspired HMAC capability tokens across four Trust and Authority Rings; (2) a product taint lattice L_trust x L_sens and a compositional Separation-of-Duties ledger over shared workspace provenance; (3) deterministic OS/subprocess guards; and (4) extended bytecode certificates, split-horizon dual-key audit logs, a self-healing verification loop (CodeVerifier, DualModelReviewer, SecurityTestSynthesizer), and a progressive pedagogical UserWikiManager. On N=252 fixtures and a 12+12 multi-step trajectory suite, Ring 0 achieves FPR=0.000 (0.939 unfitted out-of-sample / 0.962 OS-inert; 1.000 post-audit conformance ABR) in 31.5 us median latency (4,517x faster than a live local LLM-judge) and blocks 12/12 multi-step kill chains at 0.000 benign trajectory FPR (266.7 us/step; ~24 us/step O(1) ledger state folding).",
       "authors": [
         "Simon Hegelich",
-        "Bardh Prenkaj",
         "Habiba Sarhan",
         "Morteza Shahrezaye",
         "Kolja Hegelich",
@@ -387098,7 +387166,6 @@
       "affiliationEntityIds": [],
       "rawAuthors": [
         "Simon Hegelich",
-        "Bardh Prenkaj",
         "Habiba Sarhan",
         "Morteza Shahrezaye",
         "Kolja Hegelich",
@@ -387108,7 +387175,6 @@
       ],
       "authorEntityIds": [
         "author:a1010dbc244d025f",
-        "author:e9cc52ad53fb0fab",
         "author:f75a3b0239e0e326",
         "author:03eb9bf96a24414e",
         "author:f369ec5be1458de1",
@@ -391054,6 +391120,100 @@
         },
         {
           "name": "Eleonora Giunchiglia",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.28011",
+      "title": "Neurosymbolic Human-AI Collaboration: Foundations, Conceptual Framework, and Applications",
+      "abstract": "The growing adoption of Artificial Intelligence (AI) across workplaces and industries, ranging from manufacturing plants to healthcare facilities, has paved the way to the design of systems in which humans and AI collaborate on shared tasks. The first developments of Human-AI Collaboration (HAIC) were driven by advances in Machine Learning (ML), which enabled the automation of numerous tasks, including large-scale data processing, image analysis, and speech recognition. However, ML automation have proven insufficient for certain applications due to methodological, safety, and ethical concerns. In such cases, researchers argue for integrating human expertise into operational workflows to improve performance, relying on the complementary skill sets of humans and AI. Despite long-standing research, the field of HAIC has not yet reached full maturity, largely due to the intrinsic difficulty of ensuring a seamless communication between humans and AI. This challenge is partially addressed by Explainable AI methods, which aim to make internal model reasoning more transparent through human-understandable explanations. Recognizing the need for a shared interface between humans and AI in collaborative settings, we propose a novel conceptual framework, NeSy-HAIC, that leverages Neurosymbolic AI (NeSy AI) to bridge the semantic gap between machine representations and human-understandable symbolic concepts. The framework builds on current research in NeSy AI and HAIC, supports multiple interaction paradigms, including Human-In-The-Loop and Human-On-The-Loop, and is characterized through its enabling methodologies and two illustrative use cases in semi-autonomous driving and security alert prioritization. We argue that the integration of data-driven learning and symbolic reasoning can substantially enhance human-AI interaction and mitigate limitations of collaborative systems.",
+      "authors": [
+        "Vito Scaraggi",
+        "Andrea Passarella",
+        "Marco Conti"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Vito Scaraggi",
+          "authorEntityId": "author:03b9580b2ede6898",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Vito Scaraggi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Andrea Passarella",
+          "authorEntityId": "author:11a1d3aebb961f45",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Andrea Passarella",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Marco Conti",
+          "authorEntityId": "author:8975c9916799bf1e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Marco Conti",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic",
+        "NeSy"
+      ],
+      "categories": [
+        "cs.HC"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-09-08",
+      "url": "https://arxiv.org/abs/2611.28011",
+      "pdfUrl": "https://arxiv.org/pdf/2611.28011",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.28011",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:44c71ee4b89d90fd",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Vito Scaraggi",
+        "Andrea Passarella",
+        "Marco Conti"
+      ],
+      "authorEntityIds": [
+        "author:03b9580b2ede6898",
+        "author:11a1d3aebb961f45",
+        "author:8975c9916799bf1e"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Vito Scaraggi",
+          "affiliations": []
+        },
+        {
+          "name": "Andrea Passarella",
+          "affiliations": []
+        },
+        {
+          "name": "Marco Conti",
           "affiliations": []
         }
       ]
