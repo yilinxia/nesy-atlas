@@ -3328,5 +3328,59 @@
     "sourceUrl": "https://lakmoos.com/blog/",
     "discovered": "2026-11-29",
     "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "AI Governance 12.01.2026 AI Employees: The Difference Is Not Capability, It Is Accountability Read",
+    "date": "2026-12-01",
+    "url": "https://www.kognitos.com/blog/ai-employees/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-01",
+    "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "AI Governance 11.30.2026 Multi-Agent Systems: Every Handoff Is a Place the Lineage Can Break Read",
+    "date": "2026-11-30",
+    "url": "https://www.kognitos.com/blog/multi-agent-systems/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-01",
+    "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "Market Comparisons 11.30.2026 Bill.com Alternatives 2027: 9 Compared by Segment, Price and Fit Read",
+    "date": "2026-11-30",
+    "url": "https://www.kognitos.com/blog/bill-com-alternatives/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-01",
+    "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "Market Comparisons 11.30.2026 Workato Alternatives 2027: 7 Compared, and When None of Them Fit Read",
+    "date": "2026-11-30",
+    "url": "https://www.kognitos.com/blog/workato-alternatives/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-01",
+    "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "AI Fundamentals 11.27.2026 Structured vs Unstructured Data: Differences, Examples and Limits Read",
+    "date": "2026-11-27",
+    "url": "https://www.kognitos.com/blog/structured-vs-unstructured-data/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-01",
+    "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "Finance 11.27.2026 Business Process Outsourcing: Models, Pricing and the Scope Gap Read",
+    "date": "2026-11-27",
+    "url": "https://www.kognitos.com/blog/business-process-outsourcing/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-01",
+    "status": "needs-review"
   }
 ]
