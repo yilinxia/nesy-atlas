@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:06:08.942Z",
+  "generatedAt": "2026-12-01T03:27:44.344Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1942,
+  "paperCount": 1950,
   "completeMetadataCount": 1373,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1637
+      "count": 1645
     },
     {
       "id": "nesy-proceedings",
@@ -758,6 +758,19 @@
         ]
       },
       {
+        "id": "author:7d1e2ee005e25ba7",
+        "name": "Jiajun Wu",
+        "aliases": [
+          "Jiajun Wu"
+        ],
+        "paperCount": 8,
+        "institutionIds": [
+          "institution:17bf653107a56b33",
+          "institution:366058c27e343874",
+          "institution:ed72534d79b73fac"
+        ]
+      },
+      {
         "id": "author:0cc87281463af4e4",
         "name": "Lennert De Smet",
         "aliases": [
@@ -1023,19 +1036,6 @@
         ]
       },
       {
-        "id": "author:7d1e2ee005e25ba7",
-        "name": "Jiajun Wu",
-        "aliases": [
-          "Jiajun Wu"
-        ],
-        "paperCount": 7,
-        "institutionIds": [
-          "institution:17bf653107a56b33",
-          "institution:366058c27e343874",
-          "institution:ed72534d79b73fac"
-        ]
-      },
-      {
         "id": "author:97d081922a19d945",
         "name": "Jiayuan Mao",
         "aliases": [
@@ -1057,6 +1057,19 @@
         "paperCount": 7,
         "institutionIds": [
           "institution:323e7eabc230aa6a"
+        ]
+      },
+      {
+        "id": "author:13f118185cbbd693",
+        "name": "Joy Hsu",
+        "aliases": [
+          "Joy Hsu"
+        ],
+        "paperCount": 7,
+        "institutionIds": [
+          "institution:17bf653107a56b33",
+          "institution:366058c27e343874",
+          "institution:ed72534d79b73fac"
         ]
       },
       {
@@ -1281,19 +1294,6 @@
         "institutionIds": [
           "institution:ab830fff584165e7",
           "institution:cf1c67afebae5548"
-        ]
-      },
-      {
-        "id": "author:13f118185cbbd693",
-        "name": "Joy Hsu",
-        "aliases": [
-          "Joy Hsu"
-        ],
-        "paperCount": 6,
-        "institutionIds": [
-          "institution:17bf653107a56b33",
-          "institution:366058c27e343874",
-          "institution:ed72534d79b73fac"
         ]
       },
       {
@@ -3044,6 +3044,17 @@
         "paperCount": 4,
         "institutionIds": [
           "institution:c2dab080fa856716"
+        ]
+      },
+      {
+        "id": "author:885738b890b967ad",
+        "name": "Walid Saad",
+        "aliases": [
+          "Walid Saad"
+        ],
+        "paperCount": 4,
+        "institutionIds": [
+          "institution:cba6d305fcebbe08"
         ]
       },
       {
@@ -5590,17 +5601,6 @@
         ]
       },
       {
-        "id": "author:885738b890b967ad",
-        "name": "Walid Saad",
-        "aliases": [
-          "Walid Saad"
-        ],
-        "paperCount": 3,
-        "institutionIds": [
-          "institution:cba6d305fcebbe08"
-        ]
-      },
-      {
         "id": "author:2ac8129957801379",
         "name": "Wang",
         "aliases": [
@@ -6551,6 +6551,15 @@
         "institutionIds": [
           "institution:36c401a3c72be9ea"
         ]
+      },
+      {
+        "id": "author:46b98cd50c0f8e38",
+        "name": "Arun Ramamurthy",
+        "aliases": [
+          "Arun Ramamurthy"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
       },
       {
         "id": "author:ed5a7471de67eacb",
@@ -15556,6 +15565,15 @@
         ]
       },
       {
+        "id": "author:4f7fb6c7840cd08b",
+        "name": "Aleksandar Bradic",
+        "aliases": [
+          "Aleksandar Bradic"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:53e829693a946258",
         "name": "Aleksander Boruch-Gruszecki",
         "aliases": [
@@ -18538,6 +18556,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:633fac961445b5fb",
+        "name": "Arquimedes Canedo",
+        "aliases": [
+          "Arquimedes Canedo"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:4dc169246a4b695b",
         "name": "Arslan Basharat",
         "aliases": [
@@ -18612,10 +18639,10 @@
         "institutionIds": []
       },
       {
-        "id": "author:46b98cd50c0f8e38",
-        "name": "Arun Ramamurthy",
+        "id": "author:90446e97b60f176a",
+        "name": "Arushi Gupta",
         "aliases": [
-          "Arun Ramamurthy"
+          "Arushi Gupta"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -23468,6 +23495,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:ef30aa421796d1d7",
+        "name": "Daniel Dajun Zeng",
+        "aliases": [
+          "Daniel Dajun Zeng"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:857d0a8ffb0b5dba",
         "name": "Daniel Domingo-Fernández",
         "aliases": [
@@ -25391,6 +25427,15 @@
         ]
       },
       {
+        "id": "author:e60ea2e3d4291e1d",
+        "name": "Douglas S. Chan",
+        "aliases": [
+          "Douglas S. Chan"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:9161c025f1fbe2d3",
         "name": "Dov Dori",
         "aliases": [
@@ -27108,6 +27153,15 @@
         "name": "Fatemeh Daneshfar",
         "aliases": [
           "Fatemeh Daneshfar"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:a19911c21d3e7a8d",
+        "name": "Fatemeh Elhambakhsh",
+        "aliases": [
+          "Fatemeh Elhambakhsh"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -32397,6 +32451,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:ac45651c7505cfcd",
+        "name": "Hyunjee Jin",
+        "aliases": [
+          "Hyunjee Jin"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:e4ac5317ec25e086",
         "name": "Hyunjun Jeon",
         "aliases": [
@@ -32437,6 +32500,15 @@
         "institutionIds": [
           "institution:d9f3c1cf99959329"
         ]
+      },
+      {
+        "id": "author:586773c7376328f4",
+        "name": "Hyunwoong Ko",
+        "aliases": [
+          "Hyunwoong Ko"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:3830e3915537788a",
@@ -32484,6 +32556,15 @@
         "name": "Ian Reid",
         "aliases": [
           "Ian Reid"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:675eee4a968dcbe1",
+        "name": "Ian Yuen",
+        "aliases": [
+          "Ian Yuen"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -34270,6 +34351,15 @@
         "name": "Jiahao Wu",
         "aliases": [
           "Jiahao Wu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:a527fad4e59f493a",
+        "name": "Jiahao Zhao",
+        "aliases": [
+          "Jiahao Zhao"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -37545,6 +37635,15 @@
         "institutionIds": [
           "institution:e540a2485c3e954f"
         ]
+      },
+      {
+        "id": "author:6d8da027fdf68442",
+        "name": "Junsheng Fu",
+        "aliases": [
+          "Junsheng Fu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:05b869a0af2054ff",
@@ -42126,6 +42225,15 @@
         ]
       },
       {
+        "id": "author:d46fd6ef5dbda611",
+        "name": "Majid Bavand",
+        "aliases": [
+          "Majid Bavand"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:cf4653065aa47d93",
         "name": "Majid Rabbani",
         "aliases": [
@@ -44028,6 +44136,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:578e9e6990de467a",
+        "name": "Medhat Elsayed",
+        "aliases": [
+          "Medhat Elsayed"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:425baf054294fde5",
         "name": "Megan Ma",
         "aliases": [
@@ -44057,6 +44174,15 @@
         "institutionIds": [
           "institution:7801abc579496f6a"
         ]
+      },
+      {
+        "id": "author:974ad4e36e687b7b",
+        "name": "Meghna Pal",
+        "aliases": [
+          "Meghna Pal"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:2bba1c4e6d8c7272",
@@ -44217,6 +44343,15 @@
         "institutionIds": [
           "institution:23181ae7d70d3069"
         ]
+      },
+      {
+        "id": "author:64e59b616c3e9db2",
+        "name": "Melike Erol-Kantarci",
+        "aliases": [
+          "Melike Erol-Kantarci"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:d553fa466cb0250d",
@@ -47819,6 +47954,15 @@
         ]
       },
       {
+        "id": "author:57f410c2ccf33355",
+        "name": "Nikita Mishra",
+        "aliases": [
+          "Nikita Mishra"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:7e1434e478ef0612",
         "name": "Nikita Pospelov",
         "aliases": [
@@ -48087,6 +48231,15 @@
         "name": "Nitisha Jain",
         "aliases": [
           "Nitisha Jain"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:265921af7d1e5155",
+        "name": "Nitisha Singh",
+        "aliases": [
+          "Nitisha Singh"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -48890,6 +49043,15 @@
         ]
       },
       {
+        "id": "author:82014d4759491b3e",
+        "name": "Pascal Adjakplé",
+        "aliases": [
+          "Pascal Adjakplé"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:cac22557142e5874",
         "name": "Pascal Bergsträßer",
         "aliases": [
@@ -49345,6 +49507,15 @@
         "institutionIds": [
           "institution:9a8a66730a502a69"
         ]
+      },
+      {
+        "id": "author:e78e87fa9358fa60",
+        "name": "Pedro Enrique Iturria-Rivera",
+        "aliases": [
+          "Pedro Enrique Iturria-Rivera"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:d391c694089cf7de",
@@ -50914,6 +51085,15 @@
           "institution:c111feb812f1a7ed",
           "institution:ca978112ca1bbdca"
         ]
+      },
+      {
+        "id": "author:908945ffb5ff29ea",
+        "name": "Qingchao Kong",
+        "aliases": [
+          "Qingchao Kong"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:8b24eb583ec3641b",
@@ -55323,6 +55503,15 @@
         ]
       },
       {
+        "id": "author:0672db2e65f9d808",
+        "name": "Shavbo Salehi",
+        "aliases": [
+          "Shavbo Salehi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:04b0f98aba4fc6b9",
         "name": "Shawn Chen",
         "aliases": [
@@ -56102,6 +56291,15 @@
         "institutionIds": [
           "institution:769b711ed2fee7c0"
         ]
+      },
+      {
+        "id": "author:03cbdd42ed41c3d3",
+        "name": "Shuangshuang Gao",
+        "aliases": [
+          "Shuangshuang Gao"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:feaa405d4df24f6a",
@@ -59625,6 +59823,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:30b46c983cac0717",
+        "name": "Tianyuan Huang",
+        "aliases": [
+          "Tianyuan Huang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:1a6ceb387b19fc26",
         "name": "Tianyuan Zhang",
         "aliases": [
@@ -62235,6 +62442,15 @@
         ]
       },
       {
+        "id": "author:70be54adb43031a1",
+        "name": "Wenji Mao",
+        "aliases": [
+          "Wenji Mao"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:90a93cca7c02c521",
         "name": "Wenjie Ma",
         "aliases": [
@@ -64314,6 +64530,15 @@
         ]
       },
       {
+        "id": "author:680fd03ae684322f",
+        "name": "Xuelong Liu",
+        "aliases": [
+          "Xuelong Liu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:1b93481ab685387d",
         "name": "Xueyan Liu",
         "aliases": [
@@ -65571,6 +65796,15 @@
         "name": "Yigit Ihlamur",
         "aliases": [
           "Yigit Ihlamur"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:7a344fe670f8ba60",
+        "name": "Yigit Ozcan",
+        "aliases": [
+          "Yigit Ozcan"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -68992,6 +69226,15 @@
         "institutionIds": [
           "institution:0fbadc849bc98650"
         ]
+      },
+      {
+        "id": "author:cc497a732ecd14b6",
+        "name": "Zhecheng Wang",
+        "aliases": [
+          "Zhecheng Wang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:c52e1014316d505b",
@@ -391214,6 +391457,859 @@
         },
         {
           "name": "Marco Conti",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.39033",
+      "title": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
+      "abstract": "Electronics procurement asks whether a part will be in stock, whether an offer will keep an active lifecycle status and whether searches for a part will exceed a threshold in the coming weeks. The relevant data are large tables of part searches and offer listings, observed sparsely, in which most states persist between observations. We construct a temporal property graph of component availability from 632 million search records, with billions of versioned offer states and daily search edges, and read it as thresholded temporal atoms: a stock or lifecycle state of a part or offer on a target day, or a search count over a window, as seen from a weekly anchor. We forecast the unobserved atoms with a temporal extension of a neural Markov logic network whose rules, recurrent graph encoder and change-weighted objective are defined over time. On a slice with 0.4 million entities and 178 million temporal facts, one inference pass scores the 32.7 million atoms of three held-out weeks in 16.5 seconds. We evaluate three tasks separately. In classification of all test atoms, the last observation agrees with more than 90 percent of held-out labels, so a persistence reference stays slightly ahead on discrimination, while our model has less than half its negative log-likelihood. In filtered ranking, with ties counted against the scorer, our model doubles the mean reciprocal rank of persistence. In the detection of changes that the last observation misses, such as a stockout, measured on a sample enriched for errors of that reference, our model reaches an AUC-ROC of 0.61 on these errors against 0.55 for a large language model agent querying the graph with Cypher and 0.51 for a raw value rule, while the agent is more accurate where the reference is right.",
+      "authors": [
+        "Fatemeh Elhambakhsh",
+        "Arquimedes Canedo",
+        "Arun Ramamurthy",
+        "Hyunjee Jin",
+        "Aleksandar Bradic",
+        "Hyunwoong Ko"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Fatemeh Elhambakhsh",
+          "authorEntityId": "author:a19911c21d3e7a8d",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Fatemeh Elhambakhsh",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Arquimedes Canedo",
+          "authorEntityId": "author:633fac961445b5fb",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Arquimedes Canedo",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Arun Ramamurthy",
+          "authorEntityId": "author:46b98cd50c0f8e38",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Arun Ramamurthy",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Hyunjee Jin",
+          "authorEntityId": "author:ac45651c7505cfcd",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hyunjee Jin",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Aleksandar Bradic",
+          "authorEntityId": "author:4f7fb6c7840cd08b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Aleksandar Bradic",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Hyunwoong Ko",
+          "authorEntityId": "author:586773c7376328f4",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hyunwoong Ko",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CE"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.39033",
+      "pdfUrl": "https://arxiv.org/pdf/2611.39033",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.39033",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:1abcd55ef5699d66",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Fatemeh Elhambakhsh",
+        "Arquimedes Canedo",
+        "Arun Ramamurthy",
+        "Hyunjee Jin",
+        "Aleksandar Bradic",
+        "Hyunwoong Ko"
+      ],
+      "authorEntityIds": [
+        "author:a19911c21d3e7a8d",
+        "author:633fac961445b5fb",
+        "author:46b98cd50c0f8e38",
+        "author:ac45651c7505cfcd",
+        "author:4f7fb6c7840cd08b",
+        "author:586773c7376328f4"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Fatemeh Elhambakhsh",
+          "affiliations": []
+        },
+        {
+          "name": "Arquimedes Canedo",
+          "affiliations": []
+        },
+        {
+          "name": "Arun Ramamurthy",
+          "affiliations": []
+        },
+        {
+          "name": "Hyunjee Jin",
+          "affiliations": []
+        },
+        {
+          "name": "Aleksandar Bradic",
+          "affiliations": []
+        },
+        {
+          "name": "Hyunwoong Ko",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.38722",
+      "title": "TraceLift: Execution-Distilled Binary Deobfuscation via Temporal Waypoint Repair and Two-Link Verification",
+      "abstract": "Composite binary obfuscation combines Control-Flow Flattening (FLA), Bogus Control Flow (BCF), Mixed Boolean-Arithmetic (MBA), and runtime Self-Modifying Code (SMC), severely degrading heuristic and LLM decompilers. Lifting execution traces into source loops fails across two interface bottlenecks: self-erasing packers ($a@v_1 \\to a@v_2 \\to \\mathtt{0x00}$) and algebraic taint laundering pollute backward slices, while multi-round bitwise avalanche scrambles end-to-end I/O residuals ($\\approx w/2$ Hamming distance) and hides single-step loop faults. We present TraceLift, a training-free neuro-symbolic deobfuscation framework. For extraction, TraceLift captures per-fetch epoch snapshots before code erasure and prunes control-scaffolding and taint-laundering subgraphs prior to SiMBA algebraic canonicalization. For repair, TraceLift introduces Temporal Waypoint Alignment to compare binary loop back-edge snapshots against candidate states and isolate the earliest divergent round $r^*$ before avalanche diffusion, certified by a two-link verification chain (trace-projected Z3 equivalence plus a relative AST branch guard and 100 unseen fuzzing inputs). Across 48 compiled GCC (-O0 to -O3) binaries, TraceLift prunes 59.8% of dynamic instructions and cuts CFG cyclomatic complexity by 60.0%-87.5% (mean 76.8%). On local Qwen2.5-Coder-7B, TraceLift raises functional equivalence from 0.0% (0/12 under static one-shot and a SymDec-style feedback baseline) to 91.7% (11/12) within 3 turns.",
+      "authors": [
+        "Junsheng Fu",
+        "Shuangshuang Gao"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Junsheng Fu",
+          "authorEntityId": "author:6d8da027fdf68442",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Junsheng Fu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Shuangshuang Gao",
+          "authorEntityId": "author:03cbdd42ed41c3d3",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Shuangshuang Gao",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.PL"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38722",
+      "pdfUrl": "https://arxiv.org/pdf/2611.38722",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.38722",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:80927922ac33c787",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Junsheng Fu",
+        "Shuangshuang Gao"
+      ],
+      "authorEntityIds": [
+        "author:6d8da027fdf68442",
+        "author:03cbdd42ed41c3d3"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Junsheng Fu",
+          "affiliations": []
+        },
+        {
+          "name": "Shuangshuang Gao",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.38400",
+      "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+      "abstract": "Automated vehicles still fail in the long tail of rare and ambiguous situations, where a conservative planner either breaks a rule unsafely or freezes in place. Vision language action models (VLAs) can reason about such scenes, but they are slow, carry no safety guarantee, and lack training data for rare events. We present Patronus, a hybrid neuro-symbolic architecture with an online and an offline part. Online, IRONMAN pairs a deterministic planner and safety layer (TONY) with an asynchronous VLA, Alpamayo 1.5 (JARVIS). JARVIS chooses among trajectories that TONY has already verified, any request outside that set takes effect only if TONY's physics corroborates it, an attentiveness monitor schedules reasoning by scene risk, and an escalation controller resolves deadlocks onboard with short escape sequences executed at creep speed. Offline, Dr.~STRANGE, under development, recreates hard encounters and their counterfactual variations and keeps a reasoning correction for preference fine-tuning only if re-simulation confirms it. IRONMAN runs in closed loop in CARLA with the 10B-parameter VLA live on a single consumer GPU. An audit of 36 episodes (39,207 control ticks) shows where intent and behavior diverge: the veto never triggered, the vehicle executed the default lane-keeping option on 91\\% of ticks, and 23\\% of ticks were spent waiting for an escape plan. We describe the fixes these findings motivate and an evaluation protocol on Bench2Drive.",
+      "authors": [
+        "Meghna Pal"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Meghna Pal",
+          "authorEntityId": "author:974ad4e36e687b7b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Meghna Pal",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38400",
+      "pdfUrl": "https://arxiv.org/pdf/2611.38400",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.38400",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:194607e83190ac6d",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Meghna Pal"
+      ],
+      "authorEntityIds": [
+        "author:974ad4e36e687b7b"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Meghna Pal",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.37905",
+      "title": "Neurosymbolic disaster assessment from satellite imagery",
+      "abstract": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties of entities such as buildings and roads from satellite imagery and combines these predictions through explicit reasoning to answer diverse questions. Across 15 disasters spanning six types, SIREN estimates counts more accurately than state-of-the-art remote-sensing foundation models and frontier vision-language models, reducing error by 7.7-28.9% on questions that combine multiple conditions. By reusing intermediate results across questions, SIREN reduces model computation by 4.4-27.7-fold compared with baselines. SIREN also learns effectively from limited annotations and transfers to three disasters without event-specific calibration. Ultimately, SIREN provides an accurate, efficient and flexible approach to disaster assessment.",
+      "authors": [
+        "Arushi Gupta",
+        "Tianyuan Huang",
+        "Zhecheng Wang",
+        "Joy Hsu",
+        "Jiajun Wu"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Arushi Gupta",
+          "authorEntityId": "author:90446e97b60f176a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Arushi Gupta",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Tianyuan Huang",
+          "authorEntityId": "author:30b46c983cac0717",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Tianyuan Huang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Zhecheng Wang",
+          "authorEntityId": "author:cc497a732ecd14b6",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zhecheng Wang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Joy Hsu",
+          "authorEntityId": "author:13f118185cbbd693",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Joy Hsu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jiajun Wu",
+          "authorEntityId": "author:7d1e2ee005e25ba7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jiajun Wu",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37905",
+      "pdfUrl": "https://arxiv.org/pdf/2611.37905",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.37905",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:f84967fad5a1293c",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Arushi Gupta",
+        "Tianyuan Huang",
+        "Zhecheng Wang",
+        "Joy Hsu",
+        "Jiajun Wu"
+      ],
+      "authorEntityIds": [
+        "author:90446e97b60f176a",
+        "author:30b46c983cac0717",
+        "author:cc497a732ecd14b6",
+        "author:13f118185cbbd693",
+        "author:7d1e2ee005e25ba7"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Arushi Gupta",
+          "affiliations": []
+        },
+        {
+          "name": "Tianyuan Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Zhecheng Wang",
+          "affiliations": []
+        },
+        {
+          "name": "Joy Hsu",
+          "affiliations": []
+        },
+        {
+          "name": "Jiajun Wu",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.36793",
+      "title": "ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks",
+      "abstract": "Semantic communication marks a fundamental evolution for future artificial intelligence (AI)-native wireless networks, replacing bit-level reconstruction with task-oriented information exchange. In vehicular networks, where high mobility and strict latency make raw data exchange prohibitive, transmitting semantic meaning is vital for cooperative driving and safety. However, current systems rarely extend beyond basic semantic encoding and transmission, lacking the autonomous reasoning, multi-agent coordination, and adaptive decision-making needed to support these complex vehicle interactions. In this paper, we propose ARGUS (Agentic Reasoning over Grounded, Unified Semantics), an agentic semantic communication framework for autonomous vehicle networks that integrates large language-based models (LLMs) with neuro-symbolic causal reasoning and adaptive semantic communication into a unified multi-agent architecture. Each vehicle employs a vision-language model (VLM) to transform multimodal sensory observations into compact semantic representations, while an edge-based LLM agent performs semantic reasoning, correlates information across vehicles, and orchestrates cooperative decision-making. To further enhance network efficiency and reliability, the framework incorporates novelty-driven semantic adaptation for bandwidth-aware communication and a neuro-symbolic causal reasoning module for predictive hazard awareness. Compared across diverse baselines, spanning raw sensor transmission, rule-based semantic filtering, and VLM-based methods, ARGUS significantly reduces communication overhead while enhancing perception accuracy. ARGUS reduces average uplink bandwidth by 86%, while raising the hazard-detection rate from 0.69 to 0.88, and 6x higher detection throughput and the lowest end-to-end (E2E) latency.",
+      "authors": [
+        "Shavbo Salehi",
+        "Pedro Enrique Iturria-Rivera",
+        "Medhat Elsayed",
+        "Yigit Ozcan",
+        "Majid Bavand",
+        "Melike Erol-Kantarci"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Shavbo Salehi",
+          "authorEntityId": "author:0672db2e65f9d808",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Shavbo Salehi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Pedro Enrique Iturria-Rivera",
+          "authorEntityId": "author:e78e87fa9358fa60",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Pedro Enrique Iturria-Rivera",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Medhat Elsayed",
+          "authorEntityId": "author:578e9e6990de467a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Medhat Elsayed",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Yigit Ozcan",
+          "authorEntityId": "author:7a344fe670f8ba60",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yigit Ozcan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Majid Bavand",
+          "authorEntityId": "author:d46fd6ef5dbda611",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Majid Bavand",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Melike Erol-Kantarci",
+          "authorEntityId": "author:64e59b616c3e9db2",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Melike Erol-Kantarci",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.NI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.36793",
+      "pdfUrl": "https://arxiv.org/pdf/2611.36793",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.36793",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:6018a92fa7f4d76d",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Shavbo Salehi",
+        "Pedro Enrique Iturria-Rivera",
+        "Medhat Elsayed",
+        "Yigit Ozcan",
+        "Majid Bavand",
+        "Melike Erol-Kantarci"
+      ],
+      "authorEntityIds": [
+        "author:0672db2e65f9d808",
+        "author:e78e87fa9358fa60",
+        "author:578e9e6990de467a",
+        "author:7a344fe670f8ba60",
+        "author:d46fd6ef5dbda611",
+        "author:64e59b616c3e9db2"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Shavbo Salehi",
+          "affiliations": []
+        },
+        {
+          "name": "Pedro Enrique Iturria-Rivera",
+          "affiliations": []
+        },
+        {
+          "name": "Medhat Elsayed",
+          "affiliations": []
+        },
+        {
+          "name": "Yigit Ozcan",
+          "affiliations": []
+        },
+        {
+          "name": "Majid Bavand",
+          "affiliations": []
+        },
+        {
+          "name": "Melike Erol-Kantarci",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.36601",
+      "title": "Putting Meaning Back in Abstract Meaning Representation: Using LLMs to Repair Semantic Errors of AMR Parsers",
+      "abstract": "AMR parsers now approach human-level SMATCH scores. Yet state-of-the-art parsers may still omit or distort critical sentence semantics, causing high amounts of local graph overlap that misrepresent global meaning errors. We address this residual semantic gap with our LLM-Refiner (LLM-R), a post-editing pipeline that diagnoses semantic errors in strong parser outputs and applies localized AMR repairs. We introduce a Semantic Test Protocol to better evaluate whether a repaired AMR has preserved a sentence's meaning. On GrAPES dataset, LLM-R improves AMRBart performance by +5.2% in SemBLEU and +16% on the subset that LLM-R repaired. Our analysis also reveals SMATCH understates many meaning-preserving repairs captured by SemBLEU. These results suggest the next frontier of AMR parsing should optimize not only local graph overlaps, but also global semantic overlaps. This can open a potential path to reliable automatic AMR parsers, which could facilitate more symbolic datasets and unblock neuro-symbolic research at scale.",
+      "authors": [
+        "Ian Yuen",
+        "Douglas S. Chan",
+        "Nikita Mishra"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Ian Yuen",
+          "authorEntityId": "author:675eee4a968dcbe1",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ian Yuen",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Douglas S. Chan",
+          "authorEntityId": "author:e60ea2e3d4291e1d",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Douglas S. Chan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Nikita Mishra",
+          "authorEntityId": "author:57f410c2ccf33355",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Nikita Mishra",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36601",
+      "pdfUrl": "https://arxiv.org/pdf/2611.36601",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.36601",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:6d475f6abf8652fd",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Ian Yuen",
+        "Douglas S. Chan",
+        "Nikita Mishra"
+      ],
+      "authorEntityIds": [
+        "author:675eee4a968dcbe1",
+        "author:e60ea2e3d4291e1d",
+        "author:57f410c2ccf33355"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Ian Yuen",
+          "affiliations": []
+        },
+        {
+          "name": "Douglas S. Chan",
+          "affiliations": []
+        },
+        {
+          "name": "Nikita Mishra",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.36164",
+      "title": "Framing Goal-Directed Reasoning with Critique-Centric Refinement for LLM-Symbolic Planning",
+      "abstract": "Planning has been a central field in AI and agent research. Despite recent advances in large language model (LLM) reasoning, accurate planning remains challenging as it requires LLMs to reason over long-horizon action sequence and coordinate multi-step decision toward goal attainment. Symbolic planning, with its explicitly represented action semantics and precisely generated plans, provides a well-structured schema for promoting the planning capabilities of LLMs, represented by LLM-symbolic planning. However, existing LLM-symbolic planning approaches typically rely on direct action-sequence generation or free-form reasoning, without explicit mechanisms to frame the representation and causal dependencies underlying plan construction and revision, potentially leading to planning failures. To improve the planning capabilities of LLMs, in this paper, we propose LLM-GRCR, a structured framework that formulates LLM-symbolic planning as two complementary components: goal-directed plan generation and critique-centric plan refinement, both grounded on a shared structured representation of action semantics, causal dependencies and conflicts. Specifically, goal-directed plan generation utilizes structured representation of causal dependencies to facilitate CoT-like LLM reasoning for reliable plan construction. Critique-centric plan refinement then identifies causal threats and ordering constraints (i.e. critiques) as structured representation to support agentic LLM self-improve. Experiments across eight standard planning domains show that LLM-GRCR achieves the highest average problem-solving rate among the representative baselines, demonstrating the effectiveness of our neuro-symbolic framework with explicitly framing of plan generation and refinement.",
+      "authors": [
+        "Xuelong Liu",
+        "Jiahao Zhao",
+        "Qingchao Kong",
+        "Daniel Dajun Zeng",
+        "Wenji Mao"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Xuelong Liu",
+          "authorEntityId": "author:680fd03ae684322f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Xuelong Liu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jiahao Zhao",
+          "authorEntityId": "author:a527fad4e59f493a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jiahao Zhao",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Qingchao Kong",
+          "authorEntityId": "author:908945ffb5ff29ea",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Qingchao Kong",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Daniel Dajun Zeng",
+          "authorEntityId": "author:ef30aa421796d1d7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Daniel Dajun Zeng",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Wenji Mao",
+          "authorEntityId": "author:70be54adb43031a1",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Wenji Mao",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36164",
+      "pdfUrl": "https://arxiv.org/pdf/2611.36164",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.36164",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:3aead35171264d1b",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Xuelong Liu",
+        "Jiahao Zhao",
+        "Qingchao Kong",
+        "Daniel Dajun Zeng",
+        "Wenji Mao"
+      ],
+      "authorEntityIds": [
+        "author:680fd03ae684322f",
+        "author:a527fad4e59f493a",
+        "author:908945ffb5ff29ea",
+        "author:ef30aa421796d1d7",
+        "author:70be54adb43031a1"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Xuelong Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Jiahao Zhao",
+          "affiliations": []
+        },
+        {
+          "name": "Qingchao Kong",
+          "affiliations": []
+        },
+        {
+          "name": "Daniel Dajun Zeng",
+          "affiliations": []
+        },
+        {
+          "name": "Wenji Mao",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.35533",
+      "title": "Information Value-Driven Neurosymbolic Scheduling for Wireless Physical AI Inference",
+      "abstract": "Physical artificial intelligence (AI) is a key use case for emerging 6G networks, in which distributed agents, such as robots and connected vehicles, transmit their sensor observations over the uplink to perform inference for a physical task at a remote server. While task-oriented communications can help improve communication efficiency for such remote inference tasks of physical AI, existing schedulers typically allocate uplink resources based on metrics such as channel rate or age of information and do not account for an agent's contribution to the inference task. In this paper, a novel information-value (IV)-driven scheduling framework is proposed for the remote inference tasks of physical AI systems over a bandwidth-constrained uplink. A local IV metric is defined to estimate at each agent the contribution of its observation before transmission, and a global IV metric based on the Shapley value is defined at the base station (BS) to capture the contribution of each agent relative to other agents. To compute the global IV in real time, an online stochastic approximation with O(N) complexity is proposed, and finite-time convergence guarantees are derived. Uplink channel resources are then allocated by minimizing a neurosymbolic energy function, in which the IV metrics are combined with channel and resource through logical rules. Experiments for a cooperative-perception task using a CARLA-based simulation pipeline with ray-traced wireless channel modeling, across two towns and diverse weather/lighting conditions, show that the proposed NeSyEBM scheduler can achieve around 15% higher detection accuracy than a MaxRate scheduler while using 50% less bandwidth.",
+      "authors": [
+        "Nitisha Singh",
+        "Walid Saad",
+        "Pascal Adjakplé"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Nitisha Singh",
+          "authorEntityId": "author:265921af7d1e5155",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Nitisha Singh",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Walid Saad",
+          "authorEntityId": "author:885738b890b967ad",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Walid Saad",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Pascal Adjakplé",
+          "authorEntityId": "author:82014d4759491b3e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Pascal Adjakplé",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.NI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35533",
+      "pdfUrl": "https://arxiv.org/pdf/2611.35533",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.35533",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:9500f3b7bab3d10f",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Nitisha Singh",
+        "Walid Saad",
+        "Pascal Adjakplé"
+      ],
+      "authorEntityIds": [
+        "author:265921af7d1e5155",
+        "author:885738b890b967ad",
+        "author:82014d4759491b3e"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Nitisha Singh",
+          "affiliations": []
+        },
+        {
+          "name": "Walid Saad",
+          "affiliations": []
+        },
+        {
+          "name": "Pascal Adjakplé",
           "affiliations": []
         }
       ]
