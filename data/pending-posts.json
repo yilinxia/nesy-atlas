@@ -3382,5 +3382,23 @@
     "sourceUrl": "https://www.kognitos.com/blog/",
     "discovered": "2026-12-01",
     "status": "needs-review"
+  },
+  {
+    "company": "Uniphore",
+    "title": "Autonomous AI is Now an Enterprise Reality",
+    "date": "2026-12-01",
+    "url": "https://www.uniphore.com/blog/autonomous-ai-is-now-an-enterprise-reality/",
+    "sourceUrl": "https://www.uniphore.com/blog/",
+    "discovered": "2026-12-02",
+    "status": "needs-review"
+  },
+  {
+    "company": "UnlikelyAI",
+    "title": "Dec 1, 2026 Blog What makes a policy machine-checkable? A machine-checkable policy is one whose rules can be applied automatically, to a document or a message, before a decision is made. Maria Kuroedova",
+    "date": "2026-12-01",
+    "url": "https://www.unlikely.ai/newsroom/machine-checkable-policy",
+    "sourceUrl": "https://www.unlikely.ai/newsroom",
+    "discovered": "2026-12-02",
+    "status": "needs-review"
   }
 ]
