@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T03:27:44.344Z",
+  "generatedAt": "2026-12-03T15:31:52.696Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1950,
+  "paperCount": 1959,
   "completeMetadataCount": 1373,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1645
+      "count": 1654
     },
     {
       "id": "nesy-proceedings",
@@ -2269,6 +2269,15 @@
         ]
       },
       {
+        "id": "author:52fd2d24357bef2a",
+        "name": "Chris Eliasmith",
+        "aliases": [
+          "Chris Eliasmith"
+        ],
+        "paperCount": 4,
+        "institutionIds": []
+      },
+      {
         "id": "author:5141ffe471d48263",
         "name": "Chuang Gan",
         "aliases": [
@@ -2355,6 +2364,17 @@
           "institution:5d252a0d8a866c5d",
           "institution:ab830fff584165e7",
           "institution:cf1c67afebae5548"
+        ]
+      },
+      {
+        "id": "author:a74be5486964fecc",
+        "name": "Emre Ugur",
+        "aliases": [
+          "Emre Ugur"
+        ],
+        "paperCount": 4,
+        "institutionIds": [
+          "institution:f86dba53ef72761b"
         ]
       },
       {
@@ -2448,6 +2468,18 @@
           "institution:e3a704b345a52115",
           "institution:e6405787e8a9312c",
           "institution:e8f91b1c20e54fb1"
+        ]
+      },
+      {
+        "id": "author:6aa0506fda169ad7",
+        "name": "Georgios Paliouras",
+        "aliases": [
+          "Georgios Paliouras"
+        ],
+        "paperCount": 4,
+        "institutionIds": [
+          "institution:150eb1db1c38ccd0",
+          "institution:d6605c3fcc2ab482"
         ]
       },
       {
@@ -3335,6 +3367,17 @@
         "institutionIds": []
       },
       {
+        "id": "author:f2049893dc4dfc97",
+        "name": "Alper Ahmetoglu",
+        "aliases": [
+          "Alper Ahmetoglu"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:ea49558af4070e5b"
+        ]
+      },
+      {
         "id": "author:923c0c8961d1f2c3",
         "name": "Aman Goel",
         "aliases": [
@@ -3603,15 +3646,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:52fd2d24357bef2a",
-        "name": "Chris Eliasmith",
-        "aliases": [
-          "Chris Eliasmith"
-        ],
-        "paperCount": 3,
-        "institutionIds": []
-      },
-      {
         "id": "author:1b36fd1adad574c6",
         "name": "Claudiu Leoveanu-Condrei",
         "aliases": [
@@ -3763,17 +3797,6 @@
         ]
       },
       {
-        "id": "author:a74be5486964fecc",
-        "name": "Emre Ugur",
-        "aliases": [
-          "Emre Ugur"
-        ],
-        "paperCount": 3,
-        "institutionIds": [
-          "institution:f86dba53ef72761b"
-        ]
-      },
-      {
         "id": "author:7074b9dea4fb7f94",
         "name": "Erkan Karabulut",
         "aliases": [
@@ -3914,18 +3937,6 @@
         "paperCount": 3,
         "institutionIds": [
           "institution:6897907a26009a77"
-        ]
-      },
-      {
-        "id": "author:6aa0506fda169ad7",
-        "name": "Georgios Paliouras",
-        "aliases": [
-          "Georgios Paliouras"
-        ],
-        "paperCount": 3,
-        "institutionIds": [
-          "institution:150eb1db1c38ccd0",
-          "institution:d6605c3fcc2ab482"
         ]
       },
       {
@@ -6319,17 +6330,6 @@
         ]
       },
       {
-        "id": "author:f2049893dc4dfc97",
-        "name": "Alper Ahmetoglu",
-        "aliases": [
-          "Alper Ahmetoglu"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:ea49558af4070e5b"
-        ]
-      },
-      {
         "id": "author:4a52cab557334a82",
         "name": "Ameet Soni",
         "aliases": [
@@ -6405,6 +6405,15 @@
         "institutionIds": [
           "institution:61069ad8b656fff9"
         ]
+      },
+      {
+        "id": "author:f4072e2ee5b6191b",
+        "name": "Andreas Bulling",
+        "aliases": [
+          "Andreas Bulling"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
       },
       {
         "id": "author:31e37937cdbfaa4a",
@@ -7194,6 +7203,19 @@
         ]
       },
       {
+        "id": "author:cb2b389b565f2285",
+        "name": "Claudia d'Amato",
+        "aliases": [
+          "Claudia D'amato",
+          "Claudia d'Amato"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:60f8a047b35888df",
+          "institution:ffed6296f4389dbd"
+        ]
+      },
+      {
         "id": "author:17f78c531a49162f",
         "name": "Claudio Bettini",
         "aliases": [
@@ -7661,6 +7683,15 @@
         "name": "Enkeleda Bardhi",
         "aliases": [
           "Enkeleda Bardhi"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
+        "id": "author:51d200640d08af23",
+        "name": "Erhan Oztop",
+        "aliases": [
+          "Erhan Oztop"
         ],
         "paperCount": 2,
         "institutionIds": []
@@ -11369,6 +11400,17 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:50c86a6fc102a2c1"
+        ]
+      },
+      {
+        "id": "author:757a36662a6eaf01",
+        "name": "Shaogang Gong",
+        "aliases": [
+          "Shaogang Gong"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:c5eade35ea50a856"
         ]
       },
       {
@@ -17098,15 +17140,6 @@
         ]
       },
       {
-        "id": "author:f4072e2ee5b6191b",
-        "name": "Andreas Bulling",
-        "aliases": [
-          "Andreas Bulling"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:877b136cb7e7a1f2",
         "name": "Andreas Ekelhart",
         "aliases": [
@@ -17809,6 +17842,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:d7f89fc64ed914b9",
+        "name": "Anna Penzkofer",
+        "aliases": [
+          "Anna Penzkofer"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:26455dc09fb316be",
         "name": "Anna Sofia Lippolis",
         "aliases": [
@@ -18394,6 +18436,15 @@
         "name": "Arghya Pal",
         "aliases": [
           "Arghya Pal"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:222a3f22114f6751",
+        "name": "Arijit Khan",
+        "aliases": [
+          "Arijit Khan"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -19230,6 +19281,15 @@
         "institutionIds": [
           "institution:8070cbeb756092d4"
         ]
+      },
+      {
+        "id": "author:9aaaedcbbd1290d5",
+        "name": "Azmine Toushik Wasi",
+        "aliases": [
+          "Azmine Toushik Wasi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:89ddf1ce585c7386",
@@ -20356,6 +20416,15 @@
         "institutionIds": [
           "institution:c107a95b6cb53ac5"
         ]
+      },
+      {
+        "id": "author:0a774f06e738b065",
+        "name": "Bo Zhao",
+        "aliases": [
+          "Bo Zhao"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:9bf949df9c1c7579",
@@ -22732,18 +22801,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:cb2b389b565f2285",
-        "name": "Claudia D'amato",
-        "aliases": [
-          "Claudia D'amato"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:60f8a047b35888df",
-          "institution:ffed6296f4389dbd"
-        ]
-      },
-      {
         "id": "author:cb81fa67a36009e4",
         "name": "Claudio Filipi Goncalves",
         "aliases": [
@@ -22908,6 +22965,15 @@
           "institution:36c401a3c72be9ea",
           "institution:59636e31785d1e3e"
         ]
+      },
+      {
+        "id": "author:540b5791034b04d8",
+        "name": "Constantin Ruhdorfer",
+        "aliases": [
+          "Constantin Ruhdorfer"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:b403e39401f35477",
@@ -23340,6 +23406,15 @@
         "name": "Damjan Kalajdzievski",
         "aliases": [
           "Damjan Kalajdzievski"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:4abb725724e010fb",
+        "name": "Damminda Alahakoon",
+        "aliases": [
+          "Damminda Alahakoon"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -24772,6 +24847,24 @@
         ]
       },
       {
+        "id": "author:ab2e504369f2d31f",
+        "name": "Diego Calvanese",
+        "aliases": [
+          "Diego Calvanese"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:fef68e3c6e612615",
+        "name": "Diego Collarana",
+        "aliases": [
+          "Diego Collarana"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:a4acf9aab01432a0",
         "name": "Diego Fraile-Parra",
         "aliases": [
@@ -24904,6 +24997,15 @@
         "name": "Dimitris Paparas",
         "aliases": [
           "Dimitris Paparas"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:0b9ddf8311f4c87c",
+        "name": "Dimitris Plexousakis",
+        "aliases": [
+          "Dimitris Plexousakis"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -26425,15 +26527,6 @@
         "name": "Ercan Atam",
         "aliases": [
           "Ercan Atam"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
-        "id": "author:51d200640d08af23",
-        "name": "Erhan Oztop",
-        "aliases": [
-          "Erhan Oztop"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -28551,6 +28644,15 @@
         ]
       },
       {
+        "id": "author:a6acc2db82076c50",
+        "name": "Georgios Chalkiadakis",
+        "aliases": [
+          "Georgios Chalkiadakis"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:0cc38d8f5081927f",
         "name": "Georgios Koutidis",
         "aliases": [
@@ -28693,6 +28795,15 @@
         "name": "Gheorghe Cosmin Silaghi",
         "aliases": [
           "Gheorghe Cosmin Silaghi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:54ac0fd0742f29c3",
+        "name": "Giacomo Bergami",
+        "aliases": [
+          "Giacomo Bergami"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -29230,6 +29341,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:1ef9fdba9e5403dc",
+        "name": "Graeme Damberger",
+        "aliases": [
+          "Graeme Damberger"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:a256321619c0a131",
         "name": "Graham Schelle",
         "aliases": [
@@ -29324,6 +29444,24 @@
         "name": "Grigorios Tsoumakas",
         "aliases": [
           "Grigorios Tsoumakas"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:104e23ccbfae04c3",
+        "name": "Grigoris Tsagkatakis",
+        "aliases": [
+          "Grigoris Tsagkatakis"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:4dcd7b0dbf2225ce",
+        "name": "Grigoris Tsoumakas",
+        "aliases": [
+          "Grigoris Tsoumakas"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -30243,6 +30381,15 @@
         "name": "Hanchong Zhang",
         "aliases": [
           "Hanchong Zhang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:4851dd594a6f725b",
+        "name": "Handong Zhao",
+        "aliases": [
+          "Handong Zhao"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -32832,6 +32979,15 @@
         ]
       },
       {
+        "id": "author:74296b686a0f0fee",
+        "name": "Ioannis Pitas",
+        "aliases": [
+          "Ioannis Pitas"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:a8c004369458467f",
         "name": "Ioannis Tzachristas",
         "aliases": [
@@ -33946,6 +34102,15 @@
         ]
       },
       {
+        "id": "author:f10c6d56f69d93ca",
+        "name": "Jeff Z. Pan",
+        "aliases": [
+          "Jeff Z. Pan"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:ceebb5cf849a9ff0",
         "name": "Jeffrey J Kuna",
         "aliases": [
@@ -34029,6 +34194,15 @@
           "institution:39cf4d427c46d92e",
           "institution:a6d1196e16fd779f"
         ]
+      },
+      {
+        "id": "author:9e1611ea208475c9",
+        "name": "Jens Egholm Pedersen",
+        "aliases": [
+          "Jens Egholm Pedersen"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:277c77f128d1da3d",
@@ -36909,6 +37083,15 @@
         ]
       },
       {
+        "id": "author:a8bc04ff2aa04231",
+        "name": "Joseph Sifakis",
+        "aliases": [
+          "Joseph Sifakis"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:882471df293e88b3",
         "name": "Joseph Ternasky",
         "aliases": [
@@ -39201,6 +39384,15 @@
         "name": "Kostas Hatalis",
         "aliases": [
           "Kostas Hatalis"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:804c830a3bc7e4cd",
+        "name": "Kostas Magoutis",
+        "aliases": [
+          "Kostas Magoutis"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -43326,6 +43518,15 @@
         ]
       },
       {
+        "id": "author:3c16895f52d6afd2",
+        "name": "Martin Doerr",
+        "aliases": [
+          "Martin Doerr"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:fa054bccb8bb18a9",
         "name": "Martin Eian",
         "aliases": [
@@ -43650,6 +43851,15 @@
         "institutionIds": [
           "institution:4bbc1b7d44637ee2"
         ]
+      },
+      {
+        "id": "author:0c5ea5db8d3f5008",
+        "name": "Matteo Saveriano",
+        "aliases": [
+          "Matteo Saveriano"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:cf680dfa256d7993",
@@ -44114,6 +44324,15 @@
         "institutionIds": [
           "institution:85eee734d249f6b1"
         ]
+      },
+      {
+        "id": "author:f23da38e4fe43909",
+        "name": "Md Rizwan Parvez",
+        "aliases": [
+          "Md Rizwan Parvez"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:07181212d2723e06",
@@ -47729,6 +47948,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:edd3fbf313245823",
+        "name": "Nick Bassiliades",
+        "aliases": [
+          "Nick Bassiliades"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:c52ac4c51bc6ab5d",
         "name": "Nick Haber",
         "aliases": [
@@ -48072,6 +48300,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:a6b51d8f4d9c8632",
+        "name": "Nikos Ntarmos",
+        "aliases": [
+          "Nikos Ntarmos"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:913f20ec5c1fdd0a",
         "name": "Nilanjan Dey",
         "aliases": [
@@ -48216,6 +48453,15 @@
         "institutionIds": [
           "institution:366058c27e343874"
         ]
+      },
+      {
+        "id": "author:dcf5b57441ed75e8",
+        "name": "Nisrine Ait Khayi",
+        "aliases": [
+          "Nisrine Ait Khayi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:be3d14b13ce3e590",
@@ -48823,6 +49069,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:09b12d19f43ba37b",
+        "name": "P. Michael Furlong",
+        "aliases": [
+          "P. Michael Furlong"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:09fd9ecf82b803dc",
         "name": "Paapa Kwesi Quansah",
         "aliases": [
@@ -48926,6 +49181,15 @@
           "institution:cba6d305fcebbe08",
           "institution:cd887bf808040e61"
         ]
+      },
+      {
+        "id": "author:06e429f6384384d1",
+        "name": "Panos Vassiliadis",
+        "aliases": [
+          "Panos Vassiliadis"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:6d63e1d83f4e3d00",
@@ -49991,6 +50255,15 @@
         ]
       },
       {
+        "id": "author:361fc11c676b3936",
+        "name": "Peter Michael Furlong",
+        "aliases": [
+          "Peter Michael Furlong"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:0dd81cbe8bb43d20",
         "name": "Peter O'hearn",
         "aliases": [
@@ -50368,6 +50641,15 @@
         "institutionIds": [
           "institution:4eb14e462916c5fe"
         ]
+      },
+      {
+        "id": "author:4ba3f98eb4d7d1cc",
+        "name": "Pivithuru Thejan Amarasinghe",
+        "aliases": [
+          "Pivithuru Thejan Amarasinghe"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:f597cd2e8e7c3742",
@@ -52233,6 +52515,15 @@
         ]
       },
       {
+        "id": "author:b692c60a8838bbcd",
+        "name": "Riashat Islam",
+        "aliases": [
+          "Riashat Islam"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:a7dd377ce96f62aa",
         "name": "Ricardo Córdoba",
         "aliases": [
@@ -53831,6 +54122,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:4672cd96e9437495",
+        "name": "Sadia Tasnim Meem",
+        "aliases": [
+          "Sadia Tasnim Meem"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:c011b67c336dc067",
         "name": "Sadiq Qara",
         "aliases": [
@@ -55281,6 +55581,15 @@
         ]
       },
       {
+        "id": "author:73ed9401e449a9b5",
+        "name": "Shang-Ling Jui",
+        "aliases": [
+          "Shang-Ling Jui"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:cd2b6dbc4d4f7ebd",
         "name": "Shang-Wei Lin",
         "aliases": [
@@ -55408,17 +55717,6 @@
         ],
         "paperCount": 1,
         "institutionIds": []
-      },
-      {
-        "id": "author:757a36662a6eaf01",
-        "name": "Shaogang Gong",
-        "aliases": [
-          "Shaogang Gong"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:c5eade35ea50a856"
-        ]
       },
       {
         "id": "author:4f38be8bbf962a11",
@@ -58180,6 +58478,15 @@
         ]
       },
       {
+        "id": "author:87878ef12e440cd8",
+        "name": "Su Nguyen",
+        "aliases": [
+          "Su Nguyen"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:da2ba599b0011c8a",
         "name": "Subash Neupane",
         "aliases": [
@@ -58735,6 +59042,15 @@
         "name": "Taco Cohen",
         "aliases": [
           "Taco Cohen"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:8a0055b5d100c0ce",
+        "name": "Tadahiro Taniguchi",
+        "aliases": [
+          "Tadahiro Taniguchi"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -65089,6 +65405,15 @@
         ]
       },
       {
+        "id": "author:cd9e57aefcc775dd",
+        "name": "Yannis Ioannidis",
+        "aliases": [
+          "Yannis Ioannidis"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:7e5a76d8ebb9e27b",
         "name": "Yannis Kevrekidis",
         "aliases": [
@@ -65098,6 +65423,15 @@
         "institutionIds": [
           "institution:c952a08fdb0ff916"
         ]
+      },
+      {
+        "id": "author:31bd4b63353ac647",
+        "name": "Yannis Tzitzikas",
+        "aliases": [
+          "Yannis Tzitzikas"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:06cbb478db271c5d",
@@ -66986,6 +67320,15 @@
         ]
       },
       {
+        "id": "author:38bc0a176e34a8f7",
+        "name": "Yu Kong",
+        "aliases": [
+          "Yu Kong"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:3d4610e468c744c6",
         "name": "Yu Lu",
         "aliases": [
@@ -67115,6 +67458,15 @@
         "institutionIds": [
           "institution:87d9a45b3389372f"
         ]
+      },
+      {
+        "id": "author:fd27386d00b21897",
+        "name": "Yuan Sun",
+        "aliases": [
+          "Yuan Sun"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:816988f38f619261",
@@ -67763,6 +68115,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:013ea4dac3a4b1f7",
+        "name": "Yujiang Pu",
+        "aliases": [
+          "Yujiang Pu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:5882de6f397077ee",
         "name": "Yujie Liu",
         "aliases": [
@@ -67810,6 +68171,15 @@
         "name": "Yukai Huang",
         "aliases": [
           "Yukai Huang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:a9f841b5e22228a2",
+        "name": "Yukie Nagai",
+        "aliases": [
+          "Yukie Nagai"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -70759,6 +71129,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:508daa3a97fda121",
+        "name": "Zixu Cheng",
+        "aliases": [
+          "Zixu Cheng"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:a725d42ac9820150",
         "name": "Zixu Yang",
         "aliases": [
@@ -72187,15 +72566,6 @@
         "name": "Jan Swidzinski",
         "aliases": [
           "Jan Swidzinski"
-        ],
-        "paperCount": 0,
-        "institutionIds": []
-      },
-      {
-        "id": "author:f10c6d56f69d93ca",
-        "name": "Jeff Z. Pan",
-        "aliases": [
-          "Jeff Z. Pan"
         ],
         "paperCount": 0,
         "institutionIds": []
@@ -148972,7 +149342,7 @@
       "authors": [
         "Ivan Diliso",
         "Roberto Barile",
-        "Claudia D'amato",
+        "Claudia d'Amato",
         "Nicola Fanizzi"
       ],
       "authorAffiliations": [
@@ -149005,7 +149375,7 @@
           ]
         },
         {
-          "name": "Claudia D'amato",
+          "name": "Claudia d'Amato",
           "authorEntityId": "author:cb2b389b565f2285",
           "affiliations": [
             "University of Bari Aldo Moro",
@@ -392310,6 +392680,1194 @@
         },
         {
           "name": "Pascal Adjakplé",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.02965",
+      "title": "Neuro-Symbolic Verification and Refinement for LLM-Based Optimisation Modelling",
+      "abstract": "Optimisation supports decision-making across diverse domains, yet translating real-world problems into mathematical models remains expertise-intensive. Large language models (LLMs) offer opportunities to automate this process, but verifying model correctness remains challenging. Manually verifying an entire mathematical model requires significant optimisation expertise, while automated verification often relies on ground-truth models or optimal objective values, which are typically unavailable for real-world problems. Here we propose a neuro-symbolic framework for verifying and refining LLM-generated mathematical models. Problem-specific requirements are extracted as simple textual rules that a human can easily verify, and then transformed into symbolic rules. Each symbolic rule is then checked against the mathematical model using a satisfiability solver. When a rule is violated, the solver identifies the semantic inconsistency and returns a counterexample, which guides the LLM in refining the model iteratively. Experiments on two benchmark datasets show that the framework identifies semantic modelling errors and increases the accuracy of generated models from 82.3% to 96.8% and from 30.9% to 49.1%. Furthermore, the framework also outperforms four existing feedback-based refinement methods on both datasets.",
+      "authors": [
+        "Pivithuru Thejan Amarasinghe",
+        "Su Nguyen",
+        "Yuan Sun",
+        "Damminda Alahakoon"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Pivithuru Thejan Amarasinghe",
+          "authorEntityId": "author:4ba3f98eb4d7d1cc",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Pivithuru Thejan Amarasinghe",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Su Nguyen",
+          "authorEntityId": "author:87878ef12e440cd8",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Su Nguyen",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Yuan Sun",
+          "authorEntityId": "author:fd27386d00b21897",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yuan Sun",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Damminda Alahakoon",
+          "authorEntityId": "author:4abb725724e010fb",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Damminda Alahakoon",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.02965",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02965",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.02965",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:cab39499c5b631e2",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Pivithuru Thejan Amarasinghe",
+        "Su Nguyen",
+        "Yuan Sun",
+        "Damminda Alahakoon"
+      ],
+      "authorEntityIds": [
+        "author:4ba3f98eb4d7d1cc",
+        "author:87878ef12e440cd8",
+        "author:fd27386d00b21897",
+        "author:4abb725724e010fb"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Pivithuru Thejan Amarasinghe",
+          "affiliations": []
+        },
+        {
+          "name": "Su Nguyen",
+          "affiliations": []
+        },
+        {
+          "name": "Yuan Sun",
+          "affiliations": []
+        },
+        {
+          "name": "Damminda Alahakoon",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.02684",
+      "title": "LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation",
+      "abstract": "Accurately rendering temporal composition is fundamental to text-to-video (T2V) generation. While recent efforts incorporate temporal structure for long-horizon coherence, the intrinsic temporal understanding capability of T2V models remains underexplored. We observe that current models still struggle to respect canonical operators such as before and after, usually accompanied by missing entities and incorrect action binding. In this work, we propose LogicDirector, a test-time guidance framework that enforces temporal composition through executable logical specifications. By translating text prompts into first-order logic constraints over attention-derived evidence, LogicDirector constructs a neuro-symbolic verifier to evaluate noisy latent states during diffusion sampling for entity grounding, action binding, and temporal adherence. To enforce these constraints without expensive gradient-based optimization, we introduce a gradient-free Best-of-n latent search strategy, which preserves the model's native diffusion dynamics while steering logical satisfaction. To systematically study operator-level temporal composition, we curate TempBench, a diagnostic benchmark spanning four canonical relations, together with a hierarchical evaluation protocol that disentangles entity existence, event realization, and temporal correctness. Experiments on CogVideoX and Wan 2.1 demonstrate that our method significantly improves temporal composition while maintaining visual fidelity. Code will be released at our project page.",
+      "authors": [
+        "Yujiang Pu",
+        "Zixu Cheng",
+        "Shaogang Gong",
+        "Handong Zhao",
+        "Yu Kong"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Yujiang Pu",
+          "authorEntityId": "author:013ea4dac3a4b1f7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yujiang Pu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Zixu Cheng",
+          "authorEntityId": "author:508daa3a97fda121",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zixu Cheng",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Shaogang Gong",
+          "authorEntityId": "author:757a36662a6eaf01",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Shaogang Gong",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Handong Zhao",
+          "authorEntityId": "author:4851dd594a6f725b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Handong Zhao",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Yu Kong",
+          "authorEntityId": "author:38bc0a176e34a8f7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yu Kong",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02684",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02684",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.02684",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:dcdf7b34dd885ce2",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Yujiang Pu",
+        "Zixu Cheng",
+        "Shaogang Gong",
+        "Handong Zhao",
+        "Yu Kong"
+      ],
+      "authorEntityIds": [
+        "author:013ea4dac3a4b1f7",
+        "author:508daa3a97fda121",
+        "author:757a36662a6eaf01",
+        "author:4851dd594a6f725b",
+        "author:38bc0a176e34a8f7"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Yujiang Pu",
+          "affiliations": []
+        },
+        {
+          "name": "Zixu Cheng",
+          "affiliations": []
+        },
+        {
+          "name": "Shaogang Gong",
+          "affiliations": []
+        },
+        {
+          "name": "Handong Zhao",
+          "affiliations": []
+        },
+        {
+          "name": "Yu Kong",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.02137",
+      "title": "Model Predictive Control with Spatial Semantic Pointers",
+      "abstract": "Model-predictive control (MPC) requires repeated path integral evaluation, which is computationally expensive and difficult to parallelize on conventional hardware. Prior neuromorphic approaches to MPC accelerate the optimization step directly, but remain limited to convex, quadratic cost functions. Vector symbolic algebras (VSAs) provide a structured, high-dimensional representation that linearizes cost evaluation into a single inner product, replacing sequential trajectory integration with a learned linear map. Candidate trajectory evaluation is trivially batched in VSA space, reducing to a single matrix-vector product. We demonstrate that both the trajectory prediction and cost evaluation can be expressed in VSA space using a neural network, achieving a $1.5$--$1.9\\times$ speedup over forward-simulation when candidates are evaluated sequentially and a $4.0$--$7.3\\times$ speedup over an equally batched forward simulation pipeline on a GPU, at a measurable cost in control quality, tested on pendulum and skid-steer navigation tasks. Our representation is algebraically structured, interpretable, and, because it is a neurosymbolic technique, naturally maps onto neuromorphic hardware, where parallel execution is expected to yield substantial further gains.",
+      "authors": [
+        "Jens Egholm Pedersen",
+        "Graeme Damberger",
+        "Chris Eliasmith",
+        "Peter Michael Furlong"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Jens Egholm Pedersen",
+          "authorEntityId": "author:9e1611ea208475c9",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jens Egholm Pedersen",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Graeme Damberger",
+          "authorEntityId": "author:1ef9fdba9e5403dc",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Graeme Damberger",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Chris Eliasmith",
+          "authorEntityId": "author:52fd2d24357bef2a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Chris Eliasmith",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Peter Michael Furlong",
+          "authorEntityId": "author:361fc11c676b3936",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Peter Michael Furlong",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.NE",
+        "eess.SY"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02137",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02137",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.02137",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:eaa489f39cf11956",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Jens Egholm Pedersen",
+        "Graeme Damberger",
+        "Chris Eliasmith",
+        "Peter Michael Furlong"
+      ],
+      "authorEntityIds": [
+        "author:9e1611ea208475c9",
+        "author:1ef9fdba9e5403dc",
+        "author:52fd2d24357bef2a",
+        "author:361fc11c676b3936"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Jens Egholm Pedersen",
+          "affiliations": []
+        },
+        {
+          "name": "Graeme Damberger",
+          "affiliations": []
+        },
+        {
+          "name": "Chris Eliasmith",
+          "affiliations": []
+        },
+        {
+          "name": "Peter Michael Furlong",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.00610",
+      "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
+      "abstract": "The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypothesis space distilled from a 200-instance EChO benchmark, coupled with HumanLM, chosen specifically to ground qualitative emotional and behavioral evidence without the semantic drift of standard autoregressive LLMs. The framework evaluates team responses across five psychologically grounded dimensions: emotional stage, energy, attitude, EVLN response, and resistance type. Experimental results demonstrate high rule-adherence faithfulness, reaching 97.9%, while characterizing a quantified rule-adherence-performance trade-off. These findings demonstrate that higher-order symbolic constraints enable explainable behavioral prediction across multidimensional psychological constructs, establishing a quantifiable benchmark for neuro-symbolic execution faithfulness.",
+      "authors": [
+        "Nisrine Ait Khayi"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Nisrine Ait Khayi",
+          "authorEntityId": "author:dcf5b57441ed75e8",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Nisrine Ait Khayi",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00610",
+      "pdfUrl": "https://arxiv.org/pdf/2612.00610",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.00610",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:b49d56f73130889c",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Nisrine Ait Khayi"
+      ],
+      "authorEntityIds": [
+        "author:dcf5b57441ed75e8"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Nisrine Ait Khayi",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.00190",
+      "title": "Large Language and Vision-Language Models as World Models: A Survey",
+      "abstract": "Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering pixel-space generative simulators, latent-space predictive architectures, neuro-symbolic and code-coupled models, autoregressive foundation models, and hybrid mixtures of world models; and an application taxonomy covering autonomous driving, embodied robotics, interactive simulation and gaming, and social and agentic simulation. Synthesizing recent works, we conclude that although autoregressive transformers exhibit emergent topological and causal reasoning, robust physical world modeling requires moving beyond next-token prediction toward hybrid architectures that integrate generative diffusion models with symbolic grounding.",
+      "authors": [
+        "Azmine Toushik Wasi",
+        "Sadia Tasnim Meem",
+        "Riashat Islam",
+        "Md Rizwan Parvez"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Azmine Toushik Wasi",
+          "authorEntityId": "author:9aaaedcbbd1290d5",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Azmine Toushik Wasi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Sadia Tasnim Meem",
+          "authorEntityId": "author:4672cd96e9437495",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sadia Tasnim Meem",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Riashat Islam",
+          "authorEntityId": "author:b692c60a8838bbcd",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Riashat Islam",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Md Rizwan Parvez",
+          "authorEntityId": "author:f23da38e4fe43909",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Md Rizwan Parvez",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00190",
+      "pdfUrl": "https://arxiv.org/pdf/2612.00190",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.00190",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:f27761dfefcb215d",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Azmine Toushik Wasi",
+        "Sadia Tasnim Meem",
+        "Riashat Islam",
+        "Md Rizwan Parvez"
+      ],
+      "authorEntityIds": [
+        "author:9aaaedcbbd1290d5",
+        "author:4672cd96e9437495",
+        "author:b692c60a8838bbcd",
+        "author:f23da38e4fe43909"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Azmine Toushik Wasi",
+          "affiliations": []
+        },
+        {
+          "name": "Sadia Tasnim Meem",
+          "affiliations": []
+        },
+        {
+          "name": "Riashat Islam",
+          "affiliations": []
+        },
+        {
+          "name": "Md Rizwan Parvez",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.00082",
+      "title": "Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges",
+      "abstract": "This paper examines the emerging field of Neuro-Symbolic Robotics by systematically mapping the strengths and limitations of existing neuro-symbolic robotic systems onto a novel taxonomy. Our taxonomy is motivated by a core question in cognitive and developmental robotics: how should neural and symbolic processes be organized to produce robots that can learn, develop, and reason as intelligent agents do, given that symbols are not passively received but actively constructed through embodied sensorimotor experience. With this we aim to identify open challenges and promising research directions toward robust, fully autonomous, and reasoning-capable robots. In this paper, by examining the robotic works that combine, in a variety of patterns, neural networks with symbolic systems, we classify them into four main categories of intertwined (A), coupled (B), neuro-symbolic translation (C), and non-uniform neuro-robotic systems (D), and provide an in-depth analysis to elicit their potential for the future of robotics. Based on this analysis, we conclude that coupled neuro-symbolic robotic approaches offer the strongest capabilities for robot control and motion planning, and hence represent the most capable paradigm for addressing the breadth of real-world robotic challenges. Neuro-symbolic translation-based robotic studies, by naturally integrating safety into learning, provide formal verification and correctness guarantees, albeit currently having limited practical applicability. Finally, intertwined neuro-symbolic robotics adopts a cognitively inspired, developmental perspective to bridge neural and symbolic paradigms; yet, despite its transformative potential, its capacity to trigger an architectural paradigm shift has yet to be demonstrated.",
+      "authors": [
+        "Emre Ugur",
+        "Alper Ahmetoglu",
+        "Yukie Nagai",
+        "Tadahiro Taniguchi",
+        "Matteo Saveriano",
+        "Erhan Oztop"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Emre Ugur",
+          "authorEntityId": "author:a74be5486964fecc",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Emre Ugur",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Alper Ahmetoglu",
+          "authorEntityId": "author:f2049893dc4dfc97",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Alper Ahmetoglu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Yukie Nagai",
+          "authorEntityId": "author:a9f841b5e22228a2",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yukie Nagai",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Tadahiro Taniguchi",
+          "authorEntityId": "author:8a0055b5d100c0ce",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Tadahiro Taniguchi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Matteo Saveriano",
+          "authorEntityId": "author:0c5ea5db8d3f5008",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Matteo Saveriano",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Erhan Oztop",
+          "authorEntityId": "author:51d200640d08af23",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Erhan Oztop",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LO",
+        "cs.NE"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00082",
+      "pdfUrl": "https://arxiv.org/pdf/2612.00082",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.00082",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:bca5bfb89f0dd330",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Emre Ugur",
+        "Alper Ahmetoglu",
+        "Yukie Nagai",
+        "Tadahiro Taniguchi",
+        "Matteo Saveriano",
+        "Erhan Oztop"
+      ],
+      "authorEntityIds": [
+        "author:a74be5486964fecc",
+        "author:f2049893dc4dfc97",
+        "author:a9f841b5e22228a2",
+        "author:8a0055b5d100c0ce",
+        "author:0c5ea5db8d3f5008",
+        "author:51d200640d08af23"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Emre Ugur",
+          "affiliations": []
+        },
+        {
+          "name": "Alper Ahmetoglu",
+          "affiliations": []
+        },
+        {
+          "name": "Yukie Nagai",
+          "affiliations": []
+        },
+        {
+          "name": "Tadahiro Taniguchi",
+          "affiliations": []
+        },
+        {
+          "name": "Matteo Saveriano",
+          "affiliations": []
+        },
+        {
+          "name": "Erhan Oztop",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.41478",
+      "title": "AGrEe: a NeSy Automatic Gradient Engine",
+      "abstract": "The Automatic GRadient Engine (AGrEe) offers an adaptive pipeline seamlessly supporting both sparse and dense tensor inputs, while also providing tensors or loss functions as output layer nodes. By enhancing JIT-compile time and computation graph compression by reducing the computation node size as well as providing novel solutions to efficiently compute Einstein Sum queries, we offer a solution outperforming PyTorch even when JIT compiled over C++. We also offer ForESum, a learning-driven query plan algorithm using learning-based agents to estimate the best kernel composition to be picked to schedule.",
+      "authors": [
+        "Giacomo Bergami"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Giacomo Bergami",
+          "authorEntityId": "author:54ac0fd0742f29c3",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Giacomo Bergami",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "NeSy"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41478",
+      "pdfUrl": "https://arxiv.org/pdf/2611.41478",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.41478",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:aedd4919a92b7ed9",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Giacomo Bergami"
+      ],
+      "authorEntityIds": [
+        "author:54ac0fd0742f29c3"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Giacomo Bergami",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.41223",
+      "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+      "abstract": "AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledge is grounded, in how it shares knowledge with other agents, and in how much we can trust its actions. This white paper is the joint statement of the speakers and panelists of the Olympia AI Data Infrastructure Summit 2026 (Heraklion, Crete, 4--5 November 2026), which brought together researchers in knowledge representation, AI agents and data management, and industrial research and development leaders. We state eleven shared principles, summarise the state of the art on enterprise ontologies, neuro-symbolic knowledge engineering, agent memory, trustworthy autonomy and data infrastructure, introduce a reference view and a minimal formal vocabulary that connects these topics, and formulate the open questions and shared intentions that we consider most important. Our central position is that agent memory is a decision problem over information, not merely a storage problem, and that ontologies and knowledge graphs are best seen as a reliability and structure layer inside hybrid memory architectures.",
+      "authors": [
+        "Yannis Tzitzikas",
+        "Nikos Ntarmos",
+        "Nick Bassiliades",
+        "Diego Calvanese",
+        "Georgios Chalkiadakis",
+        "Diego Collarana",
+        "Claudia d'Amato",
+        "Martin Doerr",
+        "Yannis Ioannidis",
+        "Shang-Ling Jui",
+        "Arijit Khan",
+        "Kostas Magoutis",
+        "Georgios Paliouras",
+        "Jeff Z. Pan",
+        "Ioannis Pitas",
+        "Dimitris Plexousakis",
+        "Joseph Sifakis",
+        "Grigoris Tsagkatakis",
+        "Grigoris Tsoumakas",
+        "Panos Vassiliadis",
+        "Bo Zhao"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Yannis Tzitzikas",
+          "authorEntityId": "author:31bd4b63353ac647",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yannis Tzitzikas",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Nikos Ntarmos",
+          "authorEntityId": "author:a6b51d8f4d9c8632",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Nikos Ntarmos",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Nick Bassiliades",
+          "authorEntityId": "author:edd3fbf313245823",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Nick Bassiliades",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Diego Calvanese",
+          "authorEntityId": "author:ab2e504369f2d31f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Diego Calvanese",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Georgios Chalkiadakis",
+          "authorEntityId": "author:a6acc2db82076c50",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Georgios Chalkiadakis",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Diego Collarana",
+          "authorEntityId": "author:fef68e3c6e612615",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Diego Collarana",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Claudia d'Amato",
+          "authorEntityId": "author:cb2b389b565f2285",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Claudia d'Amato",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Martin Doerr",
+          "authorEntityId": "author:3c16895f52d6afd2",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Martin Doerr",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Yannis Ioannidis",
+          "authorEntityId": "author:cd9e57aefcc775dd",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yannis Ioannidis",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Shang-Ling Jui",
+          "authorEntityId": "author:73ed9401e449a9b5",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Shang-Ling Jui",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Arijit Khan",
+          "authorEntityId": "author:222a3f22114f6751",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Arijit Khan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Kostas Magoutis",
+          "authorEntityId": "author:804c830a3bc7e4cd",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Kostas Magoutis",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Georgios Paliouras",
+          "authorEntityId": "author:6aa0506fda169ad7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Georgios Paliouras",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jeff Z. Pan",
+          "authorEntityId": "author:f10c6d56f69d93ca",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jeff Z. Pan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Ioannis Pitas",
+          "authorEntityId": "author:74296b686a0f0fee",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ioannis Pitas",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Dimitris Plexousakis",
+          "authorEntityId": "author:0b9ddf8311f4c87c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Dimitris Plexousakis",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Joseph Sifakis",
+          "authorEntityId": "author:a8bc04ff2aa04231",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Joseph Sifakis",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Grigoris Tsagkatakis",
+          "authorEntityId": "author:104e23ccbfae04c3",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Grigoris Tsagkatakis",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Grigoris Tsoumakas",
+          "authorEntityId": "author:4dcd7b0dbf2225ce",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Grigoris Tsoumakas",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Panos Vassiliadis",
+          "authorEntityId": "author:06e429f6384384d1",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Panos Vassiliadis",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Bo Zhao",
+          "authorEntityId": "author:0a774f06e738b065",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Bo Zhao",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41223",
+      "pdfUrl": "https://arxiv.org/pdf/2611.41223",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.41223",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:010ee6a4efc37fdd",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Yannis Tzitzikas",
+        "Nikos Ntarmos",
+        "Nick Bassiliades",
+        "Diego Calvanese",
+        "Georgios Chalkiadakis",
+        "Diego Collarana",
+        "Claudia d'Amato",
+        "Martin Doerr",
+        "Yannis Ioannidis",
+        "Shang-Ling Jui",
+        "Arijit Khan",
+        "Kostas Magoutis",
+        "Georgios Paliouras",
+        "Jeff Z. Pan",
+        "Ioannis Pitas",
+        "Dimitris Plexousakis",
+        "Joseph Sifakis",
+        "Grigoris Tsagkatakis",
+        "Grigoris Tsoumakas",
+        "Panos Vassiliadis",
+        "Bo Zhao"
+      ],
+      "authorEntityIds": [
+        "author:31bd4b63353ac647",
+        "author:a6b51d8f4d9c8632",
+        "author:edd3fbf313245823",
+        "author:ab2e504369f2d31f",
+        "author:a6acc2db82076c50",
+        "author:fef68e3c6e612615",
+        "author:cb2b389b565f2285",
+        "author:3c16895f52d6afd2",
+        "author:cd9e57aefcc775dd",
+        "author:73ed9401e449a9b5",
+        "author:222a3f22114f6751",
+        "author:804c830a3bc7e4cd",
+        "author:6aa0506fda169ad7",
+        "author:f10c6d56f69d93ca",
+        "author:74296b686a0f0fee",
+        "author:0b9ddf8311f4c87c",
+        "author:a8bc04ff2aa04231",
+        "author:104e23ccbfae04c3",
+        "author:4dcd7b0dbf2225ce",
+        "author:06e429f6384384d1",
+        "author:0a774f06e738b065"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Yannis Tzitzikas",
+          "affiliations": []
+        },
+        {
+          "name": "Nikos Ntarmos",
+          "affiliations": []
+        },
+        {
+          "name": "Nick Bassiliades",
+          "affiliations": []
+        },
+        {
+          "name": "Diego Calvanese",
+          "affiliations": []
+        },
+        {
+          "name": "Georgios Chalkiadakis",
+          "affiliations": []
+        },
+        {
+          "name": "Diego Collarana",
+          "affiliations": []
+        },
+        {
+          "name": "Claudia d'Amato",
+          "affiliations": []
+        },
+        {
+          "name": "Martin Doerr",
+          "affiliations": []
+        },
+        {
+          "name": "Yannis Ioannidis",
+          "affiliations": []
+        },
+        {
+          "name": "Shang-Ling Jui",
+          "affiliations": []
+        },
+        {
+          "name": "Arijit Khan",
+          "affiliations": []
+        },
+        {
+          "name": "Kostas Magoutis",
+          "affiliations": []
+        },
+        {
+          "name": "Georgios Paliouras",
+          "affiliations": []
+        },
+        {
+          "name": "Jeff Z. Pan",
+          "affiliations": []
+        },
+        {
+          "name": "Ioannis Pitas",
+          "affiliations": []
+        },
+        {
+          "name": "Dimitris Plexousakis",
+          "affiliations": []
+        },
+        {
+          "name": "Joseph Sifakis",
+          "affiliations": []
+        },
+        {
+          "name": "Grigoris Tsagkatakis",
+          "affiliations": []
+        },
+        {
+          "name": "Grigoris Tsoumakas",
+          "affiliations": []
+        },
+        {
+          "name": "Panos Vassiliadis",
+          "affiliations": []
+        },
+        {
+          "name": "Bo Zhao",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2611.40967",
+      "title": "CORA: Cognitive Representations for Recurrent Episodic Memory in Reinforcement Learning",
+      "abstract": "Effective episodic memory remains a challenge for agents operating in complex, partially observable environments. We present CORA: a cognitive representation agent that addresses this issue with a neuro-symbolic encoding, enabling a recurrent episodic memory unit. CORA encodes local observations into a compact neuro-symbolic representation inspired by cognitive maps found in the brain, enabling structured generalization while retaining human-interpretable concepts. Instead of training recurrent layers (LSTM, GRU) or costly external memory modules, CORA encodes episodic memory with fixed, recurrent, circulant matrices, providing direct memory retrieval and bounded memory costs. Crucially, this memory representation remains interpretable and supports full reconstruction. Empirically, CORA shows sample efficient and robust performance on MiniGrid benchmarks, including the challenging MemoryS11 task. The proposed model has fewer free parameters than the baseline models, and consequently runs up to 1.3 $\\times$ faster. Further, CORA's memory representations remain fully interpretable, which leads to 19.5 percentage points better probing performance than the Mamba2 baseline.",
+      "authors": [
+        "Anna Penzkofer",
+        "P. Michael Furlong",
+        "Constantin Ruhdorfer",
+        "Andreas Bulling"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Anna Penzkofer",
+          "authorEntityId": "author:d7f89fc64ed914b9",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Anna Penzkofer",
+          "rawAffiliations": []
+        },
+        {
+          "name": "P. Michael Furlong",
+          "authorEntityId": "author:09b12d19f43ba37b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "P. Michael Furlong",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Constantin Ruhdorfer",
+          "authorEntityId": "author:540b5791034b04d8",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Constantin Ruhdorfer",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Andreas Bulling",
+          "authorEntityId": "author:f4072e2ee5b6191b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Andreas Bulling",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40967",
+      "pdfUrl": "https://arxiv.org/pdf/2611.40967",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2611.40967",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:044e7012636aade7",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Anna Penzkofer",
+        "P. Michael Furlong",
+        "Constantin Ruhdorfer",
+        "Andreas Bulling"
+      ],
+      "authorEntityIds": [
+        "author:d7f89fc64ed914b9",
+        "author:09b12d19f43ba37b",
+        "author:540b5791034b04d8",
+        "author:f4072e2ee5b6191b"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Anna Penzkofer",
+          "affiliations": []
+        },
+        {
+          "name": "P. Michael Furlong",
+          "affiliations": []
+        },
+        {
+          "name": "Constantin Ruhdorfer",
+          "affiliations": []
+        },
+        {
+          "name": "Andreas Bulling",
           "affiliations": []
         }
       ]

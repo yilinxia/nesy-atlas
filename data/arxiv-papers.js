@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-01T03:27:43.761Z",
-  "cursorAt": "2026-12-01T03:27:43.761Z",
+  "generatedAt": "2026-12-03T15:31:52.248Z",
+  "cursorAt": "2026-12-03T15:31:52.248Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-11-29T21:06:08.252Z",
   "keywords": [
@@ -15,11 +15,489 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-11-29T21:06:08.252Z",
-  "windowStart": "2026-11-22T21:06:08.252Z",
+  "previousSnapshotAt": "2026-12-01T03:27:43.761Z",
+  "windowStart": "2026-11-24T03:27:43.761Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.02965",
+    "title": "Neuro-Symbolic Verification and Refinement for LLM-Based Optimisation Modelling",
+    "abstract": "Optimisation supports decision-making across diverse domains, yet translating real-world problems into mathematical models remains expertise-intensive. Large language models (LLMs) offer opportunities to automate this process, but verifying model correctness remains challenging. Manually verifying an entire mathematical model requires significant optimisation expertise, while automated verification often relies on ground-truth models or optimal objective values, which are typically unavailable for real-world problems. Here we propose a neuro-symbolic framework for verifying and refining LLM-generated mathematical models. Problem-specific requirements are extracted as simple textual rules that a human can easily verify, and then transformed into symbolic rules. Each symbolic rule is then checked against the mathematical model using a satisfiability solver. When a rule is violated, the solver identifies the semantic inconsistency and returns a counterexample, which guides the LLM in refining the model iteratively. Experiments on two benchmark datasets show that the framework identifies semantic modelling errors and increases the accuracy of generated models from 82.3% to 96.8% and from 30.9% to 49.1%. Furthermore, the framework also outperforms four existing feedback-based refinement methods on both datasets.",
+    "authors": [
+      "Pivithuru Thejan Amarasinghe",
+      "Su Nguyen",
+      "Yuan Sun",
+      "Damminda Alahakoon"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Pivithuru Thejan Amarasinghe",
+        "affiliations": []
+      },
+      {
+        "name": "Su Nguyen",
+        "affiliations": []
+      },
+      {
+        "name": "Yuan Sun",
+        "affiliations": []
+      },
+      {
+        "name": "Damminda Alahakoon",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.02965",
+    "pdfUrl": "https://arxiv.org/pdf/2612.02965",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.02684",
+    "title": "LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation",
+    "abstract": "Accurately rendering temporal composition is fundamental to text-to-video (T2V) generation. While recent efforts incorporate temporal structure for long-horizon coherence, the intrinsic temporal understanding capability of T2V models remains underexplored. We observe that current models still struggle to respect canonical operators such as before and after, usually accompanied by missing entities and incorrect action binding. In this work, we propose LogicDirector, a test-time guidance framework that enforces temporal composition through executable logical specifications. By translating text prompts into first-order logic constraints over attention-derived evidence, LogicDirector constructs a neuro-symbolic verifier to evaluate noisy latent states during diffusion sampling for entity grounding, action binding, and temporal adherence. To enforce these constraints without expensive gradient-based optimization, we introduce a gradient-free Best-of-n latent search strategy, which preserves the model's native diffusion dynamics while steering logical satisfaction. To systematically study operator-level temporal composition, we curate TempBench, a diagnostic benchmark spanning four canonical relations, together with a hierarchical evaluation protocol that disentangles entity existence, event realization, and temporal correctness. Experiments on CogVideoX and Wan 2.1 demonstrate that our method significantly improves temporal composition while maintaining visual fidelity. Code will be released at our project page.",
+    "authors": [
+      "Yujiang Pu",
+      "Zixu Cheng",
+      "Shaogang Gong",
+      "Handong Zhao",
+      "Yu Kong"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Yujiang Pu",
+        "affiliations": []
+      },
+      {
+        "name": "Zixu Cheng",
+        "affiliations": []
+      },
+      {
+        "name": "Shaogang Gong",
+        "affiliations": []
+      },
+      {
+        "name": "Handong Zhao",
+        "affiliations": []
+      },
+      {
+        "name": "Yu Kong",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.CV"
+    ],
+    "primaryCategory": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.02684",
+    "pdfUrl": "https://arxiv.org/pdf/2612.02684",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.02137",
+    "title": "Model Predictive Control with Spatial Semantic Pointers",
+    "abstract": "Model-predictive control (MPC) requires repeated path integral evaluation, which is computationally expensive and difficult to parallelize on conventional hardware. Prior neuromorphic approaches to MPC accelerate the optimization step directly, but remain limited to convex, quadratic cost functions. Vector symbolic algebras (VSAs) provide a structured, high-dimensional representation that linearizes cost evaluation into a single inner product, replacing sequential trajectory integration with a learned linear map. Candidate trajectory evaluation is trivially batched in VSA space, reducing to a single matrix-vector product. We demonstrate that both the trajectory prediction and cost evaluation can be expressed in VSA space using a neural network, achieving a $1.5$--$1.9\\times$ speedup over forward-simulation when candidates are evaluated sequentially and a $4.0$--$7.3\\times$ speedup over an equally batched forward simulation pipeline on a GPU, at a measurable cost in control quality, tested on pendulum and skid-steer navigation tasks. Our representation is algebraically structured, interpretable, and, because it is a neurosymbolic technique, naturally maps onto neuromorphic hardware, where parallel execution is expected to yield substantial further gains.",
+    "authors": [
+      "Jens Egholm Pedersen",
+      "Graeme Damberger",
+      "Chris Eliasmith",
+      "Peter Michael Furlong"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Jens Egholm Pedersen",
+        "affiliations": []
+      },
+      {
+        "name": "Graeme Damberger",
+        "affiliations": []
+      },
+      {
+        "name": "Chris Eliasmith",
+        "affiliations": []
+      },
+      {
+        "name": "Peter Michael Furlong",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.NE",
+      "eess.SY"
+    ],
+    "primaryCategory": "cs.NE",
+    "url": "https://arxiv.org/abs/2612.02137",
+    "pdfUrl": "https://arxiv.org/pdf/2612.02137",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neurosymbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.00610",
+    "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
+    "abstract": "The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypothesis space distilled from a 200-instance EChO benchmark, coupled with HumanLM, chosen specifically to ground qualitative emotional and behavioral evidence without the semantic drift of standard autoregressive LLMs. The framework evaluates team responses across five psychologically grounded dimensions: emotional stage, energy, attitude, EVLN response, and resistance type. Experimental results demonstrate high rule-adherence faithfulness, reaching 97.9%, while characterizing a quantified rule-adherence-performance trade-off. These findings demonstrate that higher-order symbolic constraints enable explainable behavioral prediction across multidimensional psychological constructs, establishing a quantifiable benchmark for neuro-symbolic execution faithfulness.",
+    "authors": [
+      "Nisrine Ait Khayi"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Nisrine Ait Khayi",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.00610",
+    "pdfUrl": "https://arxiv.org/pdf/2612.00610",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.00190",
+    "title": "Large Language and Vision-Language Models as World Models: A Survey",
+    "abstract": "Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering pixel-space generative simulators, latent-space predictive architectures, neuro-symbolic and code-coupled models, autoregressive foundation models, and hybrid mixtures of world models; and an application taxonomy covering autonomous driving, embodied robotics, interactive simulation and gaming, and social and agentic simulation. Synthesizing recent works, we conclude that although autoregressive transformers exhibit emergent topological and causal reasoning, robust physical world modeling requires moving beyond next-token prediction toward hybrid architectures that integrate generative diffusion models with symbolic grounding.",
+    "authors": [
+      "Azmine Toushik Wasi",
+      "Sadia Tasnim Meem",
+      "Riashat Islam",
+      "Md Rizwan Parvez"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Azmine Toushik Wasi",
+        "affiliations": []
+      },
+      {
+        "name": "Sadia Tasnim Meem",
+        "affiliations": []
+      },
+      {
+        "name": "Riashat Islam",
+        "affiliations": []
+      },
+      {
+        "name": "Md Rizwan Parvez",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "primaryCategory": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.00190",
+    "pdfUrl": "https://arxiv.org/pdf/2612.00190",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.00082",
+    "title": "Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges",
+    "abstract": "This paper examines the emerging field of Neuro-Symbolic Robotics by systematically mapping the strengths and limitations of existing neuro-symbolic robotic systems onto a novel taxonomy. Our taxonomy is motivated by a core question in cognitive and developmental robotics: how should neural and symbolic processes be organized to produce robots that can learn, develop, and reason as intelligent agents do, given that symbols are not passively received but actively constructed through embodied sensorimotor experience. With this we aim to identify open challenges and promising research directions toward robust, fully autonomous, and reasoning-capable robots. In this paper, by examining the robotic works that combine, in a variety of patterns, neural networks with symbolic systems, we classify them into four main categories of intertwined (A), coupled (B), neuro-symbolic translation (C), and non-uniform neuro-robotic systems (D), and provide an in-depth analysis to elicit their potential for the future of robotics. Based on this analysis, we conclude that coupled neuro-symbolic robotic approaches offer the strongest capabilities for robot control and motion planning, and hence represent the most capable paradigm for addressing the breadth of real-world robotic challenges. Neuro-symbolic translation-based robotic studies, by naturally integrating safety into learning, provide formal verification and correctness guarantees, albeit currently having limited practical applicability. Finally, intertwined neuro-symbolic robotics adopts a cognitively inspired, developmental perspective to bridge neural and symbolic paradigms; yet, despite its transformative potential, its capacity to trigger an architectural paradigm shift has yet to be demonstrated.",
+    "authors": [
+      "Emre Ugur",
+      "Alper Ahmetoglu",
+      "Yukie Nagai",
+      "Tadahiro Taniguchi",
+      "Matteo Saveriano",
+      "Erhan Oztop"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Emre Ugur",
+        "affiliations": []
+      },
+      {
+        "name": "Alper Ahmetoglu",
+        "affiliations": []
+      },
+      {
+        "name": "Yukie Nagai",
+        "affiliations": []
+      },
+      {
+        "name": "Tadahiro Taniguchi",
+        "affiliations": []
+      },
+      {
+        "name": "Matteo Saveriano",
+        "affiliations": []
+      },
+      {
+        "name": "Erhan Oztop",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LO",
+      "cs.NE"
+    ],
+    "primaryCategory": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.00082",
+    "pdfUrl": "https://arxiv.org/pdf/2612.00082",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2611.41478",
+    "title": "AGrEe: a NeSy Automatic Gradient Engine",
+    "abstract": "The Automatic GRadient Engine (AGrEe) offers an adaptive pipeline seamlessly supporting both sparse and dense tensor inputs, while also providing tensors or loss functions as output layer nodes. By enhancing JIT-compile time and computation graph compression by reducing the computation node size as well as providing novel solutions to efficiently compute Einstein Sum queries, we offer a solution outperforming PyTorch even when JIT compiled over C++. We also offer ForESum, a learning-driven query plan algorithm using learning-based agents to estimate the best kernel composition to be picked to schedule.",
+    "authors": [
+      "Giacomo Bergami"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Giacomo Bergami",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41478",
+    "pdfUrl": "https://arxiv.org/pdf/2611.41478",
+    "matches": {
+      "title": [
+        "NeSy"
+      ],
+      "abstract": []
+    }
+  },
+  {
+    "id": "2611.41223",
+    "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+    "abstract": "AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledge is grounded, in how it shares knowledge with other agents, and in how much we can trust its actions. This white paper is the joint statement of the speakers and panelists of the Olympia AI Data Infrastructure Summit 2026 (Heraklion, Crete, 4--5 November 2026), which brought together researchers in knowledge representation, AI agents and data management, and industrial research and development leaders. We state eleven shared principles, summarise the state of the art on enterprise ontologies, neuro-symbolic knowledge engineering, agent memory, trustworthy autonomy and data infrastructure, introduce a reference view and a minimal formal vocabulary that connects these topics, and formulate the open questions and shared intentions that we consider most important. Our central position is that agent memory is a decision problem over information, not merely a storage problem, and that ontologies and knowledge graphs are best seen as a reliability and structure layer inside hybrid memory architectures.",
+    "authors": [
+      "Yannis Tzitzikas",
+      "Nikos Ntarmos",
+      "Nick Bassiliades",
+      "Diego Calvanese",
+      "Georgios Chalkiadakis",
+      "Diego Collarana",
+      "Claudia d'Amato",
+      "Martin Doerr",
+      "Yannis Ioannidis",
+      "Shang-Ling Jui",
+      "Arijit Khan",
+      "Kostas Magoutis",
+      "Georgios Paliouras",
+      "Jeff Z. Pan",
+      "Ioannis Pitas",
+      "Dimitris Plexousakis",
+      "Joseph Sifakis",
+      "Grigoris Tsagkatakis",
+      "Grigoris Tsoumakas",
+      "Panos Vassiliadis",
+      "Bo Zhao"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Yannis Tzitzikas",
+        "affiliations": []
+      },
+      {
+        "name": "Nikos Ntarmos",
+        "affiliations": []
+      },
+      {
+        "name": "Nick Bassiliades",
+        "affiliations": []
+      },
+      {
+        "name": "Diego Calvanese",
+        "affiliations": []
+      },
+      {
+        "name": "Georgios Chalkiadakis",
+        "affiliations": []
+      },
+      {
+        "name": "Diego Collarana",
+        "affiliations": []
+      },
+      {
+        "name": "Claudia d'Amato",
+        "affiliations": []
+      },
+      {
+        "name": "Martin Doerr",
+        "affiliations": []
+      },
+      {
+        "name": "Yannis Ioannidis",
+        "affiliations": []
+      },
+      {
+        "name": "Shang-Ling Jui",
+        "affiliations": []
+      },
+      {
+        "name": "Arijit Khan",
+        "affiliations": []
+      },
+      {
+        "name": "Kostas Magoutis",
+        "affiliations": []
+      },
+      {
+        "name": "Georgios Paliouras",
+        "affiliations": []
+      },
+      {
+        "name": "Jeff Z. Pan",
+        "affiliations": []
+      },
+      {
+        "name": "Ioannis Pitas",
+        "affiliations": []
+      },
+      {
+        "name": "Dimitris Plexousakis",
+        "affiliations": []
+      },
+      {
+        "name": "Joseph Sifakis",
+        "affiliations": []
+      },
+      {
+        "name": "Grigoris Tsagkatakis",
+        "affiliations": []
+      },
+      {
+        "name": "Grigoris Tsoumakas",
+        "affiliations": []
+      },
+      {
+        "name": "Panos Vassiliadis",
+        "affiliations": []
+      },
+      {
+        "name": "Bo Zhao",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41223",
+    "pdfUrl": "https://arxiv.org/pdf/2611.41223",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2611.40967",
+    "title": "CORA: Cognitive Representations for Recurrent Episodic Memory in Reinforcement Learning",
+    "abstract": "Effective episodic memory remains a challenge for agents operating in complex, partially observable environments. We present CORA: a cognitive representation agent that addresses this issue with a neuro-symbolic encoding, enabling a recurrent episodic memory unit. CORA encodes local observations into a compact neuro-symbolic representation inspired by cognitive maps found in the brain, enabling structured generalization while retaining human-interpretable concepts. Instead of training recurrent layers (LSTM, GRU) or costly external memory modules, CORA encodes episodic memory with fixed, recurrent, circulant matrices, providing direct memory retrieval and bounded memory costs. Crucially, this memory representation remains interpretable and supports full reconstruction. Empirically, CORA shows sample efficient and robust performance on MiniGrid benchmarks, including the challenging MemoryS11 task. The proposed model has fewer free parameters than the baseline models, and consequently runs up to 1.3 $\\times$ faster. Further, CORA's memory representations remain fully interpretable, which leads to 19.5 percentage points better probing performance than the Mamba2 baseline.",
+    "authors": [
+      "Anna Penzkofer",
+      "P. Michael Furlong",
+      "Constantin Ruhdorfer",
+      "Andreas Bulling"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Anna Penzkofer",
+        "affiliations": []
+      },
+      {
+        "name": "P. Michael Furlong",
+        "affiliations": []
+      },
+      {
+        "name": "Constantin Ruhdorfer",
+        "affiliations": []
+      },
+      {
+        "name": "Andreas Bulling",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.LG"
+    ],
+    "primaryCategory": "cs.LG",
+    "url": "https://arxiv.org/abs/2611.40967",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40967",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2611.39033",
     "title": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
@@ -60,7 +538,7 @@ globalThis.ARXIV_PAPERS = [
     ],
     "affiliations": [],
     "published": "2026-11-28",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "categories": [
       "cs.LG",
       "cs.CE"
