@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-03T15:31:52.248Z",
-  "cursorAt": "2026-12-03T15:31:52.248Z",
+  "generatedAt": "2026-12-04T21:18:40.154Z",
+  "cursorAt": "2026-12-04T21:18:40.154Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-11-29T21:06:08.252Z",
   "keywords": [
@@ -15,11 +15,154 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-01T03:27:43.761Z",
-  "windowStart": "2026-11-24T03:27:43.761Z",
+  "previousSnapshotAt": "2026-12-03T15:31:52.248Z",
+  "windowStart": "2026-11-26T15:31:52.248Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.06114",
+    "title": "Emergent Symbols or Reasoning Shortcuts?",
+    "abstract": "Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues \"cat dog cat sun moon\" with \"sun\" and \"cat dog dog sun moon\" with \"moon\". Internally, a variable recording whether each token is A or B in an ABA or ABB pattern is considered an emergent symbol. It is unclear whether the network reads the role from the pattern or from the token itself, the latter being a known reasoning shortcut in neuro-symbolic learning. We prove when the training data cannot distinguish between these two approaches, for example, when \"cat\" and \"sun\" always appear as A, and \"dog\" and \"moon\" always appear as B. Even the common test of swapping all token roles can be fooled by a false solution. Semantic loss, fixed symbolic programs, and training with swapped internal states cannot completely eliminate these solutions, but adding training prompts with various role swaps or using an architecture that only considers which tokens are equal can eliminate them. In experiments with fixed roles and a large vocabulary, a 6-layer transformer trained from scratch initially reads the pattern, then, while maintaining training accuracy, switches to remembering the role of each token. This demonstrates the known transience of in-context learning, while standard interventions on this variable remain successful. With the same training amount, 12-layer transformers mostly keep reading the pattern. Pre-trained Gemma 2 and Llama 3.1 still read the pattern after fine-tuning with fixed roles.",
+    "authors": [
+      "Xin Zhang",
+      "Victor S. Sheng"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Xin Zhang",
+        "affiliations": []
+      },
+      {
+        "name": "Victor S. Sheng",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primaryCategory": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.06114",
+    "pdfUrl": "https://arxiv.org/pdf/2612.06114",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.04731",
+    "title": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
+    "abstract": "Large Language Models have recently shown to be able to generate fluent and consistent triples from text. However, the Knowledge Graph Construction task remains challenging with an underlying ontology and knowledge graph. In this paper, we present the Neural Extraction Framework (NEF), a hybrid neuro-symbolic pipeline for extracting grounded RDF triples from unstructured text. NEF decomposes the task into four stages: LLM-based triple extraction, deterministic entity linking through a surface-form index, embedding-based predicate retrieval over the ontology, and an ontology-aware disambiguation step that selects the final grounded triple from validated candidates. We evaluate NEF on the DBpedia-WebNLG task from the Text2KGBench benchmark, where it achieves a macro F1 of 0.628, outperforming the matched GPT-4o six-shot baseline as well as all the other systems considered in our comparison. By combining relevant few-shot retrieval, symbolic grounding, and bounded self-correction, our approach yields a practical and reproducible architecture for knowledge graph augmentation.",
+    "authors": [
+      "Gandharva Naveen",
+      "Abdulsobur Oyewale",
+      "Ronit Banerjee",
+      "Aakash Thatte",
+      "Ananya Ananya",
+      "Ziwei Xu",
+      "Diego Moussallem",
+      "Yogesh Kulkarni",
+      "Tommaso Soru"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Gandharva Naveen",
+        "affiliations": []
+      },
+      {
+        "name": "Abdulsobur Oyewale",
+        "affiliations": []
+      },
+      {
+        "name": "Ronit Banerjee",
+        "affiliations": []
+      },
+      {
+        "name": "Aakash Thatte",
+        "affiliations": []
+      },
+      {
+        "name": "Ananya Ananya",
+        "affiliations": []
+      },
+      {
+        "name": "Ziwei Xu",
+        "affiliations": []
+      },
+      {
+        "name": "Diego Moussallem",
+        "affiliations": []
+      },
+      {
+        "name": "Yogesh Kulkarni",
+        "affiliations": []
+      },
+      {
+        "name": "Tommaso Soru",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.04731",
+    "pdfUrl": "https://arxiv.org/pdf/2612.04731",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.04593",
+    "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+    "abstract": "This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have significantly improved the ability of machine learning (ML) systems to process and generate scientific text, enabling new paradigms in artificial intelligence (AI) for science, literature understanding, and retrieval-augmented reasoning. In parallel, knowledge graphs (KGs) and ontologies reflect a growing demand for structured and machine-interpretable representations of scientific knowledge. However, current approaches still treat scientific literature primarily as static PDFs or embeddings, thereby failing to represent its underlying epistemic structure-namely, scientific claims, causal dependencies, uncertainty, and provenance. We argue that this limitation is fundamental: scientific knowledge is not a collection of independent documents, but a dynamically evolving system of interacting claims and evidence that should be modeled as a world model (WM). To address this, we propose that scholarly communication should transition from static PDF artifacts to Scientific World Models (SWMs), structured as modular neuro-symbolic (NeSy) systems operating through three layers: a perception layer for knowledge extraction, a working memory layer that provides a transient reasoning space, and a long-term memory layer that organizes this information into a persistent, machine-readable, structured representation. We argue that SWMs provide a unified substrate for key scientific tasks, including automated literature reasoning, structured peer review, claim verification, hypothesis generation, and plagiarism detection. By bridging latent predictive modeling and explicit epistemic structures, SWMs offer a foundation for transforming scientific communication into a machine-interpretable, dynamically updatable knowledge system.",
+    "authors": [
+      "Azanzi Jiomekong",
+      "Sören Auer"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Azanzi Jiomekong",
+        "affiliations": []
+      },
+      {
+        "name": "Sören Auer",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "categories": [
+      "cs.AI",
+      "cs.DL"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.04593",
+    "pdfUrl": "https://arxiv.org/pdf/2612.04593",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic",
+        "NeSy"
+      ]
+    }
+  },
   {
     "id": "2612.02965",
     "title": "Neuro-Symbolic Verification and Refinement for LLM-Based Optimisation Modelling",
