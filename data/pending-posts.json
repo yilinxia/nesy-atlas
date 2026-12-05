@@ -3400,5 +3400,23 @@
     "sourceUrl": "https://www.unlikely.ai/newsroom",
     "discovered": "2026-12-02",
     "status": "needs-review"
+  },
+  {
+    "company": "CogniSwitch",
+    "title": "Read the report",
+    "date": "2026-11-01",
+    "url": "https://cogniswitch.ai/research/sopbench/healthcare",
+    "sourceUrl": "https://cogniswitch.ai/signal",
+    "discovered": "2026-12-05",
+    "status": "needs-review"
+  },
+  {
+    "company": "CogniSwitch",
+    "title": "Read the report",
+    "date": "2026-11-18",
+    "url": "https://cogniswitch.ai/research/sopbench/banking",
+    "sourceUrl": "https://cogniswitch.ai/signal",
+    "discovered": "2026-12-05",
+    "status": "needs-review"
   }
 ]
