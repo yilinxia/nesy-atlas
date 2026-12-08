@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T02:44:20.859Z",
+  "generatedAt": "2026-12-08T23:53:01.230Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1968,
+  "paperCount": 1970,
   "completeMetadataCount": 1373,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1663
+      "count": 1665
     },
     {
       "id": "nesy-proceedings",
@@ -5328,6 +5328,17 @@
         "paperCount": 3,
         "institutionIds": [
           "institution:1502cb7c96ae3095"
+        ]
+      },
+      {
+        "id": "author:9ed714a6b2b935d3",
+        "name": "Simindokht Jahangard",
+        "aliases": [
+          "Simindokht Jahangard"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:02e0cb0a82c051ec"
         ]
       },
       {
@@ -11657,17 +11668,6 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:e433baf78e80004b"
-        ]
-      },
-      {
-        "id": "author:9ed714a6b2b935d3",
-        "name": "Simindokht Jahangard",
-        "aliases": [
-          "Simindokht Jahangard"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:02e0cb0a82c051ec"
         ]
       },
       {
@@ -25164,6 +25164,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:88b71c3120cffd09",
+        "name": "Dinh Phung",
+        "aliases": [
+          "Dinh Phung"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:849b927f60266a07",
         "name": "Dinh Thai Hoang",
         "aliases": [
@@ -25323,6 +25332,15 @@
         "name": "Dominik Blain",
         "aliases": [
           "Dominik Blain"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:b2164149605c3034",
+        "name": "Dominik Drexler",
+        "aliases": [
+          "Dominik Drexler"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -27311,6 +27329,15 @@
         "institutionIds": [
           "institution:ac7aeed6b85a0a40"
         ]
+      },
+      {
+        "id": "author:580f5c378230c3c9",
+        "name": "Farid Musayev",
+        "aliases": [
+          "Farid Musayev"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:cf5d131dbf1c4e8e",
@@ -43569,6 +43596,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:5f957373a37db08a",
+        "name": "Markus Fritzsche",
+        "aliases": [
+          "Markus Fritzsche"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:abf80f36fdb3a3ef",
         "name": "Markus Reiter-Haas",
         "aliases": [
@@ -57246,6 +57282,15 @@
         "name": "Simón Patiño Idarraga",
         "aliases": [
           "Simón Patiño Idarraga"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:475fa0a83b86be99",
+        "name": "Simon Ståhlberg",
+        "aliases": [
+          "Simon Ståhlberg"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -394939,6 +394984,192 @@
         },
         {
           "name": "Ali Braytee",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.10030",
+      "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+      "abstract": "Safe navigation is essential for robots to perform real-world tasks while mitigating risks posed by environmental hazards. Vision--language--action (VLA) models enable language-guided navigation, and recent asynchronous architectures decouple semantic inference from action generation to keep control responsive. Despite promising results, these models can misidentify landmarks and struggle to estimate obstacle distances and traversable space from partial observations. Repeated inference on similar observations adds latency, while guidance can become stale between updates as the scene changes. During execution, a planned route can become blocked, and the robot may have insufficient clearance to stop safely. We introduce NeuroSafeNav, a scene-adaptive framework for language-guided navigation. Neuro-Symbolic Scene Grounding uses metric scene geometry to help the vision--language model locate obstacles and identify traversable space. Multi-Tier Caching and Spatial Memory reduces redundant inference by reusing motion plans and semantic context, refreshes guidance on demand, and retains geometry beyond the current field of view. Safety-Aware Replanning computes detours or schedules waits within observed free space, while a reflex shield checks clearance and stopping feasibility before each motion command. On DynaNav, NeuroSafeNav outperforms previous methods, achieving a higher success rate, higher SPL, and a lower collision rate, while also recording lower latency.",
+      "authors": [
+        "Simindokht Jahangard",
+        "Dinh Phung"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Simindokht Jahangard",
+          "authorEntityId": "author:9ed714a6b2b935d3",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Simindokht Jahangard",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Dinh Phung",
+          "authorEntityId": "author:88b71c3120cffd09",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Dinh Phung",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.10030",
+      "pdfUrl": "https://arxiv.org/pdf/2612.10030",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.10030",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:f8014407362767e6",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Simindokht Jahangard",
+        "Dinh Phung"
+      ],
+      "authorEntityIds": [
+        "author:9ed714a6b2b935d3",
+        "author:88b71c3120cffd09"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Simindokht Jahangard",
+          "affiliations": []
+        },
+        {
+          "name": "Dinh Phung",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.08961",
+      "title": "Prompt, Prove, Patch: The Neuro-Symbolic Loop for General Policy Synthesis",
+      "abstract": "Generalized planning seeks a general policy that solves every solvable task in a problem class. Existing learning methods typically assume a fixed set of training tasks. Constructing this set by hand can be time-consuming because it must expose the range of situations relevant to a general policy. We present a counterexample-guided method that adaptively constructs the training set using a generator agent and an adversarial agent. For each domain, a parameterized task generator defines the space of tasks considered. The generator agent proposes task-independent policies expressed as rules over description-logic features, while the adversarial agent searches generator parameters and random seeds for solvable tasks on which the current policy fails. Symbolic planning and verification tools confirm solvability and policy failure before adding a task to the training set. Policy evaluation uses an execution check followed by exhaustive exploration of the policy-induced state space. Failures are returned as unhandled states or non-goal cycles and used to revise the policy. Synthesis terminates when bounded counterexample search finds no additional solvable task on which the policy fails, providing an explicit stopping condition but not a proof over the full problem class. Across fifteen classical planning domains, the learned policies use relational features beyond the reach of practical bounded feature enumeration. Exhaustive verification proves that the policy solves every training task for which verification terminates; the remaining cases are reported as resource-limited. The policies execute successfully on all 1,500 larger held-out tasks.",
+      "authors": [
+        "Dominik Drexler",
+        "Markus Fritzsche",
+        "Farid Musayev",
+        "Simon Ståhlberg"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Dominik Drexler",
+          "authorEntityId": "author:b2164149605c3034",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Dominik Drexler",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Markus Fritzsche",
+          "authorEntityId": "author:5f957373a37db08a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Markus Fritzsche",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Farid Musayev",
+          "authorEntityId": "author:580f5c378230c3c9",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Farid Musayev",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Simon Ståhlberg",
+          "authorEntityId": "author:475fa0a83b86be99",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Simon Ståhlberg",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08961",
+      "pdfUrl": "https://arxiv.org/pdf/2612.08961",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.08961",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:ffa71e305634ddd1",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Dominik Drexler",
+        "Markus Fritzsche",
+        "Farid Musayev",
+        "Simon Ståhlberg"
+      ],
+      "authorEntityIds": [
+        "author:b2164149605c3034",
+        "author:5f957373a37db08a",
+        "author:580f5c378230c3c9",
+        "author:475fa0a83b86be99"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Dominik Drexler",
+          "affiliations": []
+        },
+        {
+          "name": "Markus Fritzsche",
+          "affiliations": []
+        },
+        {
+          "name": "Farid Musayev",
+          "affiliations": []
+        },
+        {
+          "name": "Simon Ståhlberg",
           "affiliations": []
         }
       ]

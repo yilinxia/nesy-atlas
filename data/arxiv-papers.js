@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-08T02:44:20.393Z",
-  "cursorAt": "2026-12-08T02:44:20.393Z",
+  "generatedAt": "2026-12-08T23:53:00.542Z",
+  "cursorAt": "2026-12-08T23:53:00.542Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-06T21:02:40.008Z",
   "keywords": [
@@ -15,11 +15,91 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-06T21:02:40.008Z",
-  "windowStart": "2026-11-29T21:02:40.008Z",
+  "previousSnapshotAt": "2026-12-08T02:44:20.393Z",
+  "windowStart": "2026-12-01T02:44:20.393Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.10030",
+    "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+    "abstract": "Safe navigation is essential for robots to perform real-world tasks while mitigating risks posed by environmental hazards. Vision--language--action (VLA) models enable language-guided navigation, and recent asynchronous architectures decouple semantic inference from action generation to keep control responsive. Despite promising results, these models can misidentify landmarks and struggle to estimate obstacle distances and traversable space from partial observations. Repeated inference on similar observations adds latency, while guidance can become stale between updates as the scene changes. During execution, a planned route can become blocked, and the robot may have insufficient clearance to stop safely. We introduce NeuroSafeNav, a scene-adaptive framework for language-guided navigation. Neuro-Symbolic Scene Grounding uses metric scene geometry to help the vision--language model locate obstacles and identify traversable space. Multi-Tier Caching and Spatial Memory reduces redundant inference by reusing motion plans and semantic context, refreshes guidance on demand, and retains geometry beyond the current field of view. Safety-Aware Replanning computes detours or schedules waits within observed free space, while a reflex shield checks clearance and stopping feasibility before each motion command. On DynaNav, NeuroSafeNav outperforms previous methods, achieving a higher success rate, higher SPL, and a lower collision rate, while also recording lower latency.",
+    "authors": [
+      "Simindokht Jahangard",
+      "Dinh Phung"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Simindokht Jahangard",
+        "affiliations": []
+      },
+      {
+        "name": "Dinh Phung",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-06",
+    "updated": "2026-12-06",
+    "categories": [
+      "cs.RO"
+    ],
+    "primaryCategory": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.10030",
+    "pdfUrl": "https://arxiv.org/pdf/2612.10030",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.08961",
+    "title": "Prompt, Prove, Patch: The Neuro-Symbolic Loop for General Policy Synthesis",
+    "abstract": "Generalized planning seeks a general policy that solves every solvable task in a problem class. Existing learning methods typically assume a fixed set of training tasks. Constructing this set by hand can be time-consuming because it must expose the range of situations relevant to a general policy. We present a counterexample-guided method that adaptively constructs the training set using a generator agent and an adversarial agent. For each domain, a parameterized task generator defines the space of tasks considered. The generator agent proposes task-independent policies expressed as rules over description-logic features, while the adversarial agent searches generator parameters and random seeds for solvable tasks on which the current policy fails. Symbolic planning and verification tools confirm solvability and policy failure before adding a task to the training set. Policy evaluation uses an execution check followed by exhaustive exploration of the policy-induced state space. Failures are returned as unhandled states or non-goal cycles and used to revise the policy. Synthesis terminates when bounded counterexample search finds no additional solvable task on which the policy fails, providing an explicit stopping condition but not a proof over the full problem class. Across fifteen classical planning domains, the learned policies use relational features beyond the reach of practical bounded feature enumeration. Exhaustive verification proves that the policy solves every training task for which verification terminates; the remaining cases are reported as resource-limited. The policies execute successfully on all 1,500 larger held-out tasks.",
+    "authors": [
+      "Dominik Drexler",
+      "Markus Fritzsche",
+      "Farid Musayev",
+      "Simon Ståhlberg"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Dominik Drexler",
+        "affiliations": []
+      },
+      {
+        "name": "Markus Fritzsche",
+        "affiliations": []
+      },
+      {
+        "name": "Farid Musayev",
+        "affiliations": []
+      },
+      {
+        "name": "Simon Ståhlberg",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.08961",
+    "pdfUrl": "https://arxiv.org/pdf/2612.08961",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": []
+    }
+  },
   {
     "id": "2612.08526",
     "title": "A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data",
