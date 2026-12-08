@@ -3418,5 +3418,32 @@
     "sourceUrl": "https://cogniswitch.ai/signal",
     "discovered": "2026-12-05",
     "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "Solutions 12.07.2026 Service Desk Automation: Deflection Counts Tickets. Fulfillment Costs Time. Read",
+    "date": "2026-12-07",
+    "url": "https://www.kognitos.com/blog/service-desk-automation/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-08",
+    "status": "needs-review"
+  },
+  {
+    "company": "Onteric",
+    "title": "AI & Innovation 8 December 2026 Your data. Google&#x27;s rules. Whose AI is it anyway? You own your business. You pay for your software. You choose the AI tools you want to use. But what happens when the technology platform holding your business data decides which AI tools are allowed to access it, what they can do with it and, crucially, what they are allowed to remember? Read the article",
+    "date": "2026-12-08",
+    "url": "https://www.onteric.com/news-and-insights/your-data-googles-rules-whose-ai-is-it-anyway",
+    "sourceUrl": "https://www.onteric.com/news-and-insights/",
+    "discovered": "2026-12-08",
+    "status": "needs-review"
+  },
+  {
+    "company": "Onteric",
+    "title": "News 11 November 2026 Two awards and a health and safety warning: Onteric wins Innovation of the Year and Best Use of AI On 13 October at the Business Design Centre in London, Onteric won both of the Open Banking Expo Awards we were shortlisted for: Innovation of the Year, and Best Use of AI in Open Banking and Open Finance: Customer Experience & Decisioning.",
+    "date": "2026-11-11",
+    "url": "https://www.onteric.com/news-and-insights/onteric-wins-innovation-of-the-year-and-best-use-of-ai",
+    "sourceUrl": "https://www.onteric.com/news-and-insights/",
+    "discovered": "2026-12-08",
+    "status": "needs-review"
   }
 ]
