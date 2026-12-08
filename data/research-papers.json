@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T21:02:40.752Z",
+  "generatedAt": "2026-12-08T02:44:20.859Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1962,
+  "paperCount": 1968,
   "completeMetadataCount": 1373,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1657
+      "count": 1663
     },
     {
       "id": "nesy-proceedings",
@@ -663,6 +663,18 @@
         ]
       },
       {
+        "id": "author:0cc87281463af4e4",
+        "name": "Lennert De Smet",
+        "aliases": [
+          "Lennert De Smet"
+        ],
+        "paperCount": 9,
+        "institutionIds": [
+          "institution:01ff763ef3518b63",
+          "institution:cf1c67afebae5548"
+        ]
+      },
+      {
         "id": "author:b97b217bc29452a9",
         "name": "Parisa Kordjamshidi",
         "aliases": [
@@ -768,18 +780,6 @@
           "institution:17bf653107a56b33",
           "institution:366058c27e343874",
           "institution:ed72534d79b73fac"
-        ]
-      },
-      {
-        "id": "author:0cc87281463af4e4",
-        "name": "Lennert De Smet",
-        "aliases": [
-          "Lennert De Smet"
-        ],
-        "paperCount": 8,
-        "institutionIds": [
-          "institution:01ff763ef3518b63",
-          "institution:cf1c67afebae5548"
         ]
       },
       {
@@ -4099,6 +4099,17 @@
         ]
       },
       {
+        "id": "author:67bfaf5f1b1b0052",
+        "name": "Hoang-Loc Cao",
+        "aliases": [
+          "Hoang-Loc Cao"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:912b10ffac632bbd"
+        ]
+      },
+      {
         "id": "author:c8a08fbf08a48db8",
         "name": "Hong Lu",
         "aliases": [
@@ -4145,6 +4156,17 @@
         "institutionIds": [
           "institution:323e7eabc230aa6a",
           "institution:e433baf78e80004b"
+        ]
+      },
+      {
+        "id": "author:07f45df39db9bf97",
+        "name": "Hung Cao",
+        "aliases": [
+          "Hung Cao"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:28f5042fd8cec1b4"
         ]
       },
       {
@@ -8222,6 +8244,15 @@
         ]
       },
       {
+        "id": "author:c39443de49fda695",
+        "name": "Giovani R. Abuaitah",
+        "aliases": [
+          "Giovani R. Abuaitah"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:4374961712f49f0d",
         "name": "Gourav Datta",
         "aliases": [
@@ -8489,17 +8520,6 @@
         ]
       },
       {
-        "id": "author:67bfaf5f1b1b0052",
-        "name": "Hoang-Loc Cao",
-        "aliases": [
-          "Hoang-Loc Cao"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:912b10ffac632bbd"
-        ]
-      },
-      {
         "id": "author:5c31c0629ec15926",
         "name": "Hongce Zhang",
         "aliases": [
@@ -8553,6 +8573,15 @@
         ]
       },
       {
+        "id": "author:c86317f107aa3f34",
+        "name": "Hugues Leger",
+        "aliases": [
+          "Hugues Leger"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:848e864d0fb69941",
         "name": "Hui Wang",
         "aliases": [
@@ -8560,17 +8589,6 @@
         ],
         "paperCount": 2,
         "institutionIds": []
-      },
-      {
-        "id": "author:07f45df39db9bf97",
-        "name": "Hung Cao",
-        "aliases": [
-          "Hung Cao"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:28f5042fd8cec1b4"
-        ]
       },
       {
         "id": "author:f4edd562d51d026e",
@@ -12319,6 +12337,15 @@
         ]
       },
       {
+        "id": "author:5bb580378f71dfe2",
+        "name": "Truong Thanh Hung Nguyen",
+        "aliases": [
+          "Truong Thanh Hung Nguyen"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:9df19bb7813be814",
         "name": "Tuo Leng",
         "aliases": [
@@ -15114,6 +15141,15 @@
         ]
       },
       {
+        "id": "author:61a1644a9589ec91",
+        "name": "Ahmad Hussein",
+        "aliases": [
+          "Ahmad Hussein"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:f828e63d7d87641f",
         "name": "Ahmad Mohsin",
         "aliases": [
@@ -16210,6 +16246,15 @@
         "name": "Ali Ansari",
         "aliases": [
           "Ali Ansari"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:c41f92a4cc7d5db1",
+        "name": "Ali Braytee",
+        "aliases": [
+          "Ali Braytee"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -25647,6 +25692,15 @@
         ]
       },
       {
+        "id": "author:fe19d6d9319fbcc5",
+        "name": "Duc-Lung Vu",
+        "aliases": [
+          "Duc-Lung Vu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:b1b30ca45f78339f",
         "name": "Dugang Liu",
         "aliases": [
@@ -27994,6 +28048,15 @@
         ]
       },
       {
+        "id": "author:75eb7132333b2838",
+        "name": "Frank Ortmeier",
+        "aliases": [
+          "Frank Ortmeier"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:e081eae1c66ac534",
         "name": "Frank Xing",
         "aliases": [
@@ -29099,15 +29162,6 @@
         "institutionIds": [
           "institution:67bc05688d5f2c39"
         ]
-      },
-      {
-        "id": "author:c39443de49fda695",
-        "name": "Giovani R. Abuaitah",
-        "aliases": [
-          "Giovani R. Abuaitah"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
       },
       {
         "id": "author:20713a25ba000615",
@@ -30301,6 +30355,15 @@
           "institution:01ff763ef3518b63",
           "institution:ef18b90aec166cb2"
         ]
+      },
+      {
+        "id": "author:465aa0c022e34a56",
+        "name": "Halil Dursunoglu",
+        "aliases": [
+          "Halil Dursunoglu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:e2bedc3d49285160",
@@ -32387,15 +32450,6 @@
           "institution:ac7aeed6b85a0a40",
           "institution:c060919391e78c3b"
         ]
-      },
-      {
-        "id": "author:c86317f107aa3f34",
-        "name": "Hugues Leger",
-        "aliases": [
-          "Hugues Leger"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
       },
       {
         "id": "author:bfb7f22a4495a803",
@@ -39349,6 +39403,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:794cfcfaf9f529a4",
+        "name": "Konstantin Kirchheim",
+        "aliases": [
+          "Konstantin Kirchheim"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:bdf66d36da22d1af",
         "name": "Konstantin Korovin",
         "aliases": [
@@ -39555,6 +39618,15 @@
         "institutionIds": [
           "institution:f0c3da144873207a"
         ]
+      },
+      {
+        "id": "author:0999fdafd6ce8e17",
+        "name": "Krzysztof Czarnecki",
+        "aliases": [
+          "Krzysztof Czarnecki"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:fa7e54a14592a445",
@@ -46960,6 +47032,15 @@
         ]
       },
       {
+        "id": "author:4adffdf780a665a1",
+        "name": "Mukesh Prasad",
+        "aliases": [
+          "Mukesh Prasad"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:7c1972dcc7be39f8",
         "name": "Mukul Singh",
         "aliases": [
@@ -47885,6 +47966,15 @@
         "name": "Ngan Hua",
         "aliases": [
           "Ngan Hua"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:0b4cdfba433894bb",
+        "name": "Nghia Quang Nguyen",
+        "aliases": [
+          "Nghia Quang Nguyen"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -59140,6 +59230,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:869f11af07a26314",
+        "name": "Tai Le Quy",
+        "aliases": [
+          "Tai Le Quy"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:4e7a5860a4e24aff",
         "name": "Taifeng Wang",
         "aliases": [
@@ -60826,15 +60925,6 @@
         "name": "Truong",
         "aliases": [
           "Truong"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
-        "id": "author:5bb580378f71dfe2",
-        "name": "Truong Thanh Hung Nguyen",
-        "aliases": [
-          "Truong Thanh Hung Nguyen"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -394314,6 +394404,541 @@
         },
         {
           "name": "Sören Auer",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.08526",
+      "title": "A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data",
+      "abstract": "Anomaly detection identifies abnormal patterns in healthcare time series data but often lacks patient-specific context, explainability, and explicit temporal reasoning. To address these challenges, we propose an integrated framework combining a neural network model based on a Bidirectional Long Short-Term Memory (BiLSTM) autoencoder to detect anomalies, patient-specific thresholds that adapt anomaly decisions to individual patients, Integrated Gradients (IG) to identify features that influence neural model predictions the most, and symbolic physiological and temporal reasoning that applies physiological rules to characterize anomalies, evaluates their persistence over time, and supports the identification of potential medical events. We evaluate the framework using MIMIC-IV v3.1 ICU data. Results show that patient-specific thresholds reduce neurally detected anomalies by 14.1%, and neural feature attributions agree with rule-based physiological evidence in at least 96.27% of cases. The framework ultimately qualifies 83.58% of identified patient-specific neural anomaly candidates as potential medical events.",
+      "authors": [
+        "Hugues Leger",
+        "Giovani R. Abuaitah"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Hugues Leger",
+          "authorEntityId": "author:c86317f107aa3f34",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hugues Leger",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Giovani R. Abuaitah",
+          "authorEntityId": "author:c39443de49fda695",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Giovani R. Abuaitah",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08526",
+      "pdfUrl": "https://arxiv.org/pdf/2612.08526",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.08526",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:e5102a7989ba7309",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Hugues Leger",
+        "Giovani R. Abuaitah"
+      ],
+      "authorEntityIds": [
+        "author:c86317f107aa3f34",
+        "author:c39443de49fda695"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Hugues Leger",
+          "affiliations": []
+        },
+        {
+          "name": "Giovani R. Abuaitah",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.07766",
+      "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+      "abstract": "A symbolic engine can apply a rule exactly and still reach the wrong decision if a language model misreads the evidence. We introduce AGER, a certificate-guided framework for evidence reinspection. Its certification engine, AskCert, evaluates Boolean rules over all completions of partial evidence. It returns a subset-minimal certificate for a decided outcome, or the decision-relevant unknowns for an undecided one. AGER reinspects these facts against the original text, distinguishes quoted assignments from assumptions, and certifies the updated decision under the same rule. Across five legal and regulatory tasks and two open-weight 8-9B models, AGER achieves the highest accuracy in all ten task-model settings and the highest macro-F1 in nine, with accuracy gains of 1.1-12.8 percentage points over the strongest baseline in each setting. On two ablation tasks, combining both reinspection modes improves accuracy by 6.0-6.4 percentage points over no reinspection. Certificate-guided selection matches or exceeds exhaustive reinspection in accuracy while revisiting 24-31% fewer atoms and using 6-8% fewer tokens.",
+      "authors": [
+        "Nghia Quang Nguyen",
+        "Hoang-Loc Cao",
+        "Truong Thanh Hung Nguyen",
+        "Tai Le Quy",
+        "Duc-Lung Vu",
+        "Hung Cao"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Nghia Quang Nguyen",
+          "authorEntityId": "author:0b4cdfba433894bb",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Nghia Quang Nguyen",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Hoang-Loc Cao",
+          "authorEntityId": "author:67bfaf5f1b1b0052",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hoang-Loc Cao",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Truong Thanh Hung Nguyen",
+          "authorEntityId": "author:5bb580378f71dfe2",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Truong Thanh Hung Nguyen",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Tai Le Quy",
+          "authorEntityId": "author:869f11af07a26314",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Tai Le Quy",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Duc-Lung Vu",
+          "authorEntityId": "author:fe19d6d9319fbcc5",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Duc-Lung Vu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Hung Cao",
+          "authorEntityId": "author:07f45df39db9bf97",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hung Cao",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07766",
+      "pdfUrl": "https://arxiv.org/pdf/2612.07766",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.07766",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:0902a59ad8138ae6",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Nghia Quang Nguyen",
+        "Hoang-Loc Cao",
+        "Truong Thanh Hung Nguyen",
+        "Tai Le Quy",
+        "Duc-Lung Vu",
+        "Hung Cao"
+      ],
+      "authorEntityIds": [
+        "author:0b4cdfba433894bb",
+        "author:67bfaf5f1b1b0052",
+        "author:5bb580378f71dfe2",
+        "author:869f11af07a26314",
+        "author:fe19d6d9319fbcc5",
+        "author:07f45df39db9bf97"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Nghia Quang Nguyen",
+          "affiliations": []
+        },
+        {
+          "name": "Hoang-Loc Cao",
+          "affiliations": []
+        },
+        {
+          "name": "Truong Thanh Hung Nguyen",
+          "affiliations": []
+        },
+        {
+          "name": "Tai Le Quy",
+          "affiliations": []
+        },
+        {
+          "name": "Duc-Lung Vu",
+          "affiliations": []
+        },
+        {
+          "name": "Hung Cao",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.07247",
+      "title": "Neuro-Symbolic Out-of-Distribution Detection via Scene Graph Reasoning",
+      "abstract": "Out-of-distribution (OOD) detection is essential for deploying neural networks in open-world settings, yet many existing detectors operate on neural statistics and provide limited insight into why an input is considered anomalous. We propose Scene Graph Reasoning (SGR), a neuro-symbolic OOD detection framework that maps images to object-centric predicate structures, where unary predicates encode object properties, while binary predicates encode relations between objects. SGR uses a Markov Logic Network to score each image according to how well its extracted structure satisfies weighted first-order constraints. The resulting detector is interpretable and does not require task-specific training of additional concept detectors on the evaluation datasets. To construct effective knowledge bases automatically, we introduce an LLM-guided multi-objective evolutionary search that jointly optimizes detection performance and constraint complexity. Experiments on RIVAL10, CUB-200, and Celeb-A show that SGR is highly effective on structurally regular domains. Our code is publicly available.",
+      "authors": [
+        "Konstantin Kirchheim",
+        "Krzysztof Czarnecki",
+        "Frank Ortmeier"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Konstantin Kirchheim",
+          "authorEntityId": "author:794cfcfaf9f529a4",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Konstantin Kirchheim",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Krzysztof Czarnecki",
+          "authorEntityId": "author:0999fdafd6ce8e17",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Krzysztof Czarnecki",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Frank Ortmeier",
+          "authorEntityId": "author:75eb7132333b2838",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Frank Ortmeier",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07247",
+      "pdfUrl": "https://arxiv.org/pdf/2612.07247",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.07247",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:4d5ce25b751e81f6",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Konstantin Kirchheim",
+        "Krzysztof Czarnecki",
+        "Frank Ortmeier"
+      ],
+      "authorEntityIds": [
+        "author:794cfcfaf9f529a4",
+        "author:0999fdafd6ce8e17",
+        "author:75eb7132333b2838"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Konstantin Kirchheim",
+          "affiliations": []
+        },
+        {
+          "name": "Krzysztof Czarnecki",
+          "affiliations": []
+        },
+        {
+          "name": "Frank Ortmeier",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.07231",
+      "title": "Approximate Bayesian inference with exchangeable distributions for neurosymbolic AI",
+      "abstract": "Approximate Bayesian inference has driven significant advances in probabilistic machine learning at the basis of modern generative modelling. However, many successful Bayesian methods, such as variational inference or sequential Monte Carlo, often struggle in discrete domains with complex structure. In particular, their application to the challenges of neurosymbolic AI, i.e. learning and reasoning under uncertainty, is largely unexplored. Exploring the potential and opportunities of approximate Bayesian inference for neurosymbolic AI forms our three main contributions. First, the introduction of FiNS, a principled and general-purpose approach to learning and reasoning at scale that maintains statistical guarantees at test time. Second, a theoretical understanding of what properties a reasonable approximation to a neurosymbolic problem should have and how to practically enforce these properties in FiNS. Third, an empirical evaluation showing that FiNS reaches state-of-the-art performance on large neurosymbolic benchmarks at a favourable computational cost. The validation confirms FiNS provides approximations with symbolic properties such as consistency with background knowledge and generalisation from smaller to larger domains.",
+      "authors": [
+        "Lennert De Smet"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Lennert De Smet",
+          "authorEntityId": "author:0cc87281463af4e4",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Lennert De Smet",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07231",
+      "pdfUrl": "https://arxiv.org/pdf/2612.07231",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.07231",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:f3d9af2d188a7fd5",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Lennert De Smet"
+      ],
+      "authorEntityIds": [
+        "author:0cc87281463af4e4"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Lennert De Smet",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.06755",
+      "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+      "abstract": "Internet-of-Things (IoT) wearable human activity recognition (HAR) can suffer from identity swaps and coordinated manipulation of sensor streams even when individual inertial waveforms remain plausible. We study the narrower, testable question of whether authenticated torso-worn sensors can anchor the integrity of wrist streams from multiple users. We introduce AT-Match, a lightweight approach combining clean-trained cross-body reconstruction, a user-to-sensor assignment cost graph, validation-calibrated anomaly scoring, and selective wrist reconstruction. We characterize an observability boundary: coherently replacing all available sensors without an independent trusted reference cannot, in general, be distinguished from legitimate observations. Experiments use an archived synthetic multi-user inertial dataset comprising 200 sessions, two to four users per session, and three body locations. With 30 held-out sessions, AT-Match detects digitally simulated two-user wrist shifts, replay, identity swap, and 50% cross-user blending at 97.8%, 100%, 100%, and 84.4% recall, respectively, at 4.4% clean false-positive rate. A recovered TransformerHAR baseline falls from 81.7% clean accuracy to 55.8% under coordinated shifts; conditional repair raises its accuracy to 80.9%. Full-body replay remains essentially undetectable. These findings support conditional sensor-stream integrity, not hardware-level or population-level security: the source data are synthetic, the interventions are software attacks, and the complete previously proposed graph-neuro-symbolic HAR architecture was not recovered as executable software.",
+      "authors": [
+        "Halil Dursunoglu"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Halil Dursunoglu",
+          "authorEntityId": "author:465aa0c022e34a56",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Halil Dursunoglu",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG",
+        "cs.NI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06755",
+      "pdfUrl": "https://arxiv.org/pdf/2612.06755",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.06755",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:644894250eb13937",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Halil Dursunoglu"
+      ],
+      "authorEntityIds": [
+        "author:465aa0c022e34a56"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Halil Dursunoglu",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.06695",
+      "title": "Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis",
+      "abstract": "Multimodal cancer prognosis integrates molecular and histopathological evidence, yet disagreement between modality-specific predictions remains poorly characterised. We present a conflict-aware neuro-symbolic framework to quantify patient-level disagreement, examine its biological associations, and assess constrained refinement. Twelve predefined cancer-related concepts guide interpretable representations of five molecular modalities, complemented by histopathology embeddings. Modality-specific subtype and survival predictions are combined using Reliability, Confidence and Agreement (RCA) fusion. High-conflict cases undergo bounded deterministic or large language model (LLM)-guided weight refinement. Across four TCGA-derived cohorts (breast cancer, glioma, kidney cancer and lung adenocarcinoma), RCA achieved subtype macro F1-scores of 0.390, 0.488, 0.900 and 0.329, respectively, and survival C-indices of 0.641, 0.755, 0.753 and 0.617. Refinement changed fusion weights for 282 of 352 high-conflict survival patients but only one of 368 subtype patients. Some survival cases showed modest reductions in disagreement, without consistent improvements in discrimination; deterministic and LLM-guided variants yielded equivalent reported outcomes. Model-derived biological concept contributions differed between conflict and non-conflict patients, including significant inflammation enrichment in kidney survival prognosis (log2 fold-change = 1.00, FDR < 0.001). These findings support quantifying and interpreting cross-modal disagreement as potentially informative evidence, without assuming a biological cause or improved predictive accuracy.",
+      "authors": [
+        "Ahmad Hussein",
+        "Mukesh Prasad",
+        "Ali Braytee"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Ahmad Hussein",
+          "authorEntityId": "author:61a1644a9589ec91",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ahmad Hussein",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Mukesh Prasad",
+          "authorEntityId": "author:4adffdf780a665a1",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Mukesh Prasad",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Ali Braytee",
+          "authorEntityId": "author:c41f92a4cc7d5db1",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ali Braytee",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06695",
+      "pdfUrl": "https://arxiv.org/pdf/2612.06695",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.06695",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:cd143af6040c608f",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Ahmad Hussein",
+        "Mukesh Prasad",
+        "Ali Braytee"
+      ],
+      "authorEntityIds": [
+        "author:61a1644a9589ec91",
+        "author:4adffdf780a665a1",
+        "author:c41f92a4cc7d5db1"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Ahmad Hussein",
+          "affiliations": []
+        },
+        {
+          "name": "Mukesh Prasad",
+          "affiliations": []
+        },
+        {
+          "name": "Ali Braytee",
           "affiliations": []
         }
       ]
