@@ -3445,5 +3445,14 @@
     "sourceUrl": "https://www.onteric.com/news-and-insights/",
     "discovered": "2026-12-08",
     "status": "needs-review"
+  },
+  {
+    "company": "Uniphore",
+    "title": "Bridging the Gap Between Documented Process and Actual Process",
+    "date": "2026-12-09",
+    "url": "https://www.uniphore.com/blog/bridging-the-gap-between-documented-process-and-actual-process/",
+    "sourceUrl": "https://www.uniphore.com/blog/",
+    "discovered": "2026-12-10",
+    "status": "needs-review"
   }
 ]
