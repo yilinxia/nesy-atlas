@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T23:53:01.230Z",
+  "generatedAt": "2026-12-10T03:52:03.283Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,8 +13,8 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1970,
-  "completeMetadataCount": 1373,
+  "paperCount": 1973,
+  "completeMetadataCount": 1374,
   "sources": [
     {
       "id": "arxiv-keywords",
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1665
+      "count": 1668
     },
     {
       "id": "nesy-proceedings",
@@ -347,7 +347,7 @@
         "aliases": [
           "Luc De Raedt"
         ],
-        "paperCount": 20,
+        "paperCount": 21,
         "institutionIds": [
           "institution:01ff763ef3518b63",
           "institution:04dbd7b6cbec9625",
@@ -571,6 +571,18 @@
         ]
       },
       {
+        "id": "author:0cc87281463af4e4",
+        "name": "Lennert De Smet",
+        "aliases": [
+          "Lennert De Smet"
+        ],
+        "paperCount": 10,
+        "institutionIds": [
+          "institution:01ff763ef3518b63",
+          "institution:cf1c67afebae5548"
+        ]
+      },
+      {
         "id": "author:aa3bdf7d817e1ad2",
         "name": "Marco Valentino",
         "aliases": [
@@ -660,18 +672,6 @@
           "institution:0fbadc849bc98650",
           "institution:46e4866d3b2954ab",
           "institution:6ed5b3367f187239"
-        ]
-      },
-      {
-        "id": "author:0cc87281463af4e4",
-        "name": "Lennert De Smet",
-        "aliases": [
-          "Lennert De Smet"
-        ],
-        "paperCount": 9,
-        "institutionIds": [
-          "institution:01ff763ef3518b63",
-          "institution:cf1c67afebae5548"
         ]
       },
       {
@@ -6517,6 +6517,17 @@
         ]
       },
       {
+        "id": "author:acf3ee1379bd833e",
+        "name": "Annegret Seibt",
+        "aliases": [
+          "Annegret Seibt"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:cf1c67afebae5548"
+        ]
+      },
+      {
         "id": "author:c928da69ea9edc37",
         "name": "Anshuman Chhabra",
         "aliases": [
@@ -6688,6 +6699,17 @@
         "institutionIds": [
           "institution:0e7c1c133a9525be",
           "institution:d0e56ea33d9775c8"
+        ]
+      },
+      {
+        "id": "author:0a19c4d2fbc5dca5",
+        "name": "Bastien Dussard",
+        "aliases": [
+          "Bastien Dussard"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:94b4ff6af56dadb3"
         ]
       },
       {
@@ -8294,6 +8316,17 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:43da693b4fa6eed4"
+        ]
+      },
+      {
+        "id": "author:13d81bab17530488",
+        "name": "Guillaume Sarthou",
+        "aliases": [
+          "Guillaume Sarthou"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:1a76bb8e7c586672"
         ]
       },
       {
@@ -13912,6 +13945,15 @@
         ]
       },
       {
+        "id": "author:598925da6a7cdca7",
+        "name": "Zsolt Zombori",
+        "aliases": [
+          "Zsolt Zombori"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:4a8d3d877a6fd7e8",
         "name": "-Wiik",
         "aliases": [
@@ -17987,17 +18029,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:acf3ee1379bd833e",
-        "name": "Annegret Seibt",
-        "aliases": [
-          "Annegret Seibt"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:cf1c67afebae5548"
-        ]
-      },
-      {
         "id": "author:2eb3fce758861511",
         "name": "Anneke Wernerfelt",
         "aliases": [
@@ -19664,17 +19695,6 @@
         "institutionIds": [
           "institution:0418834df0ffcdf2",
           "institution:556024ebbe9f0f08"
-        ]
-      },
-      {
-        "id": "author:0a19c4d2fbc5dca5",
-        "name": "Bastien Dussard",
-        "aliases": [
-          "Bastien Dussard"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:94b4ff6af56dadb3"
         ]
       },
       {
@@ -22540,6 +22560,15 @@
           "institution:5af64fde4abe9e41",
           "institution:c2e35992cd6bfa03"
         ]
+      },
+      {
+        "id": "author:9215f07464389c58",
+        "name": "Christian Schmitt",
+        "aliases": [
+          "Christian Schmitt"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:6b015f3ed87a4355",
@@ -29802,17 +29831,6 @@
           "institution:a5797c66ddbaf964",
           "institution:a76d3c97c5824bc9",
           "institution:e6405787e8a9312c"
-        ]
-      },
-      {
-        "id": "author:13d81bab17530488",
-        "name": "Guillaume Sarthou",
-        "aliases": [
-          "Guillaume Sarthou"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:1a76bb8e7c586672"
         ]
       },
       {
@@ -60429,6 +60447,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:401dde5fedf7fb3f",
+        "name": "Tim Frey",
+        "aliases": [
+          "Tim Frey"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:b572dda60adb7e3d",
         "name": "Tim Nico Bauerschmidt",
         "aliases": [
@@ -71580,15 +71607,6 @@
         ]
       },
       {
-        "id": "author:598925da6a7cdca7",
-        "name": "Zsolt Zombori",
-        "aliases": [
-          "Zsolt Zombori"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:0d4912746c3d36c9",
         "name": "Zurabi Kobaladze",
         "aliases": [
@@ -77359,6 +77377,22 @@
         "paperCount": 2
       },
       {
+        "id": "institution:1a76bb8e7c586672",
+        "name": "LAAS-RIS, EPE UT, LAAS",
+        "aliases": [
+          "LAAS-RIS, EPE UT, LAAS"
+        ],
+        "paperCount": 2
+      },
+      {
+        "id": "institution:94b4ff6af56dadb3",
+        "name": "LAAS-RIS, LAAS",
+        "aliases": [
+          "LAAS-RIS, LAAS"
+        ],
+        "paperCount": 2
+      },
+      {
         "id": "institution:512738161b2a7913",
         "name": "Laboratory",
         "aliases": [
@@ -82021,22 +82055,6 @@
         "name": "LAAS-IDEA, LAAS-RIS, LAAS",
         "aliases": [
           "LAAS-IDEA, LAAS-RIS, LAAS"
-        ],
-        "paperCount": 1
-      },
-      {
-        "id": "institution:1a76bb8e7c586672",
-        "name": "LAAS-RIS, EPE UT, LAAS",
-        "aliases": [
-          "LAAS-RIS, EPE UT, LAAS"
-        ],
-        "paperCount": 1
-      },
-      {
-        "id": "institution:94b4ff6af56dadb3",
-        "name": "LAAS-RIS, LAAS",
-        "aliases": [
-          "LAAS-RIS, LAAS"
         ],
         "paperCount": 1
       },
@@ -395170,6 +395188,301 @@
         },
         {
           "name": "Simon Ståhlberg",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.13060",
+      "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
+      "abstract": "For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to combine low-level hardware descriptions with high-level multi-agent reasoning and human-understandable explainability. In this paper, we present a consolidated view of previous contributions that together form a neurosymbolic framework integrating hardware grounding, formal Description Logic reasoning, and explanation verbalization into an end-to-end affordance pipeline. First, raw robot hardware descriptions are automatically abstracted through an Large Language Model (LLM)-guided pipeline into a populated knowledge graph to capture embodiment morphology. Second, cascaded ontological rules and matching patterns infer single-agent functional affordances and multi-agent cooperative affordances. Third, to bridge formal logic with human operators, we leverage LLMs to translate raw Web Ontology Language (OWL) justification traces into fluent natural language explanations. By unifying hardware-grounded semantic models, single and multi-agent affordance reasoning, and natural language justification, our framework advances transparent, trustworthy knowledge-driven autonomy for collaborative robotics.",
+      "authors": [
+        "Bastien Dussard",
+        "Guillaume Sarthou"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Bastien Dussard",
+          "authorEntityId": "author:0a19c4d2fbc5dca5",
+          "affiliations": [
+            "LAAS-RIS, LAAS"
+          ],
+          "affiliationEntityIds": [
+            "institution:94b4ff6af56dadb3"
+          ],
+          "rawName": "Bastien Dussard",
+          "rawAffiliations": [
+            "LAAS-RIS, LAAS"
+          ]
+        },
+        {
+          "name": "Guillaume Sarthou",
+          "authorEntityId": "author:13d81bab17530488",
+          "affiliations": [
+            "LAAS-RIS, EPE UT, LAAS"
+          ],
+          "affiliationEntityIds": [
+            "institution:1a76bb8e7c586672"
+          ],
+          "rawName": "Guillaume Sarthou",
+          "rawAffiliations": [
+            "LAAS-RIS, EPE UT, LAAS"
+          ]
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [
+        "LAAS-RIS, LAAS",
+        "LAAS-RIS, EPE UT, LAAS"
+      ],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13060",
+      "pdfUrl": "https://arxiv.org/pdf/2612.13060",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.13060",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": true,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:7efef0543ca6d8b5",
+      "rawAffiliations": [
+        "LAAS-RIS, LAAS",
+        "LAAS-RIS, EPE UT, LAAS"
+      ],
+      "affiliationEntityIds": [
+        "institution:94b4ff6af56dadb3",
+        "institution:1a76bb8e7c586672"
+      ],
+      "rawAuthors": [
+        "Bastien Dussard",
+        "Guillaume Sarthou"
+      ],
+      "authorEntityIds": [
+        "author:0a19c4d2fbc5dca5",
+        "author:13d81bab17530488"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Bastien Dussard",
+          "affiliations": [
+            "LAAS-RIS, LAAS"
+          ]
+        },
+        {
+          "name": "Guillaume Sarthou",
+          "affiliations": [
+            "LAAS-RIS, EPE UT, LAAS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2612.12455",
+      "title": "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
+      "abstract": "Neurosymbolic AI combines neural perception with symbolic reasoning by casting reasoning as probabilistic inference over symbolic variables conditioned on subsymbolic observations. However, scalability remains a major barrier, since exact and uncertainty-aware reasoning quickly becomes prohibitively expensive. We propose DistFormer, an approximate framework that models one multivariate joint distribution via multiple Bayesian-network factorizations, all parametrized by one neural estimator. Maintaining alternative directed factorizations enables query-dependent tradeoffs between expensive exact inference and faster approximation. During training, DistFormer aligns the induced distributions to each other and to background knowledge using approximate objectives. Our experiments demonstrate that DistFormer scales to setups where exact inference is infeasible and is competitive with existing approximate inference methods.",
+      "authors": [
+        "Zsolt Zombori",
+        "Annegret Seibt",
+        "Lennert De Smet",
+        "Luc De Raedt"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Zsolt Zombori",
+          "authorEntityId": "author:598925da6a7cdca7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zsolt Zombori",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Annegret Seibt",
+          "authorEntityId": "author:acf3ee1379bd833e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Annegret Seibt",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Lennert De Smet",
+          "authorEntityId": "author:0cc87281463af4e4",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Lennert De Smet",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Luc De Raedt",
+          "authorEntityId": "author:e2c4c99259e7c585",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Luc De Raedt",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.SC"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12455",
+      "pdfUrl": "https://arxiv.org/pdf/2612.12455",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.12455",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:0eee43584ad8b30e",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Zsolt Zombori",
+        "Annegret Seibt",
+        "Lennert De Smet",
+        "Luc De Raedt"
+      ],
+      "authorEntityIds": [
+        "author:598925da6a7cdca7",
+        "author:acf3ee1379bd833e",
+        "author:0cc87281463af4e4",
+        "author:e2c4c99259e7c585"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Zsolt Zombori",
+          "affiliations": []
+        },
+        {
+          "name": "Annegret Seibt",
+          "affiliations": []
+        },
+        {
+          "name": "Lennert De Smet",
+          "affiliations": []
+        },
+        {
+          "name": "Luc De Raedt",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.11826",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "abstract": "Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, published leaderboard baselines show that parameter scaling and precondition safety are orthogonal: scaling Llama-3 by 70x (1B to 70B) raises Python AST accuracy from 75.0% to 96.2%, yet degrades Live Irrelevance abstention from 67.3% to 40.38%. Second, we define a five-criterion taxonomy separating partial bolt-on wrappers (Outlines JSON grammar masks, Vector RAG, GraphRAG, latent world models, prompt filters) from Full-Stack Neuro-Symbolic AI (Hybrid AI uniting System 1 Small Language Models with System 2 symbolic verification). Third, evaluating YPipe (https://ypipe.com) -- a sovereign, local-first Full-Stack Neuro-Symbolic AI Platform by iunera -- at the 0.8B CPU SLM floor (Qwen3.5-0.8B) across 3,639 executed cases yields 38.22% executed accuracy (36.33% over all 3,829 cases) while surpassing published scores of 70B-671B and reasoning models on safety guardrails: 62.97% on Live Irrelevance (beating Llama-3.3-70B, p = 2.8e-21, and DeepSeek-V3.2 671B), 14.00% on Missing-Parameter Abstention (Rank 58/110, p = 2.7e-9 vs. 0% 1B-253B baselines), and 87.50% on Live Relevance (Rank 27/110, above o3, Claude-Opus-4-5, and GPT-5.2), with 0.0% missing-parameter fabrication for verifiable, explainable AI (XAI) and on-premise EU AI Act compliance.",
+      "authors": [
+        "Tim Frey",
+        "Christian Schmitt"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Tim Frey",
+          "authorEntityId": "author:401dde5fedf7fb3f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Tim Frey",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Christian Schmitt",
+          "authorEntityId": "author:9215f07464389c58",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Christian Schmitt",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LO",
+        "cs.SE"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11826",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.11826",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:ffdf0fb021686672",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Tim Frey",
+        "Christian Schmitt"
+      ],
+      "authorEntityIds": [
+        "author:401dde5fedf7fb3f",
+        "author:9215f07464389c58"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Tim Frey",
+          "affiliations": []
+        },
+        {
+          "name": "Christian Schmitt",
           "affiliations": []
         }
       ]

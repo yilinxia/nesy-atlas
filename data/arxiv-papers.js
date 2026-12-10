@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-08T23:53:00.542Z",
-  "cursorAt": "2026-12-08T23:53:00.542Z",
+  "generatedAt": "2026-12-10T03:52:02.733Z",
+  "cursorAt": "2026-12-10T03:52:02.733Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-06T21:02:40.008Z",
   "keywords": [
@@ -15,11 +15,103 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-08T02:44:20.393Z",
-  "windowStart": "2026-12-01T02:44:20.393Z",
+  "previousSnapshotAt": "2026-12-08T23:53:00.542Z",
+  "windowStart": "2026-12-01T23:53:00.542Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.13060",
+    "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
+    "abstract": "For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to combine low-level hardware descriptions with high-level multi-agent reasoning and human-understandable explainability. In this paper, we present a consolidated view of previous contributions that together form a neurosymbolic framework integrating hardware grounding, formal Description Logic reasoning, and explanation verbalization into an end-to-end affordance pipeline. First, raw robot hardware descriptions are automatically abstracted through an Large Language Model (LLM)-guided pipeline into a populated knowledge graph to capture embodiment morphology. Second, cascaded ontological rules and matching patterns infer single-agent functional affordances and multi-agent cooperative affordances. Third, to bridge formal logic with human operators, we leverage LLMs to translate raw Web Ontology Language (OWL) justification traces into fluent natural language explanations. By unifying hardware-grounded semantic models, single and multi-agent affordance reasoning, and natural language justification, our framework advances transparent, trustworthy knowledge-driven autonomy for collaborative robotics.",
+    "authors": [
+      "Bastien Dussard",
+      "Guillaume Sarthou"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Bastien Dussard",
+        "affiliations": [
+          "LAAS-RIS, LAAS"
+        ]
+      },
+      {
+        "name": "Guillaume Sarthou",
+        "affiliations": [
+          "LAAS-RIS, EPE UT, LAAS"
+        ]
+      }
+    ],
+    "affiliations": [
+      "LAAS-RIS, LAAS",
+      "LAAS-RIS, EPE UT, LAAS"
+    ],
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.13060",
+    "pdfUrl": "https://arxiv.org/pdf/2612.13060",
+    "matches": {
+      "title": [
+        "neurosymbolic"
+      ],
+      "abstract": [
+        "neurosymbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.12455",
+    "title": "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
+    "abstract": "Neurosymbolic AI combines neural perception with symbolic reasoning by casting reasoning as probabilistic inference over symbolic variables conditioned on subsymbolic observations. However, scalability remains a major barrier, since exact and uncertainty-aware reasoning quickly becomes prohibitively expensive. We propose DistFormer, an approximate framework that models one multivariate joint distribution via multiple Bayesian-network factorizations, all parametrized by one neural estimator. Maintaining alternative directed factorizations enables query-dependent tradeoffs between expensive exact inference and faster approximation. During training, DistFormer aligns the induced distributions to each other and to background knowledge using approximate objectives. Our experiments demonstrate that DistFormer scales to setups where exact inference is infeasible and is competitive with existing approximate inference methods.",
+    "authors": [
+      "Zsolt Zombori",
+      "Annegret Seibt",
+      "Lennert De Smet",
+      "Luc De Raedt"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Zsolt Zombori",
+        "affiliations": []
+      },
+      {
+        "name": "Annegret Seibt",
+        "affiliations": []
+      },
+      {
+        "name": "Lennert De Smet",
+        "affiliations": []
+      },
+      {
+        "name": "Luc De Raedt",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "cs.SC"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.12455",
+    "pdfUrl": "https://arxiv.org/pdf/2612.12455",
+    "matches": {
+      "title": [
+        "neurosymbolic"
+      ],
+      "abstract": [
+        "neurosymbolic"
+      ]
+    }
+  },
   {
     "id": "2612.10030",
     "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
@@ -175,7 +267,7 @@ globalThis.ARXIV_PAPERS = [
     ],
     "affiliations": [],
     "published": "2026-12-04",
-    "updated": "2026-12-04",
+    "updated": "2026-12-09",
     "categories": [
       "cs.AI"
     ],
@@ -187,6 +279,45 @@ globalThis.ARXIV_PAPERS = [
         "neuro-symbolic"
       ],
       "abstract": []
+    }
+  },
+  {
+    "id": "2612.11826",
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "abstract": "Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, published leaderboard baselines show that parameter scaling and precondition safety are orthogonal: scaling Llama-3 by 70x (1B to 70B) raises Python AST accuracy from 75.0% to 96.2%, yet degrades Live Irrelevance abstention from 67.3% to 40.38%. Second, we define a five-criterion taxonomy separating partial bolt-on wrappers (Outlines JSON grammar masks, Vector RAG, GraphRAG, latent world models, prompt filters) from Full-Stack Neuro-Symbolic AI (Hybrid AI uniting System 1 Small Language Models with System 2 symbolic verification). Third, evaluating YPipe (https://ypipe.com) -- a sovereign, local-first Full-Stack Neuro-Symbolic AI Platform by iunera -- at the 0.8B CPU SLM floor (Qwen3.5-0.8B) across 3,639 executed cases yields 38.22% executed accuracy (36.33% over all 3,829 cases) while surpassing published scores of 70B-671B and reasoning models on safety guardrails: 62.97% on Live Irrelevance (beating Llama-3.3-70B, p = 2.8e-21, and DeepSeek-V3.2 671B), 14.00% on Missing-Parameter Abstention (Rank 58/110, p = 2.7e-9 vs. 0% 1B-253B baselines), and 87.50% on Live Relevance (Rank 27/110, above o3, Claude-Opus-4-5, and GPT-5.2), with 0.0% missing-parameter fabrication for verifiable, explainable AI (XAI) and on-premise EU AI Act compliance.",
+    "authors": [
+      "Tim Frey",
+      "Christian Schmitt"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Tim Frey",
+        "affiliations": []
+      },
+      {
+        "name": "Christian Schmitt",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LO",
+      "cs.SE"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.11826",
+    "pdfUrl": "https://arxiv.org/pdf/2612.11826",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
     }
   },
   {
