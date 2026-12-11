@@ -3454,5 +3454,14 @@
     "sourceUrl": "https://www.uniphore.com/blog/",
     "discovered": "2026-12-10",
     "status": "needs-review"
+  },
+  {
+    "company": "Rippletide",
+    "title": "Technical 2026-12-10 Tide-RCA Technical Report How Tide-RCA improved root cause identification across RCA100 and ORCA-Bench while reducing investigation time and model cost. Keshav Das, Fan Hong ↗",
+    "date": "2026-12-10",
+    "url": "https://www.rippletide.com/resources/blog/tide-rca-technical-report",
+    "sourceUrl": "https://www.rippletide.com/resources/blog/",
+    "discovered": "2026-12-11",
+    "status": "needs-review"
   }
 ]
