@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-10T03:52:02.733Z",
-  "cursorAt": "2026-12-10T03:52:02.733Z",
+  "generatedAt": "2026-12-11T06:20:00.563Z",
+  "cursorAt": "2026-12-11T06:20:00.563Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-06T21:02:40.008Z",
   "keywords": [
@@ -15,11 +15,224 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-08T23:53:00.542Z",
-  "windowStart": "2026-12-01T23:53:00.542Z",
+  "previousSnapshotAt": "2026-12-10T03:52:02.733Z",
+  "windowStart": "2026-12-03T03:52:02.733Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.16773",
+    "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
+    "abstract": "Multi-UAV wildfire suppression at the wildland-urban interface demands context-aware protection of critical infrastructure under dynamic, multi-front threats. Optimization-driven and learning-based schedulers rely on numerical objectives and cannot interpret wildfire-event semantics, a limitation we term cognitive rigidity. Current LLM-augmented UAV systems, while capable of semantic reasoning, are mostly open-loop and lack structured interfaces between reasoning and execution. We propose CogScheduler, a neuro-symbolic framework coupling an LLM-in-the-loop agent and a mathematical scheduler within a closed-loop Perceive-Think-Act-Reflect cycle. Upon cognitive triggers, a commander UAV encodes fleet observations of emergent wildfire events and infrastructure relations into a Semantic-Topo-Metric Representation (STMR). Using STMR, the LLM prioritizes an event and selects UAVs for assignment. Its outputs are converted into bounded utility modulation rather than direct motion commands. The mathematical planner uses the modulated utility to compute paths under kinematic and capacity constraints. At each re-trigger, scene updates and short-term memory enable reassessment and correction. Experiments across varying spread rates and 14 LLM backbones show substantial improvements in critical fire coverage and critical fire containment over the baseline, with no trigger-free regression. Ablations validate STMR, feedback, and bounded modulation. Code is available at https://zhicongsun.github.io/cogscheduler.",
+    "authors": [
+      "Zhicong Sun",
+      "Jacqueline T. Y. Lo",
+      "Jinxing Hu"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Zhicong Sun",
+        "affiliations": []
+      },
+      {
+        "name": "Jacqueline T. Y. Lo",
+        "affiliations": []
+      },
+      {
+        "name": "Jinxing Hu",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.RO",
+      "eess.SY"
+    ],
+    "primaryCategory": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.16773",
+    "pdfUrl": "https://arxiv.org/pdf/2612.16773",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.16741",
+    "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
+    "abstract": "We study neuro-symbolic learning with a neural perceptor, a fixed symbolic program, and task labels as the only training supervision. Sampled concept assignments approximate label-likelihood gradients when summing over all assignments is intractable. When relabeling concept values leaves the symbolic program's answer unchanged, we can reuse that answer across the relabelings. These relabelings connect concept assignments into an orbit. OrbitA averages their scores, the gradients of their log probabilities, with model-probability weights. Exact averaging is a Rao--Blackwellization: conditioning on the orbit preserves the expected reward-weighted score and removes its within-orbit variance. The average requires no additional program evaluations; we machine-check these exact properties in Lean~4. The practical estimator approximates this average with $M$ sampled relabelings. For a fixed sampled assignment, it can be biased at finite $M$ and is consistent as $M$ grows. On Hamiltonicity, whose reward is decided by an NP-complete solver call, OrbitA reaches $0.88$ and $0.93$ accuracy with $16\\times$ and $4\\times$ fewer solver calls, respectively, versus $0.80$ for the leave-one-out sampling baseline (RLOO). On ten-vertex connectivity, it escapes (exceeds $0.7$ test accuracy) on $16$ of $16$ seeds using $K=16$ sampled assignments per input and update, versus RLOO's $10$ at $K=256$. On four-hop reachability, it escapes on $15$ of $16$ seeds at $K=64$, while the baselines escape on at most $2$ through $K=256$. Controls show that a large symmetry group alone does not ensure a learning advantage.",
+    "authors": [
+      "Fernando Zhapa-Camacho",
+      "Robert Hoehndorf"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Fernando Zhapa-Camacho",
+        "affiliations": []
+      },
+      {
+        "name": "Robert Hoehndorf",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.16741",
+    "pdfUrl": "https://arxiv.org/pdf/2612.16741",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.16721",
+    "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+    "abstract": "Reconstructing accurate, watertight 3D geometry from sparse multi-view observations is essential across robotics, autonomous systems, and mixed reality. Conventional pipelines face persistent trade-offs: discrete volumetric grids and extracted meshes introduce spatial aliasing, high memory overhead, and discretization artifacts that perforate thin structures or seal fine openings; neural implicit and learned depth-fusion methods require per-scene optimization or opaque network weights with limited analytical guarantees; and classical rational splines or uniform basis functions can oscillate across sharp depth discontinuities. We present NeuSOGA2.5D, a training-free, zero-ground-truth neuro-symbolic framework that reconstructs a closed-form, C2-continuous, pure piecewise-polynomial 3D implicit solid from calibrated 2.5D views. Supporting direct 2.5D inputs and multi-view RGB captures lifted into tight canonical Euclidean orthographic frames. Without GT masks, the front-end extracts depth-domain outer contours and nested holes via non-shrinking Taubin fairing, while the symbolic core builds 2D area implicit polygon splines paired with overshoot-free C1 tensor-product Partial Shape-Preserving Spline (PSPS) depth surfaces (harmonic slopes, compatible twist) and depth halfspaces. NeuSOGA2.5D builds the solid in 0.22s and ray-marches unseen views in 0.31s/view. On all eight NeRF-Synthetic scenes (3 views,zero-GT), it achieves 86.6% Novel Silhouette IoU (+7.4% over TSDF) and 0.0605 Z-MAE; on real-world fox and 3D GT benchmarks, canonical orthographic encoding reaches 93.04% IoU, cutting 3D Chamfer Distance by 26.3% and normal roughness by 14.5% over perspective encoding.",
+    "authors": [
+      "Qingde Li",
+      "Qingqi Hong",
+      "Zihan Li",
+      "Jie Tian"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Qingde Li",
+        "affiliations": []
+      },
+      {
+        "name": "Qingqi Hong",
+        "affiliations": []
+      },
+      {
+        "name": "Zihan Li",
+        "affiliations": []
+      },
+      {
+        "name": "Jie Tian",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.16721",
+    "pdfUrl": "https://arxiv.org/pdf/2612.16721",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.16054",
+    "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
+    "abstract": "Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment multi-argument mechanisms and conflate opposite polarities. We present a Four-Layer Neurosymbolic Hyperontology Architecture (auto-hyperontology v0.5.0) governed by a formal Orthogonality Invariant partitioning four symbolic representational tiers (not neural network layers): (i) Layer 1, dependency-based syntactic n-grams (sn-grams) serialized via bifurcated bracket-and-comma metalanguage and scored with a Positive Semi-Definite (PSD) Soft Cosine Measure; (ii) Layer 2, canonicalization via 65 Simple Standard Meaning-Text Theory (MTT) Lexical Functions (LFs) with bilingual support-verb promotion, polarity tagging, and symbolic-domain bypass; (iii) Layer 3, attributed n-ary hyperedges with polarity-preserving canonical merging; and (iv) Layer 4, lossless Chinese Remainder Theorem (CRT) congruence keys over coprime moduli (997, 97, 31, 13), prime-jump traversal, normalized scoring R_lambda, and token-budgeted attribute pruning. We evaluate on PubMedQA across two teacher compilers (qwen38flash and medgemma2:26b) and run a five-system ablation across standard PubMedQA, multi-hop synthesis, and adversarial refusal using independent model families (Teacher: medgemma2:26b, Student: intuyt:macro, Blind Judge: qwen3:30b-a3b). On standard PubMedQA, the full four-layer model achieves ~94% Faithfulness, ~96% Correctness, and 100% Decision Accuracy, outperforming BM25 (~82%/82%/83%) and v0.4.0 (~76%/77%/100%) while collapsing 95% bootstrap CIs from +/-25% to +/-3%, reaching 91.7% multi-hop correctness (+10.0 pts over BM25) and Pareto-dominating v0.4.0 and the cosine-only (S=I) ablation at ~96% composite quality.",
+    "authors": [
+      "Christian Efraín Maldonado-Sifuentes",
+      "Olga Kolesnikova",
+      "Grigori Sidorov",
+      "Alexander Gelbukh",
+      "Ildar Batyrshin"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Christian Efraín Maldonado-Sifuentes",
+        "affiliations": []
+      },
+      {
+        "name": "Olga Kolesnikova",
+        "affiliations": []
+      },
+      {
+        "name": "Grigori Sidorov",
+        "affiliations": []
+      },
+      {
+        "name": "Alexander Gelbukh",
+        "affiliations": []
+      },
+      {
+        "name": "Ildar Batyrshin",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "primaryCategory": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.16054",
+    "pdfUrl": "https://arxiv.org/pdf/2612.16054",
+    "matches": {
+      "title": [
+        "neurosymbolic"
+      ],
+      "abstract": [
+        "neurosymbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.15388",
+    "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+    "abstract": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and have achieved strong results in domains from law to planning and optimization. We present \\cog, an open Python framework that builds on these successes to provide an \\emph{integrative} agent architecture, in which designers combine several modes of neurosymbolic reasoning within a single agent. LLMs and symbolic reasoning play complementary roles: LLMs interpret and generate natural language by translating it to and from typed domain objects, while symbolic components make decisions and reason deterministically. We demonstrate the generality of \\cog with six agents spanning health-data de-identification, combinatorial problems, legal eligibility validation, policy-compliant incident triage, payments policy enforcement, and logistics price quoting. On de-identification, a \\cog agent with a local 20B-parameter model outperformed an LLM-only agent using Claude Sonnet~5.5 in every run. On the combinatorial problems, \\cog agents solved every instance within seconds on a CPU, whereas GPT-5.5's accuracy declined with complexity and its latency grew to minutes.",
+    "authors": [
+      "Shiwali Mohan",
+      "Nate Derbinsky"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Shiwali Mohan",
+        "affiliations": []
+      },
+      {
+        "name": "Nate Derbinsky",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "categories": [
+      "cs.AI",
+      "cs.SC"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.15388",
+    "pdfUrl": "https://arxiv.org/pdf/2612.15388",
+    "matches": {
+      "title": [
+        "neurosymbolic"
+      ],
+      "abstract": [
+        "neurosymbolic"
+      ]
+    }
+  },
   {
     "id": "2612.13060",
     "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
@@ -47,7 +260,7 @@ globalThis.ARXIV_PAPERS = [
       "LAAS-RIS, EPE UT, LAAS"
     ],
     "published": "2026-12-08",
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "categories": [
       "cs.AI",
       "cs.RO"
@@ -488,7 +701,7 @@ globalThis.ARXIV_PAPERS = [
     ],
     "affiliations": [],
     "published": "2026-12-03",
-    "updated": "2026-12-04",
+    "updated": "2026-12-09",
     "categories": [
       "cs.CL",
       "cs.LG"

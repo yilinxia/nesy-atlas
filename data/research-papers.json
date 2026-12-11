@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T03:52:03.283Z",
+  "generatedAt": "2026-12-11T06:20:01.292Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1973,
+  "paperCount": 1978,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1668
+      "count": 1673
     },
     {
       "id": "nesy-proceedings",
@@ -687,6 +687,17 @@
         ]
       },
       {
+        "id": "author:6fc1001c38d7e95f",
+        "name": "Robert Hoehndorf",
+        "aliases": [
+          "Robert Hoehndorf"
+        ],
+        "paperCount": 9,
+        "institutionIds": [
+          "institution:46f6d6f8add5d072"
+        ]
+      },
+      {
         "id": "author:081afe9977fe80fb",
         "name": "Zhi Zhou",
         "aliases": [
@@ -852,17 +863,6 @@
         ]
       },
       {
-        "id": "author:6fc1001c38d7e95f",
-        "name": "Robert Hoehndorf",
-        "aliases": [
-          "Robert Hoehndorf"
-        ],
-        "paperCount": 8,
-        "institutionIds": [
-          "institution:46f6d6f8add5d072"
-        ]
-      },
-      {
         "id": "author:322c305ef68a935f",
         "name": "Sahil Shah",
         "aliases": [
@@ -1009,6 +1009,17 @@
           "institution:72f9022c7ba72d5a",
           "institution:9b1dca853f0d341b",
           "institution:a54b78c9533cdcf1"
+        ]
+      },
+      {
+        "id": "author:6d4723171cf79f28",
+        "name": "Fernando Zhapa-Camacho",
+        "aliases": [
+          "Fernando Zhapa-Camacho"
+        ],
+        "paperCount": 7,
+        "institutionIds": [
+          "institution:46f6d6f8add5d072"
         ]
       },
       {
@@ -1247,17 +1258,6 @@
           "institution:4f85329e76bc9454",
           "institution:7b971ad17fd639eb",
           "institution:a360549ab82d6b07"
-        ]
-      },
-      {
-        "id": "author:6d4723171cf79f28",
-        "name": "Fernando Zhapa-Camacho",
-        "aliases": [
-          "Fernando Zhapa-Camacho"
-        ],
-        "paperCount": 6,
-        "institutionIds": [
-          "institution:46f6d6f8add5d072"
         ]
       },
       {
@@ -4316,6 +4316,15 @@
         ]
       },
       {
+        "id": "author:bb53cf0725ea61e7",
+        "name": "Jie Tian",
+        "aliases": [
+          "Jie Tian"
+        ],
+        "paperCount": 3,
+        "institutionIds": []
+      },
+      {
         "id": "author:9a1fb8dd39ea0dc8",
         "name": "Jie Wang",
         "aliases": [
@@ -5068,6 +5077,24 @@
         "institutionIds": [
           "institution:c2dab080fa856716"
         ]
+      },
+      {
+        "id": "author:d1065376bd9982ff",
+        "name": "Qingde Li",
+        "aliases": [
+          "Qingde Li"
+        ],
+        "paperCount": 3,
+        "institutionIds": []
+      },
+      {
+        "id": "author:318569a88234c65a",
+        "name": "Qingqi Hong",
+        "aliases": [
+          "Qingqi Hong"
+        ],
+        "paperCount": 3,
+        "institutionIds": []
       },
       {
         "id": "author:f91255c14b2e6e0a",
@@ -6001,6 +6028,15 @@
           "institution:c211f53780bf2faf",
           "institution:c86097ab77431341"
         ]
+      },
+      {
+        "id": "author:885a333c5f374a01",
+        "name": "Zihan Li",
+        "aliases": [
+          "Zihan Li"
+        ],
+        "paperCount": 3,
+        "institutionIds": []
       },
       {
         "id": "author:9faad717b2d81920",
@@ -8951,15 +8987,6 @@
         ]
       },
       {
-        "id": "author:bb53cf0725ea61e7",
-        "name": "Jie Tian",
-        "aliases": [
-          "Jie Tian"
-        ],
-        "paperCount": 2,
-        "institutionIds": []
-      },
-      {
         "id": "author:088d99570515465d",
         "name": "Jieke Shi",
         "aliases": [
@@ -10763,24 +10790,6 @@
         "name": "Qing Yang",
         "aliases": [
           "Qing Yang"
-        ],
-        "paperCount": 2,
-        "institutionIds": []
-      },
-      {
-        "id": "author:d1065376bd9982ff",
-        "name": "Qingde Li",
-        "aliases": [
-          "Qingde Li"
-        ],
-        "paperCount": 2,
-        "institutionIds": []
-      },
-      {
-        "id": "author:318569a88234c65a",
-        "name": "Qingqi Hong",
-        "aliases": [
-          "Qingqi Hong"
         ],
         "paperCount": 2,
         "institutionIds": []
@@ -13833,15 +13842,6 @@
         ]
       },
       {
-        "id": "author:885a333c5f374a01",
-        "name": "Zihan Li",
-        "aliases": [
-          "Zihan Li"
-        ],
-        "paperCount": 2,
-        "institutionIds": []
-      },
-      {
         "id": "author:e005e96dc6c73ecb",
         "name": "Zihan Ye",
         "aliases": [
@@ -16073,6 +16073,15 @@
           "institution:90b589325857dff0",
           "institution:aa2be35854d57bb8"
         ]
+      },
+      {
+        "id": "author:fc2eb996b4edb54f",
+        "name": "Alexander Gelbukh",
+        "aliases": [
+          "Alexander Gelbukh"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:86447ef65106ef1f",
@@ -22496,6 +22505,15 @@
         "institutionIds": [
           "institution:4bd4d8f94385c981"
         ]
+      },
+      {
+        "id": "author:a4416823956e3705",
+        "name": "Christian Efraín Maldonado-Sifuentes",
+        "aliases": [
+          "Christian Efraín Maldonado-Sifuentes"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:fc9ecacf42152c73",
@@ -29596,6 +29614,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:e4e7bbca3e1bf046",
+        "name": "Grigori Sidorov",
+        "aliases": [
+          "Grigori Sidorov"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:c98cc8b31b94330b",
         "name": "Grigorios Tsoumakas",
         "aliases": [
@@ -32986,6 +33013,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:33b945332c8cbe76",
+        "name": "Ildar Batyrshin",
+        "aliases": [
+          "Ildar Batyrshin"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:a69d22871731c699",
         "name": "Ilgu Kang",
         "aliases": [
@@ -33546,6 +33582,15 @@
         "institutionIds": [
           "institution:696535ca6e8f4866"
         ]
+      },
+      {
+        "id": "author:a6654d7fc9e0e896",
+        "name": "Jacqueline T. Y. Lo",
+        "aliases": [
+          "Jacqueline T. Y. Lo"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:b2fb49b7379bd8f9",
@@ -36380,6 +36425,15 @@
         "name": "Jinxin Chi",
         "aliases": [
           "Jinxin Chi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:ed9be4297b085f4b",
+        "name": "Jinxing Hu",
+        "aliases": [
+          "Jinxing Hu"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -47666,6 +47720,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:8deced17e811e31c",
+        "name": "Nate Derbinsky",
+        "aliases": [
+          "Nate Derbinsky"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:1bbe0168349b1ede",
         "name": "Nathan Gavenski",
         "aliases": [
@@ -48956,6 +49019,15 @@
           "institution:62332a0da9cfffe1",
           "institution:a56c43bba73c9d12"
         ]
+      },
+      {
+        "id": "author:2724fe9fda8a6fad",
+        "name": "Olga Kolesnikova",
+        "aliases": [
+          "Olga Kolesnikova"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:9551d4e17e21cfde",
@@ -56443,6 +56515,15 @@
           "institution:975baf152daabc81",
           "institution:f43b260c65382b8b"
         ]
+      },
+      {
+        "id": "author:cfd9212282a14de0",
+        "name": "Shiwali Mohan",
+        "aliases": [
+          "Shiwali Mohan"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:405c4016a31c2b31",
@@ -70247,6 +70328,15 @@
         "name": "Zhichao Hou",
         "aliases": [
           "Zhichao Hou"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:208f4dd3d55e90ab",
+        "name": "Zhicong Sun",
+        "aliases": [
+          "Zhicong Sun"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -395483,6 +395573,491 @@
         },
         {
           "name": "Christian Schmitt",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.16773",
+      "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
+      "abstract": "Multi-UAV wildfire suppression at the wildland-urban interface demands context-aware protection of critical infrastructure under dynamic, multi-front threats. Optimization-driven and learning-based schedulers rely on numerical objectives and cannot interpret wildfire-event semantics, a limitation we term cognitive rigidity. Current LLM-augmented UAV systems, while capable of semantic reasoning, are mostly open-loop and lack structured interfaces between reasoning and execution. We propose CogScheduler, a neuro-symbolic framework coupling an LLM-in-the-loop agent and a mathematical scheduler within a closed-loop Perceive-Think-Act-Reflect cycle. Upon cognitive triggers, a commander UAV encodes fleet observations of emergent wildfire events and infrastructure relations into a Semantic-Topo-Metric Representation (STMR). Using STMR, the LLM prioritizes an event and selects UAVs for assignment. Its outputs are converted into bounded utility modulation rather than direct motion commands. The mathematical planner uses the modulated utility to compute paths under kinematic and capacity constraints. At each re-trigger, scene updates and short-term memory enable reassessment and correction. Experiments across varying spread rates and 14 LLM backbones show substantial improvements in critical fire coverage and critical fire containment over the baseline, with no trigger-free regression. Ablations validate STMR, feedback, and bounded modulation. Code is available at https://zhicongsun.github.io/cogscheduler.",
+      "authors": [
+        "Zhicong Sun",
+        "Jacqueline T. Y. Lo",
+        "Jinxing Hu"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Zhicong Sun",
+          "authorEntityId": "author:208f4dd3d55e90ab",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zhicong Sun",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jacqueline T. Y. Lo",
+          "authorEntityId": "author:a6654d7fc9e0e896",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jacqueline T. Y. Lo",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jinxing Hu",
+          "authorEntityId": "author:ed9be4297b085f4b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jinxing Hu",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16773",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16773",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.16773",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:ca5232fb433c0513",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Zhicong Sun",
+        "Jacqueline T. Y. Lo",
+        "Jinxing Hu"
+      ],
+      "authorEntityIds": [
+        "author:208f4dd3d55e90ab",
+        "author:a6654d7fc9e0e896",
+        "author:ed9be4297b085f4b"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Zhicong Sun",
+          "affiliations": []
+        },
+        {
+          "name": "Jacqueline T. Y. Lo",
+          "affiliations": []
+        },
+        {
+          "name": "Jinxing Hu",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.16741",
+      "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
+      "abstract": "We study neuro-symbolic learning with a neural perceptor, a fixed symbolic program, and task labels as the only training supervision. Sampled concept assignments approximate label-likelihood gradients when summing over all assignments is intractable. When relabeling concept values leaves the symbolic program's answer unchanged, we can reuse that answer across the relabelings. These relabelings connect concept assignments into an orbit. OrbitA averages their scores, the gradients of their log probabilities, with model-probability weights. Exact averaging is a Rao--Blackwellization: conditioning on the orbit preserves the expected reward-weighted score and removes its within-orbit variance. The average requires no additional program evaluations; we machine-check these exact properties in Lean~4. The practical estimator approximates this average with $M$ sampled relabelings. For a fixed sampled assignment, it can be biased at finite $M$ and is consistent as $M$ grows. On Hamiltonicity, whose reward is decided by an NP-complete solver call, OrbitA reaches $0.88$ and $0.93$ accuracy with $16\\times$ and $4\\times$ fewer solver calls, respectively, versus $0.80$ for the leave-one-out sampling baseline (RLOO). On ten-vertex connectivity, it escapes (exceeds $0.7$ test accuracy) on $16$ of $16$ seeds using $K=16$ sampled assignments per input and update, versus RLOO's $10$ at $K=256$. On four-hop reachability, it escapes on $15$ of $16$ seeds at $K=64$, while the baselines escape on at most $2$ through $K=256$. Controls show that a large symmetry group alone does not ensure a learning advantage.",
+      "authors": [
+        "Fernando Zhapa-Camacho",
+        "Robert Hoehndorf"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Fernando Zhapa-Camacho",
+          "authorEntityId": "author:6d4723171cf79f28",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Fernando Zhapa-Camacho",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Robert Hoehndorf",
+          "authorEntityId": "author:6fc1001c38d7e95f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Robert Hoehndorf",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16741",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16741",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.16741",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:9bfdcda241d047f9",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Fernando Zhapa-Camacho",
+        "Robert Hoehndorf"
+      ],
+      "authorEntityIds": [
+        "author:6d4723171cf79f28",
+        "author:6fc1001c38d7e95f"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Fernando Zhapa-Camacho",
+          "affiliations": []
+        },
+        {
+          "name": "Robert Hoehndorf",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.16721",
+      "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+      "abstract": "Reconstructing accurate, watertight 3D geometry from sparse multi-view observations is essential across robotics, autonomous systems, and mixed reality. Conventional pipelines face persistent trade-offs: discrete volumetric grids and extracted meshes introduce spatial aliasing, high memory overhead, and discretization artifacts that perforate thin structures or seal fine openings; neural implicit and learned depth-fusion methods require per-scene optimization or opaque network weights with limited analytical guarantees; and classical rational splines or uniform basis functions can oscillate across sharp depth discontinuities. We present NeuSOGA2.5D, a training-free, zero-ground-truth neuro-symbolic framework that reconstructs a closed-form, C2-continuous, pure piecewise-polynomial 3D implicit solid from calibrated 2.5D views. Supporting direct 2.5D inputs and multi-view RGB captures lifted into tight canonical Euclidean orthographic frames. Without GT masks, the front-end extracts depth-domain outer contours and nested holes via non-shrinking Taubin fairing, while the symbolic core builds 2D area implicit polygon splines paired with overshoot-free C1 tensor-product Partial Shape-Preserving Spline (PSPS) depth surfaces (harmonic slopes, compatible twist) and depth halfspaces. NeuSOGA2.5D builds the solid in 0.22s and ray-marches unseen views in 0.31s/view. On all eight NeRF-Synthetic scenes (3 views,zero-GT), it achieves 86.6% Novel Silhouette IoU (+7.4% over TSDF) and 0.0605 Z-MAE; on real-world fox and 3D GT benchmarks, canonical orthographic encoding reaches 93.04% IoU, cutting 3D Chamfer Distance by 26.3% and normal roughness by 14.5% over perspective encoding.",
+      "authors": [
+        "Qingde Li",
+        "Qingqi Hong",
+        "Zihan Li",
+        "Jie Tian"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Qingde Li",
+          "authorEntityId": "author:d1065376bd9982ff",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Qingde Li",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Qingqi Hong",
+          "authorEntityId": "author:318569a88234c65a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Qingqi Hong",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Zihan Li",
+          "authorEntityId": "author:885a333c5f374a01",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zihan Li",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jie Tian",
+          "authorEntityId": "author:bb53cf0725ea61e7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jie Tian",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16721",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16721",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.16721",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:95b52b651a0996b2",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Qingde Li",
+        "Qingqi Hong",
+        "Zihan Li",
+        "Jie Tian"
+      ],
+      "authorEntityIds": [
+        "author:d1065376bd9982ff",
+        "author:318569a88234c65a",
+        "author:885a333c5f374a01",
+        "author:bb53cf0725ea61e7"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Qingde Li",
+          "affiliations": []
+        },
+        {
+          "name": "Qingqi Hong",
+          "affiliations": []
+        },
+        {
+          "name": "Zihan Li",
+          "affiliations": []
+        },
+        {
+          "name": "Jie Tian",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.16054",
+      "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
+      "abstract": "Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment multi-argument mechanisms and conflate opposite polarities. We present a Four-Layer Neurosymbolic Hyperontology Architecture (auto-hyperontology v0.5.0) governed by a formal Orthogonality Invariant partitioning four symbolic representational tiers (not neural network layers): (i) Layer 1, dependency-based syntactic n-grams (sn-grams) serialized via bifurcated bracket-and-comma metalanguage and scored with a Positive Semi-Definite (PSD) Soft Cosine Measure; (ii) Layer 2, canonicalization via 65 Simple Standard Meaning-Text Theory (MTT) Lexical Functions (LFs) with bilingual support-verb promotion, polarity tagging, and symbolic-domain bypass; (iii) Layer 3, attributed n-ary hyperedges with polarity-preserving canonical merging; and (iv) Layer 4, lossless Chinese Remainder Theorem (CRT) congruence keys over coprime moduli (997, 97, 31, 13), prime-jump traversal, normalized scoring R_lambda, and token-budgeted attribute pruning. We evaluate on PubMedQA across two teacher compilers (qwen38flash and medgemma2:26b) and run a five-system ablation across standard PubMedQA, multi-hop synthesis, and adversarial refusal using independent model families (Teacher: medgemma2:26b, Student: intuyt:macro, Blind Judge: qwen3:30b-a3b). On standard PubMedQA, the full four-layer model achieves ~94% Faithfulness, ~96% Correctness, and 100% Decision Accuracy, outperforming BM25 (~82%/82%/83%) and v0.4.0 (~76%/77%/100%) while collapsing 95% bootstrap CIs from +/-25% to +/-3%, reaching 91.7% multi-hop correctness (+10.0 pts over BM25) and Pareto-dominating v0.4.0 and the cosine-only (S=I) ablation at ~96% composite quality.",
+      "authors": [
+        "Christian Efraín Maldonado-Sifuentes",
+        "Olga Kolesnikova",
+        "Grigori Sidorov",
+        "Alexander Gelbukh",
+        "Ildar Batyrshin"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Christian Efraín Maldonado-Sifuentes",
+          "authorEntityId": "author:a4416823956e3705",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Christian Efraín Maldonado-Sifuentes",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Olga Kolesnikova",
+          "authorEntityId": "author:2724fe9fda8a6fad",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Olga Kolesnikova",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Grigori Sidorov",
+          "authorEntityId": "author:e4e7bbca3e1bf046",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Grigori Sidorov",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Alexander Gelbukh",
+          "authorEntityId": "author:fc2eb996b4edb54f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Alexander Gelbukh",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Ildar Batyrshin",
+          "authorEntityId": "author:33b945332c8cbe76",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ildar Batyrshin",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16054",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16054",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.16054",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:bc037ec33bb9cddc",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Christian Efraín Maldonado-Sifuentes",
+        "Olga Kolesnikova",
+        "Grigori Sidorov",
+        "Alexander Gelbukh",
+        "Ildar Batyrshin"
+      ],
+      "authorEntityIds": [
+        "author:a4416823956e3705",
+        "author:2724fe9fda8a6fad",
+        "author:e4e7bbca3e1bf046",
+        "author:fc2eb996b4edb54f",
+        "author:33b945332c8cbe76"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Christian Efraín Maldonado-Sifuentes",
+          "affiliations": []
+        },
+        {
+          "name": "Olga Kolesnikova",
+          "affiliations": []
+        },
+        {
+          "name": "Grigori Sidorov",
+          "affiliations": []
+        },
+        {
+          "name": "Alexander Gelbukh",
+          "affiliations": []
+        },
+        {
+          "name": "Ildar Batyrshin",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.15388",
+      "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+      "abstract": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and have achieved strong results in domains from law to planning and optimization. We present \\cog, an open Python framework that builds on these successes to provide an \\emph{integrative} agent architecture, in which designers combine several modes of neurosymbolic reasoning within a single agent. LLMs and symbolic reasoning play complementary roles: LLMs interpret and generate natural language by translating it to and from typed domain objects, while symbolic components make decisions and reason deterministically. We demonstrate the generality of \\cog with six agents spanning health-data de-identification, combinatorial problems, legal eligibility validation, policy-compliant incident triage, payments policy enforcement, and logistics price quoting. On de-identification, a \\cog agent with a local 20B-parameter model outperformed an LLM-only agent using Claude Sonnet~5.5 in every run. On the combinatorial problems, \\cog agents solved every instance within seconds on a CPU, whereas GPT-5.5's accuracy declined with complexity and its latency grew to minutes.",
+      "authors": [
+        "Shiwali Mohan",
+        "Nate Derbinsky"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Shiwali Mohan",
+          "authorEntityId": "author:cfd9212282a14de0",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Shiwali Mohan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Nate Derbinsky",
+          "authorEntityId": "author:8deced17e811e31c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Nate Derbinsky",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SC"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15388",
+      "pdfUrl": "https://arxiv.org/pdf/2612.15388",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.15388",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:0b51645e25f2ff73",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Shiwali Mohan",
+        "Nate Derbinsky"
+      ],
+      "authorEntityIds": [
+        "author:cfd9212282a14de0",
+        "author:8deced17e811e31c"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Shiwali Mohan",
+          "affiliations": []
+        },
+        {
+          "name": "Nate Derbinsky",
           "affiliations": []
         }
       ]
