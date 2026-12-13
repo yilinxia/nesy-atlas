@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-12T06:18:18.690Z",
-  "cursorAt": "2026-12-12T06:18:18.690Z",
+  "generatedAt": "2026-12-13T04:59:42.473Z",
+  "cursorAt": "2026-12-13T04:59:42.473Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-06T21:02:40.008Z",
   "keywords": [
@@ -15,8 +15,8 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-11T06:20:00.563Z",
-  "windowStart": "2026-12-04T06:20:00.563Z",
+  "previousSnapshotAt": "2026-12-12T06:18:18.690Z",
+  "windowStart": "2026-12-05T06:18:18.690Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
