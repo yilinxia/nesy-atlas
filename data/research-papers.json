@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:59:42.993Z",
+  "generatedAt": "2026-12-14T04:16:06.639Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1978,
+  "paperCount": 1981,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1673
+      "count": 1676
     },
     {
       "id": "nesy-proceedings",
@@ -4686,6 +4686,17 @@
         "institutionIds": [
           "institution:1f879f969c574667",
           "institution:f9674531b0c1344a"
+        ]
+      },
+      {
+        "id": "author:69b0c5b61d7e4828",
+        "name": "Manasi Patwardhan",
+        "aliases": [
+          "Manasi Patwardhan"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:7b1053a525f83bbf"
         ]
       },
       {
@@ -9860,17 +9871,6 @@
         ]
       },
       {
-        "id": "author:69b0c5b61d7e4828",
-        "name": "Manasi Patwardhan",
-        "aliases": [
-          "Manasi Patwardhan"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:7b1053a525f83bbf"
-        ]
-      },
-      {
         "id": "author:6cbb9a312753fe42",
         "name": "Manuel Brack",
         "aliases": [
@@ -9937,6 +9937,17 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:c8a6aba3b1bbec00"
+        ]
+      },
+      {
+        "id": "author:f8a3b11aac7314ad",
+        "name": "Marjan Alirezaie",
+        "aliases": [
+          "Marjan Alirezaie"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:bc7d557cf7a6e208"
         ]
       },
       {
@@ -10133,6 +10144,17 @@
         "institutionIds": [
           "institution:1ba4ddc6758a80c0",
           "institution:87d9a45b3389372f"
+        ]
+      },
+      {
+        "id": "author:db1355835ed93ddf",
+        "name": "Mina Gabriel",
+        "aliases": [
+          "Mina Gabriel"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:509f6905959511cb"
         ]
       },
       {
@@ -10644,6 +10666,17 @@
         ]
       },
       {
+        "id": "author:fa3dd095d6262b9c",
+        "name": "Pei Wang",
+        "aliases": [
+          "Pei Wang"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:509f6905959511cb"
+        ]
+      },
+      {
         "id": "author:e3b644d9d61e2084",
         "name": "Peiqi Yu",
         "aliases": [
@@ -11028,17 +11061,6 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:bf3ddd5552577ff0"
-        ]
-      },
-      {
-        "id": "author:8cd2852355f9684f",
-        "name": "Reza Haffari",
-        "aliases": [
-          "Reza Haffari"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:02e0cb0a82c051ec"
         ]
       },
       {
@@ -11689,6 +11711,15 @@
         ]
       },
       {
+        "id": "author:1eb6d0a774af5d31",
+        "name": "Siddhesh Thombre",
+        "aliases": [
+          "Siddhesh Thombre"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:629de323ef030361",
         "name": "Siegfried Nijssen",
         "aliases": [
@@ -11807,6 +11838,17 @@
         ],
         "paperCount": 2,
         "institutionIds": []
+      },
+      {
+        "id": "author:df858d9fdea56265",
+        "name": "Srinivas Shakkottai",
+        "aliases": [
+          "Srinivas Shakkottai"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:c00e7ad7bbe6619e"
+        ]
       },
       {
         "id": "author:c00cc9ce59289c9f",
@@ -11962,6 +12004,15 @@
         "institutionIds": [
           "institution:0fbadc849bc98650"
         ]
+      },
+      {
+        "id": "author:b07067a72664d8e7",
+        "name": "Sunita Sarawagi",
+        "aliases": [
+          "Sunita Sarawagi"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
       },
       {
         "id": "author:628d52580043da2b",
@@ -16349,6 +16400,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:e29f535688d0819c",
+        "name": "Ali Mamaghani",
+        "aliases": [
+          "Ali Mamaghani"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:47f2c80ef5c101a9",
         "name": "Ali Riza Durmaz",
         "aliases": [
@@ -18556,15 +18616,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:cf71e193e53f2acd",
-        "name": "Arghya Pal",
-        "aliases": [
-          "Arghya Pal"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:222a3f22114f6751",
         "name": "Arijit Khan",
         "aliases": [
@@ -19130,17 +19181,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:73f07955e9ed8737",
-        "name": "Aur{é}lie Clodic",
-        "aliases": [
-          "Aur{é}lie Clodic"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:055b0cc8f77ce6b6"
-        ]
-      },
-      {
         "id": "author:a04c720a4c736f70",
         "name": "Aurélie Bertaux",
         "aliases": [
@@ -19151,6 +19191,15 @@
           "institution:15875bcf7f3e2dec",
           "institution:f9f98261855b33ef"
         ]
+      },
+      {
+        "id": "author:6fc32287e0ba8d56",
+        "name": "Aurélie Clodic",
+        "aliases": [
+          "Aurélie Clodic"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:edb3c66c10ead32f",
@@ -25158,6 +25207,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:6fe6d9260fa5b6f6",
+        "name": "Dinesh Bharadia",
+        "aliases": [
+          "Dinesh Bharadia"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:095bee676f2190df",
         "name": "Dinesh Garg",
         "aliases": [
@@ -27209,6 +27267,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:3e9af9053539a21d",
+        "name": "Faith Sang",
+        "aliases": [
+          "Faith Sang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:36d7ca4513c54bae",
         "name": "Fan Fan",
         "aliases": [
@@ -27396,15 +27463,6 @@
         "institutionIds": [
           "institution:85eee734d249f6b1"
         ]
-      },
-      {
-        "id": "author:606d349fdfe66bc5",
-        "name": "Farshad Noravesh",
-        "aliases": [
-          "Farshad Noravesh"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
       },
       {
         "id": "author:c2b64bec05eaf565",
@@ -32264,6 +32322,15 @@
         "name": "Hossein Nourkhiz Mahjoub",
         "aliases": [
           "Hossein Nourkhiz Mahjoub"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:0199e9f53f1630b5",
+        "name": "Hossein Rahnama",
+        "aliases": [
+          "Hossein Rahnama"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -40279,15 +40346,6 @@
         ]
       },
       {
-        "id": "author:204f17517223bd8a",
-        "name": "Layki Soon",
-        "aliases": [
-          "Layki Soon"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:a6cbe854cb6e3f93",
         "name": "Le Hai Ha",
         "aliases": [
@@ -43594,17 +43652,6 @@
         ]
       },
       {
-        "id": "author:f8a3b11aac7314ad",
-        "name": "Marjan Alirezaie",
-        "aliases": [
-          "Marjan Alirezaie"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:bc7d557cf7a6e208"
-        ]
-      },
-      {
         "id": "author:354fa8aa5360e3c3",
         "name": "Marjorie Mcshane",
         "aliases": [
@@ -45780,17 +45827,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:db1355835ed93ddf",
-        "name": "Mina Gabriel",
-        "aliases": [
-          "Mina Gabriel"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:509f6905959511cb"
-        ]
-      },
-      {
         "id": "author:0528c66b0252089f",
         "name": "Minal Suresh Patil",
         "aliases": [
@@ -47644,6 +47680,15 @@
         "name": "Narendra Badam",
         "aliases": [
           "Narendra Badam"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:d0fbf4c52b5f7699",
+        "name": "Narendran Srinivasan",
+        "aliases": [
+          "Narendran Srinivasan"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -50102,17 +50147,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:fa3dd095d6262b9c",
-        "name": "Pei Wang",
-        "aliases": [
-          "Pei Wang"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:509f6905959511cb"
-        ]
-      },
-      {
         "id": "author:48593d1f915e1a64",
         "name": "Pei Zhang",
         "aliases": [
@@ -51712,6 +51746,15 @@
         ]
       },
       {
+        "id": "author:b65affaff1225f1f",
+        "name": "Qingyuan Zheng",
+        "aliases": [
+          "Qingyuan Zheng"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:e4c6c2539d0352dc",
         "name": "Qinhong Zhou",
         "aliases": [
@@ -52764,6 +52807,17 @@
         ],
         "paperCount": 1,
         "institutionIds": []
+      },
+      {
+        "id": "author:8cd2852355f9684f",
+        "name": "Reza Haffari",
+        "aliases": [
+          "Reza Haffari"
+        ],
+        "paperCount": 1,
+        "institutionIds": [
+          "institution:02e0cb0a82c051ec"
+        ]
       },
       {
         "id": "author:e7097c6265c1f1d5",
@@ -57183,15 +57237,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:1eb6d0a774af5d31",
-        "name": "Siddhesh Thombre",
-        "aliases": [
-          "Siddhesh Thombre"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:65ba39ac9831babc",
         "name": "Sidhant Bhavnani",
         "aliases": [
@@ -58183,6 +58228,15 @@
         ]
       },
       {
+        "id": "author:2731cd39ff3a712f",
+        "name": "Sourena Khanzadeh",
+        "aliases": [
+          "Sourena Khanzadeh"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:45912e78b03c23e9",
         "name": "Sousa Ribeiro",
         "aliases": [
@@ -58265,17 +58319,6 @@
         "paperCount": 1,
         "institutionIds": [
           "institution:ac7aeed6b85a0a40"
-        ]
-      },
-      {
-        "id": "author:df858d9fdea56265",
-        "name": "Srinivas Shakkottai",
-        "aliases": [
-          "Srinivas Shakkottai"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:c00e7ad7bbe6619e"
         ]
       },
       {
@@ -59045,15 +59088,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:b07067a72664d8e7",
-        "name": "Sunita Sarawagi",
-        "aliases": [
-          "Sunita Sarawagi"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:22fd748f05db8685",
         "name": "Suparna Bhattacharya",
         "aliases": [
@@ -59114,6 +59148,15 @@
         "institutionIds": [
           "institution:ac9dc63b4bd4669a"
         ]
+      },
+      {
+        "id": "author:2949c469a894cc79",
+        "name": "Sushila Seshasayee",
+        "aliases": [
+          "Sushila Seshasayee"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:c590cb0811c33d8b",
@@ -61292,6 +61335,15 @@
         "institutionIds": [
           "institution:a55a77635edc8711"
         ]
+      },
+      {
+        "id": "author:eb032f089f0354f2",
+        "name": "Ushasi Ghosh",
+        "aliases": [
+          "Ushasi Ghosh"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:f4345461e3d53be2",
@@ -67705,6 +67757,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:ef3f0fe8375d1a8c",
+        "name": "Yu Xia",
+        "aliases": [
+          "Yu Xia"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:c6b00879c82a79d6",
         "name": "Yu Xing",
         "aliases": [
@@ -71820,6 +71881,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:0e769358825756b9",
+        "name": "Ahsan Khan",
+        "aliases": [
+          "Ahsan Khan"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
         "id": "author:f339b4d6283aa2df",
         "name": "Al Mehdi Saadat Chowdhury",
         "aliases": [
@@ -71991,6 +72061,17 @@
         "institutionIds": []
       },
       {
+        "id": "author:73f07955e9ed8737",
+        "name": "Aur{é}lie Clodic",
+        "aliases": [
+          "Aur{é}lie Clodic"
+        ],
+        "paperCount": 0,
+        "institutionIds": [
+          "institution:055b0cc8f77ce6b6"
+        ]
+      },
+      {
         "id": "author:7f429309b4c928ed",
         "name": "Baizhi Chen",
         "aliases": [
@@ -72063,6 +72144,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:8194d83093529d6b",
+        "name": "Caiyan Qin",
+        "aliases": [
+          "Caiyan Qin"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
         "id": "author:31f36e3c6a207608",
         "name": "Carl Cora",
         "aliases": [
@@ -72112,6 +72202,15 @@
         "name": "Chamira U. S. Edussooriya",
         "aliases": [
           "Chamira U. S. Edussooriya"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
+        "id": "author:2babf4f061da6564",
+        "name": "Chaoning Zhang",
+        "aliases": [
+          "Chaoning Zhang"
         ],
         "paperCount": 0,
         "institutionIds": []
@@ -72851,6 +72950,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:5088d6ee2ce6f58d",
+        "name": "Inad Alqurashi",
+        "aliases": [
+          "Inad Alqurashi"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
         "id": "author:907d1dd99ce05e71",
         "name": "Ishika Singh",
         "aliases": [
@@ -73256,6 +73364,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:5c1944866f8cf67e",
+        "name": "Kun Zhang",
+        "aliases": [
+          "Kun Zhang"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
         "id": "author:2b98fd785e935adb",
         "name": "Kwun Ho Ngan",
         "aliases": [
@@ -73278,6 +73395,15 @@
         "name": "Le Hoang Anh",
         "aliases": [
           "Le Hoang Anh"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
+        "id": "author:05ee131d67124c63",
+        "name": "Leanne Lai-Hang Chan",
+        "aliases": [
+          "Leanne Lai-Hang Chan"
         ],
         "paperCount": 0,
         "institutionIds": []
@@ -73697,6 +73823,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:abe04f4e9a5a5b55",
+        "name": "Mohammed Alnemari",
+        "aliases": [
+          "Mohammed Alnemari"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
         "id": "author:b23077a8054d989a",
         "name": "Mohd Yamani Idna Idris",
         "aliases": [
@@ -73728,6 +73863,15 @@
         "name": "Muhammad Salman Abid",
         "aliases": [
           "Muhammad Salman Abid"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
+        "id": "author:69f9ec1e83a35063",
+        "name": "Muhammad Usman Hadi",
+        "aliases": [
+          "Muhammad Usman Hadi"
         ],
         "paperCount": 0,
         "institutionIds": []
@@ -74079,6 +74223,15 @@
         "name": "Sharath Baddam",
         "aliases": [
           "Sharath Baddam"
+        ],
+        "paperCount": 0,
+        "institutionIds": []
+      },
+      {
+        "id": "author:aade58a53f6de85c",
+        "name": "Sheheryar Khan",
+        "aliases": [
+          "Sheheryar Khan"
         ],
         "paperCount": 0,
         "institutionIds": []
@@ -100925,8 +101078,8 @@
     },
     {
       "id": "2606.16886",
-      "title": "Neuro-Symbolic Software Verification: Hyper-charging Local Language Models with Symbolic Reasoning at Scale",
-      "abstract": "Loop invariant synthesis remains a central and pivotal bottleneck in formal software verification. Recent LLM-based Neuro-Symbolic tools have achieved impressive solve rates. However, these tools rely on proprietary, often expensive cloud APIs, which constitute a hurdle for privacy-sensitive industrial deployments where the source code cannot leave the organisation or where cost is a factor. We present VerIbmc, a neuro-symbolic pipeline that pairs symbolic invariant generation with locally deployable open-weight language models with the ESBMC verification tool. Our pipeline combines a deterministic symbolic invariant synthesis phase with an iterative LLM refinement loop driven by structured verifier feedback. In addition, we provide two types of pipelines that differ in their prompting strategy: Chain-of-Thought vs. Tree-of-Thought. We conduct an extensive experimental evaluation with five open-weight models (ranging from 7B to 120B parameters) across five benchmark families comprising of 520 problems (499 after excluding 21 with unavoidable overflow). Overall, the best single configuration (GPT-OSS-120B) solves 431 of 499 problems (86.4%). Additionally, on the four benchmark suites shared with the strongest cloud-API tools, VerIbmc is competitive running only on a single local machine. The evaluation shows symbolic invariant synthesis solves 75 problems without any LLM call and yields up to +35 additional problems for the weakest model. Importantly, all inference runs entirely on a single local machine using open-weight models -- no cloud API or proprietary model is required. Overall, we demonstrate that a neuro-symbolic approach based on LLMs can be used effectively for invariant synthesis in a privacy-preserving and energy-efficient manner, without having to resort to expensive proprietary frontier models locked behind APIs.",
+      "title": "Neuro-Symbolic Loop Invariant Synthesis with Local Open-Weight Language Models",
+      "abstract": "Proving the correctness of programs with unbounded loops often requires loop invariants, whose synthesis is a central bottleneck in formal verification. The state-of-the-art neuro-symbolic tools (LaM4Inv, Clause2Inv, LORIS) were designed and evaluated mainly with proprietary cloud models and accept only single-loop scalar programs, while privacy-sensitive deployment needs models that run locally. We present VerIbmc, a pipeline that pairs symbolic invariant synthesis with locally deployed open-weight models and the ESBMC verifier. ESBMC and a deterministic symbolic enumeration run first, and the LLM is invoked only on what they cannot close. LLM candidates are decomposed into atoms that ESBMC certifies as inductive by $k$-induction, and their recombined conjunction is checked separately for adequacy. Across five open-weight models, four strategies, and five benchmark families, each configuration run three times, the best of the four strategies, with GPT-OSS-120B, solves 87.2% of 499 problems under ESBMC's integer/real encoding. The LLM-free floor alone closes 38.5%, and for weaker models the full pipeline solves up to 24 more problems than an LLM-only loop. With the same local models, VerIbmc outperforms all three tools on both GPT-OSS models, ties Clause2Inv on Qwen2.5-32B, and trails it on the two smallest models. Inside VerIbmc, GPT-4.1 solved fewer problems than local GPT-OSS-120B in two runs; a GPT-4.1 pass costs \\$42--96 in API fees (LORIS: \\$37), a local one about 9 GPU-hours. On 154 SV-COMP loop programs, most of which the other LLM tools' front ends cannot parse, VerIbmc solves 84.7, against 76 for CPAchecker. Our verifier-scored Tree-of-Thought schedule does not improve on Chain-of-Thought prompting. Code and data are publicly archived.",
       "authors": [
         "Muhammad A A Pirzada",
         "Weiqi Wang",
@@ -122930,115 +123083,6 @@
         },
         {
           "name": "Kewei Sha",
-          "affiliations": []
-        }
-      ]
-    },
-    {
-      "id": "2605.00354",
-      "title": "VQ-SAD: Vector Quantized Structure Aware Diffusion For Molecule Generation",
-      "abstract": "Many diffusion based molecule generation methods ignore the symbolic information of molecules and represent the atom and bond type as one hot representation. Methods based on Morgan fingerprints produce hash collisions and are hard to embed into a continuous space without information loss and random fingerprints correspond to no valid molecule. To circumvent this issue we use another paradigm and consider atom and bond codes as latent variables of VQ-VAE. We introduce VQ-SAD which first trains a VQ-VAE and uses the frozen pretrained VQ-VAE model and considers the codebooks for both atom and bond types as tokenizers for the downstream diffusion process. VQ-SAD is a neuro-symbolic model that utilizes both symbolic and neural structural information for a diffusion based model with learnable forward process. The large discrete code space provides a more balanced atom and bond types which enhances the denoising process. VQ-VAE slightly outperforms SOTA models for diffusion based molecule generation on QM9 and ZINC250k datasets.",
-      "authors": [
-        "Farshad Noravesh",
-        "Reza Haffari",
-        "Layki Soon",
-        "Arghya Pal"
-      ],
-      "authorAffiliations": [
-        {
-          "name": "Farshad Noravesh",
-          "authorEntityId": "author:606d349fdfe66bc5",
-          "affiliations": [],
-          "affiliationEntityIds": [],
-          "rawName": "Farshad Noravesh",
-          "rawAffiliations": []
-        },
-        {
-          "name": "Reza Haffari",
-          "authorEntityId": "author:8cd2852355f9684f",
-          "affiliations": [],
-          "affiliationEntityIds": [],
-          "rawName": "Reza Haffari",
-          "rawAffiliations": []
-        },
-        {
-          "name": "Layki Soon",
-          "authorEntityId": "author:204f17517223bd8a",
-          "affiliations": [],
-          "affiliationEntityIds": [],
-          "rawName": "Layki Soon",
-          "rawAffiliations": []
-        },
-        {
-          "name": "Arghya Pal",
-          "authorEntityId": "author:cf71e193e53f2acd",
-          "affiliations": [],
-          "affiliationEntityIds": [],
-          "rawName": "Arghya Pal",
-          "rawAffiliations": []
-        }
-      ],
-      "authorIds": [],
-      "affiliations": [],
-      "keywords": [
-        "neuro-symbolic"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "venue": "arXiv",
-      "conference": "",
-      "year": 2026,
-      "published": "2026-05-01",
-      "url": "https://arxiv.org/abs/2605.00354",
-      "pdfUrl": "https://arxiv.org/pdf/2605.00354",
-      "doi": "",
-      "doiUrl": "",
-      "arxivId": "2605.00354",
-      "primaryArea": "",
-      "paperType": "",
-      "tldr": "",
-      "award": "",
-      "sourceType": "arxiv",
-      "sourceIds": [
-        "arxiv-keywords"
-      ],
-      "resolutionStatus": "source-pdf",
-      "resolutionMethod": "",
-      "resolvedArxivUrl": "",
-      "metadataComplete": false,
-      "extractionStatus": "extracted",
-      "entityId": "paper:b288d2d7cfb09378",
-      "rawAffiliations": [],
-      "affiliationEntityIds": [],
-      "rawAuthors": [
-        "Farshad Noravesh",
-        "Reza Haffari",
-        "Layki Soon",
-        "Arghya Pal"
-      ],
-      "authorEntityIds": [
-        "author:606d349fdfe66bc5",
-        "author:8cd2852355f9684f",
-        "author:204f17517223bd8a",
-        "author:cf71e193e53f2acd"
-      ],
-      "rawAuthorAffiliations": [
-        {
-          "name": "Farshad Noravesh",
-          "affiliations": []
-        },
-        {
-          "name": "Reza Haffari",
-          "affiliations": []
-        },
-        {
-          "name": "Layki Soon",
-          "affiliations": []
-        },
-        {
-          "name": "Arghya Pal",
           "affiliations": []
         }
       ]
@@ -202971,8 +203015,8 @@
     },
     {
       "id": "2507.00951",
-      "title": "Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact",
-      "abstract": "Can machines truly think, reason and act in domains like humans? This enduring question continues to shape the pursuit of Artificial General Intelligence (AGI). Despite the growing capabilities of models such as GPT-4.5, DeepSeek, Claude 3.5 Sonnet, Phi-4, and Grok 3, which exhibit multimodal fluency and partial reasoning, these systems remain fundamentally limited by their reliance on token-level prediction and lack of grounded agency. This paper offers a cross-disciplinary synthesis of AGI development, spanning artificial intelligence, cognitive neuroscience, psychology, generative models, and agent-based systems. We analyze the architectural and cognitive foundations of general intelligence, highlighting the role of modular reasoning, persistent memory, and multi-agent coordination. In particular, we emphasize the rise of Agentic RAG frameworks that combine retrieval, planning, and dynamic tool use to enable more adaptive behavior. We discuss generalization strategies, including information compression, test-time adaptation, and training-free methods, as critical pathways toward flexible, domain-agnostic intelligence. Vision-Language Models (VLMs) are reexamined not just as perception modules but as evolving interfaces for embodied understanding and collaborative task completion. We also argue that true intelligence arises not from scale alone but from the integration of memory and reasoning: an orchestration of modular, interactive, and self-improving components where compression enables adaptive behavior. Drawing on advances in neurosymbolic systems, reinforcement learning, and cognitive scaffolding, we explore how recent architectures begin to bridge the gap between statistical learning and goal-directed cognition. Finally, we identify key scientific, technical, and ethical challenges on the path to AGI.",
+      "title": "Toward General-Purpose AI: Beyond Next-Token Prediction to Cognitive Architectures",
+      "abstract": "Can machines truly think, reason, and adapt beyond pattern imitation? Recent foundation models, including agentic systems and inference-time reasoning extensions, perform strongly on language, vision, and multi-modal tasks, yet most remain grounded in token-level prediction within autoregressive frameworks. On cognitively demanding benchmarks (BIG-Bench, ARC-AGI, GPQA), the systems we examine continue to show gaps in abstraction, compositional reasoning, and out-of-distribution generalization, and in common deployment settings they do not automatically carry interaction outcomes into durable state across episodes. In this perspective-oriented synthesis, we interpret these gaps through a working hypothesis: that a central bottleneck is the coordination of specialized functions over time, not model scale alone. We examine this hypothesis by analyzing current model paradigms against cognitive-science and neuroscience accounts of how perception, memory, reasoning, and control interact, and we trace how four emerging directions (agentic AI systems, modular and multi-agent architectures, neuro-symbolic methods, and biologically inspired models) each take a different bet on what coordination requires. We also discuss the strongest competing accounts, namely scaling laws, emergent abilities, and test-time compute, and where they weaken our argument. We do not propose a unified architecture; we argue that the benchmarks we review are too narrow to settle which coordination primitive will scale (Section 6.3). Our conclusions concern the systems, benchmarks, and literature we examined rather than the field as a whole. Reliability, interpretability, and governance implications follow from this framing. The accompanying project repository is available at: https://github.com/rizwanqureshi123/general-purpose-ai-cognitive-architectures.",
       "authors": [
         "Rizwan Qureshi",
         "Ranjan Sapkota",
@@ -203263,6 +203307,78 @@
           "affiliationEntityIds": [],
           "rawName": "K Eywords",
           "rawAffiliations": []
+        },
+        {
+          "name": "Mohammed Alnemari",
+          "authorEntityId": "author:abe04f4e9a5a5b55",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Mohammed Alnemari",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Leanne Lai-Hang Chan",
+          "authorEntityId": "author:05ee131d67124c63",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Leanne Lai-Hang Chan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Inad Alqurashi",
+          "authorEntityId": "author:5088d6ee2ce6f58d",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Inad Alqurashi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Ahsan Khan",
+          "authorEntityId": "author:0e769358825756b9",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ahsan Khan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Muhammad Usman Hadi",
+          "authorEntityId": "author:69f9ec1e83a35063",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Muhammad Usman Hadi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Sheheryar Khan",
+          "authorEntityId": "author:aade58a53f6de85c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sheheryar Khan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Caiyan Qin",
+          "authorEntityId": "author:8194d83093529d6b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Caiyan Qin",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Chaoning Zhang",
+          "authorEntityId": "author:2babf4f061da6564",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Chaoning Zhang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Kun Zhang",
+          "authorEntityId": "author:5c1944866f8cf67e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Kun Zhang",
+          "rawAffiliations": []
         }
       ],
       "authorIds": [],
@@ -203295,7 +203411,8 @@
         "Psychology",
         "Agents",
         "Agentic AI",
-        "neurosymbolic"
+        "neurosymbolic",
+        "neuro-symbolic"
       ],
       "categories": [
         "cs.AI"
@@ -203516,6 +203633,42 @@
         },
         {
           "name": "K Eywords",
+          "affiliations": []
+        },
+        {
+          "name": "Mohammed Alnemari",
+          "affiliations": []
+        },
+        {
+          "name": "Leanne Lai-Hang Chan",
+          "affiliations": []
+        },
+        {
+          "name": "Inad Alqurashi",
+          "affiliations": []
+        },
+        {
+          "name": "Ahsan Khan",
+          "affiliations": []
+        },
+        {
+          "name": "Muhammad Usman Hadi",
+          "affiliations": []
+        },
+        {
+          "name": "Sheheryar Khan",
+          "affiliations": []
+        },
+        {
+          "name": "Caiyan Qin",
+          "affiliations": []
+        },
+        {
+          "name": "Chaoning Zhang",
+          "affiliations": []
+        },
+        {
+          "name": "Kun Zhang",
           "affiliations": []
         }
       ]
@@ -361279,8 +361432,8 @@
     },
     {
       "id": "2608.04933",
-      "title": "Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments",
-      "abstract": "Long-horizon embodied task requires agents to act under partial observability while preserving both scene belief and execution progress. Flat histories or implicit policy states may contain past observations, but they do not provide an explicit interface for deciding which world facts support the currently active goal. We introduce Mimir, a neuro-symbolic memory that separates world memory from task memory and dynamically grounds them before each action. World memory maintains object locations, object states, and perceptual evidence, while task memory maintains an ordered goal agenda, progress state, hand state, failures, and execution constraints. A grounding module binds the active goal to recalled world candidates, fills missing source locations, and attaches evidence before planning and embodiment-specific execution. Across tested backbones, Mimir consistently improves on different EB-ALFRED and EB-Habitat tasks, with maximum gains of 42.5% and average gains of 23.0%, respectively. Compared with the best results among prior agent and memory systems evaluated under the same backbone, Mimir improves the overall average success rate by 8.5%. Finally, on the EB-Habitat Long-horizon subset, Mimir achieves 86.0% success rate, substantially outperforming current closed-source models. Our code will be released soon.",
+      "title": "DIME: A Dynamically Grounded Interactive-Environment Memory System for Embodied Agents",
+      "abstract": "Long-horizon embodied manipulation under partial observability requires maintaining both physical scene belief and procedural progress. Flat interaction histories retain past frames yet leave implicit which remembered world facts remain valid for the active subgoal. We introduce \\method, a training-free neuro-symbolic memory system that decouples entity-centric world memory from agenda-centric task memory and couples them before each action via dynamic grounding. World memory tracks entity--location hierarchies, object states, and candidate locations through separated perceptual and action-effect writes, while task memory maintains a causal total-order agenda, gripper occupancy, contradicted bindings, and execution-confirmed postconditions. Before skill execution, zero-VLM lexicographic recall retrieves a bounded candidate pool, and dynamic grounding resolves omitted object sources and visually ambiguous target receptacles. Across twelve open-source multimodal backbones from 8B to 78B parameters on EB-ALFRED and EB-Habitat, \\method improves task success rate by up to 42.5 and 23.0 percentage points on average, exceeds matched-backbone memory systems by 8.5 percentage points, and reaches 86.0\\% success rate on EB-Habitat Long-horizon above proprietary foundation models.",
       "authors": [
         "Haoming Xu",
         "Zhenlin He",
@@ -377168,7 +377321,7 @@
     {
       "id": "2609.38420",
       "title": "What Was Said, Not What Was 'Thought': Type-6 Logic for CoT Verification",
-      "abstract": "We introduce Type-6 logic, a variant of dynamic epistemic logic augmented with two operators (uncertainty and recurrence), designed to model the inferential dynamics of contemporary large language model (LLM) chain-of-thought (CoT) reasoning. Type-6 accounts for common LLM reasoning pathologies such as unlicensed revision, enthymemes, loopbacks, and unverifiable/incorrect claims. We propose a verifier based on Type-6 logic that builds a graph out the trace, and checks it against Type-6's axioms and inference rules. We evaluate our framework on LLM-generated CoTs four splits spanning formal and informal reasoning. Our verifier detects structurally unsound reasoning steps that surface-level heuristics miss, and allows for easy visualisation of the model's reasoning process. In our corpus, our verifier shows that derived contradiction is the most common hard-fail category in CoT, and that only about 3\\% of the propositions of a trace have impact on the final derivation. Ablation studies show that other verification methods (LLMs-as-judges, other neurosymbolic approaches, etc.) cannot be considered interchangeable: for example, agreement between LLMs-as-judges and LINC is $κ\\approx 0.034$, and this persists within a method across underlying models. Type-6, however, is the most agreed-with method amongst the ones we tested. We prove our verifier runs on average-case linear time; and release our logic specification and artefacts.",
+      "abstract": "We introduce Type-6 logic, a variant of dynamic epistemic logic augmented with two operators (uncertainty and recurrence), designed to model the inferential dynamics of contemporary large language model (LLM) chain-of-thought (CoT) reasoning. Type-6 accounts for common LLM reasoning pathologies such as unlicensed revision, enthymemes, loopbacks, and unverifiable or incorrect claims. We propose a verifier based on Type-6 that builds a graph out of the trace, and checks it against Type-6's axioms and inference rules. We evaluate it on LLM-generated CoTs across four splits spanning formal and informal reasoning. In our corpus, our verifier shows that derived contradiction is the most common proposition-level hard contradiction, and a median of 2.5% of the propositions of a trace are relevant to the final derivation. Our analysis shows that other verification methods (LLM-judges, other neurosymbolic approaches, etc.) are not interchangeable, within or across underlying models. However, when evaluated by convergent and discriminant validity, Type-6 behaves as a structural measure: on average, it correlates more with LLM-judges and PRMs than they do with each other. LLM-judges asked about the same constructs agree with Type-6 markedly more. However, unlike LLM-judges, Type-6 is uncorrelated with a model-free baseline capturing surface-level features such as type-token ratio or repetition. We prove the verification pass runs in linear time, and the full pipeline in polynomial time when paths are sampled; exhaustive path enumeration is exponential in the worst case, and capped in practice. We release our logic specification and artefacts.",
       "authors": [
         "Adrian de Wynter"
       ],
@@ -385420,7 +385573,9 @@
         "neuro-symbolic"
       ],
       "categories": [
-        "cs.LG"
+        "cs.LG",
+        "cs.AI",
+        "cs.CR"
       ],
       "venue": "arXiv",
       "conference": "",
@@ -388290,7 +388445,7 @@
       "abstract": "While symbolic reasoning for task allocation requires grounding a robot's physical capabilities, standard Unified Robot Description Format (URDF) files provide only low-level kinematics without the formal semantic context needed for reasoning. We present URDF2Ontology, an automated, taxonomy-agnostic neurosymbolic framework that transforms raw URDF files into populated, grounded OWL ontologies. It leverages a Large Language Model (LLM) for targeted semantic reasoning, coupled with an iterative sequential graph-purging mechanism to prevent context window saturation. To process complex kinematic structures, it employs a morphology-aware dual-track architecture featuring a bottom-up Tree Track for branching assemblies and a top-down Chain Track for serial limbs. Guided by neurosymbolic guardrails, the framework extracts functional sub-graphs and asserts populated ontologies aligned with arbitrary user-provided taxonomies. Empirical evaluation across a diverse fleet of heterogeneous robots demonstrates strong schema alignment, valid structural extraction, and a significant reduction in manual domain authoring overhead.",
       "authors": [
         "Bastien Dussard",
-        "Aur{é}lie Clodic",
+        "Aurélie Clodic",
         "Guillaume Sarthou"
       ],
       "authorAffiliations": [
@@ -388385,12 +388540,12 @@
       ],
       "rawAuthors": [
         "Bastien Dussard",
-        "Aur{é}lie Clodic",
+        "Aurélie Clodic",
         "Guillaume Sarthou"
       ],
       "authorEntityIds": [
         "author:0a19c4d2fbc5dca5",
-        "author:73f07955e9ed8737",
+        "author:6fc32287e0ba8d56",
         "author:13d81bab17530488"
       ],
       "rawAuthorAffiliations": [
@@ -388967,7 +389122,8 @@
       "abstract": "Distinct mathematical misconception rules can produce the same incorrect answer, making diagnosis from a single response ambiguous. We formalize this algebraic collision and derive a conditional Bayes error bound; internally generated reasoning does not add student-specific information beyond its inputs under an explicit conditional-independence assumption. We propose Mondrian Adaptive Conformal Misconception Sets (MACMS) and Symbolic-Verified Counterfactual Micro-Probing (Sym-EIG). MACMS has curriculum-group marginal coverage under exchangeability, not a per-student correctness guarantee. Sym-EIG searches for probes whose outputs separate modeled candidate rules; identification additionally depends on the candidate set and response model. An audit of a local public Eedi graph finds 2,118 of 2,258 linked constructs associated with at least two misconception IDs; construct-level associations alone do not establish same-answer collisions. Other project performance tables require recomputation because their script assigns numerical results directly. No diagnostic performance or classroom learning benefit is claimed here. A classroom study is proposed for future validation.",
       "authors": [
         "Caihong Xu",
-        "Xiangyu Yu"
+        "Xiangyu Yu",
+        "Yu Xia"
       ],
       "authorAffiliations": [
         {
@@ -388984,6 +389140,14 @@
           "affiliations": [],
           "affiliationEntityIds": [],
           "rawName": "Xiangyu Yu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Yu Xia",
+          "authorEntityId": "author:ef3f0fe8375d1a8c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yu Xia",
           "rawAffiliations": []
         }
       ],
@@ -389023,11 +389187,13 @@
       "affiliationEntityIds": [],
       "rawAuthors": [
         "Caihong Xu",
-        "Xiangyu Yu"
+        "Xiangyu Yu",
+        "Yu Xia"
       ],
       "authorEntityIds": [
         "author:82f728ed09f16d27",
-        "author:fef4fa9c2471b5dd"
+        "author:fef4fa9c2471b5dd",
+        "author:ef3f0fe8375d1a8c"
       ],
       "rawAuthorAffiliations": [
         {
@@ -389036,6 +389202,10 @@
         },
         {
           "name": "Xiangyu Yu",
+          "affiliations": []
+        },
+        {
+          "name": "Yu Xia",
           "affiliations": []
         }
       ]
@@ -396058,6 +396228,441 @@
         },
         {
           "name": "Nate Derbinsky",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.18742",
+      "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+      "abstract": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measure translation quality. We evaluate eight open-weight LLMs on 203 FOLIO problems using Prover9. Our results show that BLEU-2 similarity between generated and reference formulas poorly predicts answer correctness (ROC-AUC of 0.45 to 0.64, where 0.50 represents chance). Six models achieve similar BLEU scores (0.521 to 0.545), yet their prover accuracy ranges from 66.5% to 78.3%. These findings remain consistent across different similarity measurements, prompts, random seeds, corrected FOLIO references, and 300 ProverQA problems. We also identify three limitations of prover accuracy: parsing choices can change accuracy by up to 11.8 percentage points, incorrect or inconsistent translations can produce correct answers, and benchmark annotation errors can distort model comparisons. In particular, reference-formula accuracy increases from 68.0% on original FOLIO to 97.0% on corrected FOLIO. Our findings demonstrate that neither surface similarity nor answer correctness alone guarantees faithful logical translation. We recommend complementing prover accuracy with answer-type accuracy, execution rates, premise consistency, documented parsing conventions, and corrected benchmark references.",
+      "authors": [
+        "Faith Sang",
+        "Mina Gabriel",
+        "Pei Wang"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Faith Sang",
+          "authorEntityId": "author:3e9af9053539a21d",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Faith Sang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Mina Gabriel",
+          "authorEntityId": "author:db1355835ed93ddf",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Mina Gabriel",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Pei Wang",
+          "authorEntityId": "author:fa3dd095d6262b9c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Pei Wang",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LO"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18742",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18742",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.18742",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:59ede928956a1ec6",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Faith Sang",
+        "Mina Gabriel",
+        "Pei Wang"
+      ],
+      "authorEntityIds": [
+        "author:3e9af9053539a21d",
+        "author:db1355835ed93ddf",
+        "author:fa3dd095d6262b9c"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Faith Sang",
+          "affiliations": []
+        },
+        {
+          "name": "Mina Gabriel",
+          "affiliations": []
+        },
+        {
+          "name": "Pei Wang",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.17584",
+      "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+      "abstract": "Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats. Answering an analytical question, such as how many packets of one user crossed a layer or how long a step took, requires evidence scattered across the log trace. A database makes full-log computation possible, but a language model must still translate the request into implementation events, identify the relevant records, and relate them correctly. Sensitive operational detail motivates processing near the network on operator-controlled infrastructure, where limited compute favors smaller open-weight models. We present LENS, a neuro-symbolic agentic pipeline whose ontology connects operator descriptions to implementation events and identifies the relationships needed to assemble evidence. At query time, an ontology-guided Translator produces a structured question, a Planner specifies the evidence and computation, and an Executor realizes the checked plan through SQL over DuckDB. We evaluate LENS on three one-million-line 5G log traces and 300 analytical tasks, with answers and both technical and natural-language question forms verified by humans. Aggregated across the three captures, LENS raises a 31B open model's natural-language accuracy from 41.3% to 87.7% over direct SQL access to raw records, while tokens per correct answer fall from 280k to 27k. Technical accuracy rises from 65.7% to 97.7%, with tokens per correct answer falling from 81k to 25k. The open models gain accuracy on every capture and both question forms, while the frontier model performs better with direct SQL access.",
+      "authors": [
+        "Ali Mamaghani",
+        "Narendran Srinivasan",
+        "Qingyuan Zheng",
+        "Sushila Seshasayee",
+        "Ushasi Ghosh",
+        "Srinivas Shakkottai",
+        "Dinesh Bharadia"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Ali Mamaghani",
+          "authorEntityId": "author:e29f535688d0819c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ali Mamaghani",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Narendran Srinivasan",
+          "authorEntityId": "author:d0fbf4c52b5f7699",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Narendran Srinivasan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Qingyuan Zheng",
+          "authorEntityId": "author:b65affaff1225f1f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Qingyuan Zheng",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Sushila Seshasayee",
+          "authorEntityId": "author:2949c469a894cc79",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sushila Seshasayee",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Ushasi Ghosh",
+          "authorEntityId": "author:eb032f089f0354f2",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ushasi Ghosh",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Srinivas Shakkottai",
+          "authorEntityId": "author:df858d9fdea56265",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Srinivas Shakkottai",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Dinesh Bharadia",
+          "authorEntityId": "author:6fe6d9260fa5b6f6",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Dinesh Bharadia",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17584",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17584",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.17584",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:2c57e9abe345896f",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Ali Mamaghani",
+        "Narendran Srinivasan",
+        "Qingyuan Zheng",
+        "Sushila Seshasayee",
+        "Ushasi Ghosh",
+        "Srinivas Shakkottai",
+        "Dinesh Bharadia"
+      ],
+      "authorEntityIds": [
+        "author:e29f535688d0819c",
+        "author:d0fbf4c52b5f7699",
+        "author:b65affaff1225f1f",
+        "author:2949c469a894cc79",
+        "author:eb032f089f0354f2",
+        "author:df858d9fdea56265",
+        "author:6fe6d9260fa5b6f6"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Ali Mamaghani",
+          "affiliations": []
+        },
+        {
+          "name": "Narendran Srinivasan",
+          "affiliations": []
+        },
+        {
+          "name": "Qingyuan Zheng",
+          "affiliations": []
+        },
+        {
+          "name": "Sushila Seshasayee",
+          "affiliations": []
+        },
+        {
+          "name": "Ushasi Ghosh",
+          "affiliations": []
+        },
+        {
+          "name": "Srinivas Shakkottai",
+          "affiliations": []
+        },
+        {
+          "name": "Dinesh Bharadia",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.17369",
+      "title": "Montage: LLM-driven Expert-in-loop Schema-Ontology Mapper",
+      "abstract": "Integrating heterogeneous relational databases into a centralized ontology remains a persistent challenge in enterprise knowledge representation, primarily due to discrepancies in schema structures, semantic interpretations, entity naming conventions, and incomplete/noisy schema or ontology. Performing database-to-ontology mapping manually is slow, error-prone and cognitively taxing at scale. Applying LLMs through direct prompting to generate complete end-to-end mappings often yields poor results. We introduce Montage, an LLM-driven, human-in-the-loop mapper that adopts a neuro-symbolic design to decompose the mapping problem into cascaded sub-tasks and leverage self-generated demonstrations guided by domain-agnostic patterns to supervise each sub-task. The system blends automation with guided user feedback to refine and validate outputs, thereby enhancing mapping accuracy, reducing cognitive effort, and substantially accelerating the integration. The demo lets users upload schema-ontology pair, review and refine intermediate outputs such as ontology-database alignments and SQL views, and finally generate and validate the complete R2RML mappings.",
+      "authors": [
+        "Siddhesh Thombre",
+        "Manasi Patwardhan",
+        "Sunita Sarawagi"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Siddhesh Thombre",
+          "authorEntityId": "author:1eb6d0a774af5d31",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Siddhesh Thombre",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Manasi Patwardhan",
+          "authorEntityId": "author:69b0c5b61d7e4828",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Manasi Patwardhan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Sunita Sarawagi",
+          "authorEntityId": "author:b07067a72664d8e7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sunita Sarawagi",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-09-13",
+      "url": "https://arxiv.org/abs/2612.17369",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17369",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.17369",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:04237b415f651411",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Siddhesh Thombre",
+        "Manasi Patwardhan",
+        "Sunita Sarawagi"
+      ],
+      "authorEntityIds": [
+        "author:1eb6d0a774af5d31",
+        "author:69b0c5b61d7e4828",
+        "author:b07067a72664d8e7"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Siddhesh Thombre",
+          "affiliations": []
+        },
+        {
+          "name": "Manasi Patwardhan",
+          "affiliations": []
+        },
+        {
+          "name": "Sunita Sarawagi",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2601.02314",
+      "title": "Project Ariadne: A Neuro-Symbolic Causal Audit of Reasoning-Trace Faithfulness in LLMs",
+      "abstract": "Users and auditors increasingly read an LLM's chain-of-thought as the reason for its answer. That reading is justified only if the stated steps actually cause the answer. Project Ariadne tests this with black-box access: we edit one step of a trace, let the model carry on, and check whether the answer follows the edited step. Our key idea: when a symbolic program generates the task, the test becomes exact. Each trace step maps to a program node, each edit is a $do$-operation on that node, and re-running the program gives the answer a faithful model must reach, with no critic or judge. Auditing 17 models on multi-step arithmetic, we find that errors confined to the trace are carried forward, while errors that conflict with the question are fixed when the model rewrites the step. Models carry a wrong intermediate result through to the final answer. A misread premise in the final step is fixed instead: models rewrite the step, usually without flagging it, and only when forced to answer at once is the fix unwritten. Program traces show the same split: an interpreter always follows the edited program, while a model asked to continue it often quietly restores the original answer. A trace is a reliable account of an answer only when it is executed, not when the model is left to continue it.",
+      "authors": [
+        "Sourena Khanzadeh",
+        "Marjan Alirezaie",
+        "Hossein Rahnama"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Sourena Khanzadeh",
+          "authorEntityId": "author:2731cd39ff3a712f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sourena Khanzadeh",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Marjan Alirezaie",
+          "authorEntityId": "author:f8a3b11aac7314ad",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Marjan Alirezaie",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Hossein Rahnama",
+          "authorEntityId": "author:0199e9f53f1630b5",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hossein Rahnama",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-01-05",
+      "url": "https://arxiv.org/abs/2601.02314",
+      "pdfUrl": "https://arxiv.org/pdf/2601.02314",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2601.02314",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:73e40ea58b8a9b43",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Sourena Khanzadeh",
+        "Marjan Alirezaie",
+        "Hossein Rahnama"
+      ],
+      "authorEntityIds": [
+        "author:2731cd39ff3a712f",
+        "author:f8a3b11aac7314ad",
+        "author:0199e9f53f1630b5"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Sourena Khanzadeh",
+          "affiliations": []
+        },
+        {
+          "name": "Marjan Alirezaie",
+          "affiliations": []
+        },
+        {
+          "name": "Hossein Rahnama",
           "affiliations": []
         }
       ]
