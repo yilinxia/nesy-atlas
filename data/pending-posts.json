@@ -3472,5 +3472,32 @@
     "sourceUrl": "https://www.uniphore.com/blog/",
     "discovered": "2026-12-12",
     "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "Finance 12.14.2026 Insurance Premium Audit: You Are Charged for What Your Records Cannot Separate Read",
+    "date": "2026-12-14",
+    "url": "https://www.kognitos.com/blog/insurance-premium-audit/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-15",
+    "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "Finance 12.09.2026 Telecom Expense Management: The Invoice Is Your Most Accurate Inventory Read",
+    "date": "2026-12-09",
+    "url": "https://www.kognitos.com/blog/telecom-expense-management/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-15",
+    "status": "needs-review"
+  },
+  {
+    "company": "Uniphore",
+    "title": "How Architecture Impacts Enterprise AI Scaling",
+    "date": "2026-12-14",
+    "url": "https://www.uniphore.com/blog/how-architecture-impacts-enterprise-ai-scaling/",
+    "sourceUrl": "https://www.uniphore.com/blog/",
+    "discovered": "2026-12-15",
+    "status": "needs-review"
   }
 ]
