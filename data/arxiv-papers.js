@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-15T10:29:50.340Z",
-  "cursorAt": "2026-12-15T10:29:50.340Z",
+  "generatedAt": "2026-12-16T06:17:30.371Z",
+  "cursorAt": "2026-12-16T06:17:30.371Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-14T04:16:06.134Z",
   "keywords": [
@@ -15,11 +15,85 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-14T04:16:06.134Z",
-  "windowStart": "2026-12-07T04:16:06.134Z",
+  "previousSnapshotAt": "2026-12-15T10:29:50.340Z",
+  "windowStart": "2026-12-08T10:29:50.340Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.21640",
+    "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
+    "abstract": "Large language model (LLM) agents increasingly turn natural-language requests into real-world actions, where a single hallucinated field can cause irreversible loss. We study this problem in decentralized finance (DeFi), a high-stakes domain where every transaction can be replayed deterministically. We introduce VIC-HTN (Verifiable Intent Compilation via Hierarchical Task Networks), a neuro-symbolic compiler that restricts the LLM to an untrusted parser emitting only a typed intent. A deterministic envelope then completes missing fields, plans hierarchically, and grounds execution-critical parameters from a trusted registry and pinned chain state. It checks constraints and abstains on ambiguous or infeasible requests. We also introduce RIVET, a benchmark of 4,300 episodes grounded in real, replay-verified transactions, including 300 mined multi-step composites. Across nine parsers spanning 4B-effective to 284B parameters, VIC-HTN improves transaction-argument correctness by 9.6-35.1 percentage points over each model's strongest LLM-only baseline. Deterministic completion fills in or asks for unstated values, and its effect alone outweighs the 12.3-point accuracy spread across model sizes. In paired-world tests with constructed infeasible states, VIC-HTN executes 0 of 396 infeasible requests and refuses none of the 396 feasible controls at planning.",
+    "authors": [
+      "Hong Kang",
+      "Eric Wang",
+      "Oguzhan Baser",
+      "Nico Vergauwen",
+      "Sam Kazemian",
+      "Elahe Sadeghi",
+      "Weixu Zhang",
+      "Yankai Chen",
+      "Xiuying Chen",
+      "Xue Liu"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Hong Kang",
+        "affiliations": []
+      },
+      {
+        "name": "Eric Wang",
+        "affiliations": []
+      },
+      {
+        "name": "Oguzhan Baser",
+        "affiliations": []
+      },
+      {
+        "name": "Nico Vergauwen",
+        "affiliations": []
+      },
+      {
+        "name": "Sam Kazemian",
+        "affiliations": []
+      },
+      {
+        "name": "Elahe Sadeghi",
+        "affiliations": []
+      },
+      {
+        "name": "Weixu Zhang",
+        "affiliations": []
+      },
+      {
+        "name": "Yankai Chen",
+        "affiliations": []
+      },
+      {
+        "name": "Xiuying Chen",
+        "affiliations": []
+      },
+      {
+        "name": "Xue Liu",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-14",
+    "updated": "2026-12-15",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.21640",
+    "pdfUrl": "https://arxiv.org/pdf/2612.21640",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.22815",
     "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
@@ -281,80 +355,6 @@ globalThis.ARXIV_PAPERS = [
       "title": [
         "neuro-symbolic"
       ],
-      "abstract": [
-        "neuro-symbolic"
-      ]
-    }
-  },
-  {
-    "id": "2612.21640",
-    "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
-    "abstract": "Large language model (LLM) agents increasingly turn natural-language requests into real-world actions, where a single hallucinated field can cause irreversible loss. We study this problem in decentralized finance (DeFi), a high-stakes domain where every transaction can be replayed deterministically. We introduce VIC-HTN (Verifiable Intent Compilation via Hierarchical Task Networks), a neuro-symbolic compiler that restricts the LLM to an untrusted parser emitting only a typed intent. A deterministic envelope then completes missing fields, plans hierarchically, and grounds execution-critical parameters from a trusted registry and pinned chain state. It checks constraints and abstains on ambiguous or infeasible requests. We also introduce RIVET, a benchmark of 4,300 episodes grounded in real, replay-verified transactions, including 300 mined multi-step composites. Across nine parsers spanning 4B-effective to 284B parameters, VIC-HTN improves transaction-argument correctness by 9.6-35.1 percentage points over each model's strongest LLM-only baseline. Deterministic completion fills in or asks for unstated values, and its effect alone outweighs the 12.3-point accuracy spread across model sizes. In paired-world tests with constructed infeasible states, VIC-HTN executes 0 of 396 infeasible requests and refuses none of the 396 feasible controls at planning.",
-    "authors": [
-      "Hong Kang",
-      "Eric Wang",
-      "Oguzhan Baser",
-      "Nico Vergauwen",
-      "Sam Kazemian",
-      "Elahe Sadeghi",
-      "Weixu Zhang",
-      "Yankai Chen",
-      "Xiuying Chen",
-      "Xue Liu"
-    ],
-    "authorAffiliations": [
-      {
-        "name": "Hong Kang",
-        "affiliations": []
-      },
-      {
-        "name": "Eric Wang",
-        "affiliations": []
-      },
-      {
-        "name": "Oguzhan Baser",
-        "affiliations": []
-      },
-      {
-        "name": "Nico Vergauwen",
-        "affiliations": []
-      },
-      {
-        "name": "Sam Kazemian",
-        "affiliations": []
-      },
-      {
-        "name": "Elahe Sadeghi",
-        "affiliations": []
-      },
-      {
-        "name": "Weixu Zhang",
-        "affiliations": []
-      },
-      {
-        "name": "Yankai Chen",
-        "affiliations": []
-      },
-      {
-        "name": "Xiuying Chen",
-        "affiliations": []
-      },
-      {
-        "name": "Xue Liu",
-        "affiliations": []
-      }
-    ],
-    "affiliations": [],
-    "published": "2026-12-14",
-    "updated": "2026-12-14",
-    "categories": [
-      "cs.AI"
-    ],
-    "primaryCategory": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.21640",
-    "pdfUrl": "https://arxiv.org/pdf/2612.21640",
-    "matches": {
-      "title": [],
       "abstract": [
         "neuro-symbolic"
       ]
