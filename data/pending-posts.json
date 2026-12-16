@@ -3499,5 +3499,32 @@
     "sourceUrl": "https://www.uniphore.com/blog/",
     "discovered": "2026-12-15",
     "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "AI Governance 12.16.2026 AI Guardrails: The Strongest Ones Sit Outside the Model Read",
+    "date": "2026-12-16",
+    "url": "https://www.kognitos.com/blog/ai-guardrails/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-16",
+    "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "Finance 12.16.2026 Loss Run Report: A Credit Report You Cannot Pull Read",
+    "date": "2026-12-16",
+    "url": "https://www.kognitos.com/blog/loss-run-report/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-16",
+    "status": "needs-review"
+  },
+  {
+    "company": "Uniphore",
+    "title": "Business Context for AI Agents: How Process Intelligence Helps AI Decide and Act with Trust",
+    "date": "2026-12-16",
+    "url": "https://www.uniphore.com/blog/business-context-for-ai-agents-how-process-intelligence-helps-ai-decide-and-act-with-trust/",
+    "sourceUrl": "https://www.uniphore.com/blog/",
+    "discovered": "2026-12-16",
+    "status": "needs-review"
   }
 ]
