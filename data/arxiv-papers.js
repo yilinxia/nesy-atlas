@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-16T21:28:56.277Z",
-  "cursorAt": "2026-12-16T21:28:56.277Z",
+  "generatedAt": "2026-12-17T18:10:49.089Z",
+  "cursorAt": "2026-12-17T18:10:49.089Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-14T04:16:06.134Z",
   "keywords": [
@@ -15,11 +15,107 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-16T06:17:30.371Z",
-  "windowStart": "2026-12-09T06:17:30.371Z",
+  "previousSnapshotAt": "2026-12-16T21:28:56.277Z",
+  "windowStart": "2026-12-09T21:28:56.277Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.25749",
+    "title": "PhenoGen: Per-Genotype 4D Plant Generation from Reconstructed Plants",
+    "abstract": "Modern plant phenotyping focuses on identifying genotypes that optimize yield across different environments. Plant scientists capture plant scans over time and measure traits to assess each genotype, which requires reconstructing the scans to measure traits accurately. However, the available real datasets are limited and lack labels, so synthetic datasets have previously helped fill this gap. But the developmental (4D) labeled data required to tune them is scarce. We introduce PhenoGen, a neuro-symbolic reconstruction approach that obtains procedural descriptors of plants over time, provides a labeled representation of the plant by design, and uses the reconstructed plants to fit a generator per genotype, so new plants of each measured genotype can be generated and grown. PhenoGen reconstructed 1.39 TB of raw data that represent 80 growing plants. We used 60 to fit our generator, and held out the remaining plants for evaluation. We tested our reconstruction on 104 held-out plants from the MaizeField3D dataset, recovering 94% of the leaves (F1 0.916) and measuring leaf length with a median error of 5.4 cm. Our generated plants rank the 20 genotypes on six traits as consistently as one real plant per genotype (Spearman 0.58 vs. 0.51) and preserve the direction of 96% of clear genotype differences, on par with growth curves and learned generators (0.57-0.62), with heritability closest to real plants. They add realistic posture and leaf shape, bringing their scans closer to real plants than other baselines. We also grow each held-out plant again from its first scan. The regrown plant follows its real season as closely as another real plant of its genotype does (0.96 vs. 0.97 in units of real spread). We release the 80-plant 4DMaize dataset in the PhenoFrame representation and our code at https://github.com/JorgeAskur/PhenoGen.",
+    "authors": [
+      "Jorge Vazquez",
+      "Alejandro Garcia",
+      "Zhongjie Ji",
+      "James Schnable",
+      "Bedrich Benes"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Jorge Vazquez",
+        "affiliations": []
+      },
+      {
+        "name": "Alejandro Garcia",
+        "affiliations": []
+      },
+      {
+        "name": "Zhongjie Ji",
+        "affiliations": []
+      },
+      {
+        "name": "James Schnable",
+        "affiliations": []
+      },
+      {
+        "name": "Bedrich Benes",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "primaryCategory": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.25749",
+    "pdfUrl": "https://arxiv.org/pdf/2612.25749",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.25449",
+    "title": "Learning Latent Specifications from Structural Peers",
+    "abstract": "Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of their intended behavior. General properties such as memory safety rule out important classes of errors without application-specific knowledge, but functional errors can only be detected against application-specific constraints. Inferring those constraints from code alone risks enshrining existing bugs, while documentation often leaves functional contracts underspecified. We propose a neuro-symbolic approach to infer latent specifications: constraints on intended behavior that are not documented but can be recovered by reconciling multiple sources of evidence. Our central hypothesis is that structurally related implementations within a codebase are evidence of shared invariants. Symbolic program analysis identifies groups of such structural peers and LLM agents then reconcile evidence from the peers, documentation, and domain knowledge to infer candidate specifications and to decide whether differences between implementations are legitimate variation or deviations from intent (i.e. bugs). We evaluate the specifications our approach infers and assess their correctness using bug-detection as a proxy task. On a fixed checkout of wolfSSH, it recalls 5/5 CVEs and 72.8% of defects fixed upstream after the pin (513 of 705), compared with 4/5 CVEs and 47.2% (333 of 705) for an unstructured LLM baseline given the same code scope.",
+    "authors": [
+      "Leyi Cui",
+      "Saikat Chakraborty",
+      "Madanlal Musuvathi",
+      "Sarah Fakhoury"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Leyi Cui",
+        "affiliations": []
+      },
+      {
+        "name": "Saikat Chakraborty",
+        "affiliations": []
+      },
+      {
+        "name": "Madanlal Musuvathi",
+        "affiliations": []
+      },
+      {
+        "name": "Sarah Fakhoury",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "categories": [
+      "cs.AI",
+      "cs.PL",
+      "cs.SE"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.25449",
+    "pdfUrl": "https://arxiv.org/pdf/2612.25449",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.21640",
     "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
