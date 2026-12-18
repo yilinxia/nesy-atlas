@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T18:10:49.629Z",
+  "generatedAt": "2026-12-18T17:57:22.988Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1992,
+  "paperCount": 1993,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1687
+      "count": 1688
     },
     {
       "id": "nesy-proceedings",
@@ -30606,6 +30606,15 @@
         ]
       },
       {
+        "id": "author:23f730056753240f",
+        "name": "Haitong Li",
+        "aliases": [
+          "Haitong Li"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:bd8c618c86191bf7",
         "name": "Haiyan Yin",
         "aliases": [
@@ -42423,6 +42432,15 @@
         ]
       },
       {
+        "id": "author:db6bc853becbaae3",
+        "name": "Luqi Zheng",
+        "aliases": [
+          "Luqi Zheng"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:19014e44c3164f86",
         "name": "Luyao Shi",
         "aliases": [
@@ -47278,6 +47296,15 @@
         "name": "Mudit Verma",
         "aliases": [
           "Mudit Verma"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:3b8d5a3b0bb312d7",
+        "name": "Mufeng Chen",
+        "aliases": [
+          "Mufeng Chen"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -398332,6 +398359,102 @@
         },
         {
           "name": "Sarah Fakhoury",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.27603",
+      "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
+      "abstract": "We present HD-ViT and ChainCIM, a neuro-symbolic vision model and a fused RRAM-eDRAM compute-in-memory (CIM) architecture that are co-designed for few-shot edge learning and inference. From the algorithm perspective, HD-ViT couples a pretrained vision transformer with a hierarchical holographic reduced representation (HRR) side memory, which binds features from several backbone depths and aggregates the resulting support representations into one prototype per class. Under a controlled comparison on CIFAR-100, CUB-200, and Omniglot, it improves session-averaged accuracy over both final-layer linear and HRR heads across all 15 backbone-dataset settings. Tighter neural-symbolic coupling and compression via DFT/iDFT binding, Kronecker-factorized weights, and vector-quantized (VQ) attention expose short matrix chains with reusable intermediates. From the hardware perspective, ChainCIM executes these matrix chains inside a fused RRAM-eDRAM macro via charge sharing, keeping intermediates in situ to eliminate inter-stage data movement and repeated quantization. Simulated in a 40-nm process, the co-design reduces the energy of the adapted transformer blocks and HRR side memory by 16.4x relative to the uncompressed model on eDRAM-CIM. Our approach further generalizes to circulant, VQ-attention, and Kronecker-decomposed networks with 7.1x to 25.5x energy reduction, where fused execution alone contributes up to 2.09x.",
+      "authors": [
+        "Mufeng Chen",
+        "Luqi Zheng",
+        "Haitong Li"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Mufeng Chen",
+          "authorEntityId": "author:3b8d5a3b0bb312d7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Mufeng Chen",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Luqi Zheng",
+          "authorEntityId": "author:db6bc853becbaae3",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Luqi Zheng",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Haitong Li",
+          "authorEntityId": "author:23f730056753240f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Haitong Li",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic",
+        "neural-symbolic"
+      ],
+      "categories": [
+        "cs.AR",
+        "cs.ET",
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27603",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27603",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.27603",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:43298bdd83a76e4b",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Mufeng Chen",
+        "Luqi Zheng",
+        "Haitong Li"
+      ],
+      "authorEntityIds": [
+        "author:3b8d5a3b0bb312d7",
+        "author:db6bc853becbaae3",
+        "author:23f730056753240f"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Mufeng Chen",
+          "affiliations": []
+        },
+        {
+          "name": "Luqi Zheng",
+          "affiliations": []
+        },
+        {
+          "name": "Haitong Li",
           "affiliations": []
         }
       ]

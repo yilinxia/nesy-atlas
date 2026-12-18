@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-17T18:10:49.089Z",
-  "cursorAt": "2026-12-17T18:10:49.089Z",
+  "generatedAt": "2026-12-18T17:57:22.280Z",
+  "cursorAt": "2026-12-18T17:57:22.280Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-14T04:16:06.134Z",
   "keywords": [
@@ -15,11 +15,55 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-16T21:28:56.277Z",
-  "windowStart": "2026-12-09T21:28:56.277Z",
+  "previousSnapshotAt": "2026-12-17T18:10:49.089Z",
+  "windowStart": "2026-12-10T18:10:49.089Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.27603",
+    "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
+    "abstract": "We present HD-ViT and ChainCIM, a neuro-symbolic vision model and a fused RRAM-eDRAM compute-in-memory (CIM) architecture that are co-designed for few-shot edge learning and inference. From the algorithm perspective, HD-ViT couples a pretrained vision transformer with a hierarchical holographic reduced representation (HRR) side memory, which binds features from several backbone depths and aggregates the resulting support representations into one prototype per class. Under a controlled comparison on CIFAR-100, CUB-200, and Omniglot, it improves session-averaged accuracy over both final-layer linear and HRR heads across all 15 backbone-dataset settings. Tighter neural-symbolic coupling and compression via DFT/iDFT binding, Kronecker-factorized weights, and vector-quantized (VQ) attention expose short matrix chains with reusable intermediates. From the hardware perspective, ChainCIM executes these matrix chains inside a fused RRAM-eDRAM macro via charge sharing, keeping intermediates in situ to eliminate inter-stage data movement and repeated quantization. Simulated in a 40-nm process, the co-design reduces the energy of the adapted transformer blocks and HRR side memory by 16.4x relative to the uncompressed model on eDRAM-CIM. Our approach further generalizes to circulant, VQ-attention, and Kronecker-decomposed networks with 7.1x to 25.5x energy reduction, where fused execution alone contributes up to 2.09x.",
+    "authors": [
+      "Mufeng Chen",
+      "Luqi Zheng",
+      "Haitong Li"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Mufeng Chen",
+        "affiliations": []
+      },
+      {
+        "name": "Luqi Zheng",
+        "affiliations": []
+      },
+      {
+        "name": "Haitong Li",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.AR",
+      "cs.ET",
+      "cs.LG"
+    ],
+    "primaryCategory": "cs.AR",
+    "url": "https://arxiv.org/abs/2612.27603",
+    "pdfUrl": "https://arxiv.org/pdf/2612.27603",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic",
+        "neural-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.25749",
     "title": "PhenoGen: Per-Genotype 4D Plant Generation from Reconstructed Plants",
