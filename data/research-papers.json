@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:25:42.877Z",
+  "generatedAt": "2026-12-20T17:35:39.698Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1993,
+  "paperCount": 1995,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1688
+      "count": 1690
     },
     {
       "id": "nesy-proceedings",
@@ -4866,6 +4866,17 @@
         ]
       },
       {
+        "id": "author:a835bbc50e57c44e",
+        "name": "Ming Li",
+        "aliases": [
+          "Ming Li"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:0890bf93121eaf38"
+        ]
+      },
+      {
         "id": "author:7c6fbc3153c6a58c",
         "name": "Mingxuan Yuan",
         "aliases": [
@@ -8534,6 +8545,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:a4dd2e855bcc14c1",
+        "name": "Hao-Yuan He",
+        "aliases": [
+          "Hao-Yuan He"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:7b1e5067475e6c07",
         "name": "Haolin Ye",
         "aliases": [
@@ -10222,17 +10242,6 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:e433baf78e80004b"
-        ]
-      },
-      {
-        "id": "author:a835bbc50e57c44e",
-        "name": "Ming Li",
-        "aliases": [
-          "Ming Li"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:0890bf93121eaf38"
         ]
       },
       {
@@ -21850,6 +21859,15 @@
         ]
       },
       {
+        "id": "author:905e0ce1199ad2ba",
+        "name": "ChaoChao Lu",
+        "aliases": [
+          "ChaoChao Lu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:5a56c82420e1083f",
         "name": "Chaoli Zhang",
         "aliases": [
@@ -21870,6 +21888,15 @@
         "institutionIds": [
           "institution:7cde476a98f65249"
         ]
+      },
+      {
+        "id": "author:2bae8835ef2157f3",
+        "name": "Chaozhou Li",
+        "aliases": [
+          "Chaozhou Li"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:3d6c66e190151717",
@@ -31114,15 +31141,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:a4dd2e855bcc14c1",
-        "name": "Hao-Yuan He",
-        "aliases": [
-          "Hao-Yuan He"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:0cc7ae8987772d97",
         "name": "Haochen Liang",
         "aliases": [
@@ -32678,6 +32696,15 @@
         "institutionIds": [
           "institution:bd5e991f64c30625"
         ]
+      },
+      {
+        "id": "author:9b35f63bd1c1505f",
+        "name": "Huan Sun",
+        "aliases": [
+          "Huan Sun"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:7829dfe67fcf5431",
@@ -63986,6 +64013,15 @@
         ]
       },
       {
+        "id": "author:2d20c27d78b9f895",
+        "name": "Xia Hu",
+        "aliases": [
+          "Xia Hu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:e4f03b03cd768d09",
         "name": "Xian Wu",
         "aliases": [
@@ -67858,6 +67894,15 @@
         ]
       },
       {
+        "id": "author:8914d6e3a3357a5e",
+        "name": "Youbang Sun",
+        "aliases": [
+          "Youbang Sun"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:6bdb4de7ac225b13",
         "name": "Youbin Kim",
         "aliases": [
@@ -68070,6 +68115,15 @@
         "name": "Yu Kong",
         "aliases": [
           "Yu Kong"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:1acde5cf0ec7d23f",
+        "name": "Yu Liu",
+        "aliases": [
+          "Yu Liu"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -70373,6 +70427,15 @@
         ]
       },
       {
+        "id": "author:72a953f1c954dd3d",
+        "name": "Zhekai Chen",
+        "aliases": [
+          "Zhekai Chen"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:ec1aba9ff482c874",
         "name": "Zhen Han",
         "aliases": [
@@ -71236,6 +71299,15 @@
         "institutionIds": [
           "institution:5fbb6e2cbdd4ea21"
         ]
+      },
+      {
+        "id": "author:c9062d5e3c94a545",
+        "name": "Zhongyu Huang",
+        "aliases": [
+          "Zhongyu Huang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:fb8949bc3fd260d1",
@@ -101116,7 +101188,7 @@
     {
       "id": "2606.17962",
       "title": "A Neuro-Symbolic Approach to Strategy Synthesis for Strategic Logics",
-      "abstract": "Reasoning about what agents can achieve through strategic interaction is a core challenge in Multi-Agent Systems (MAS). Logics for strategic ability, such as ATL, provide rigorous methods, but their adoption is often hindered by the computational cost of strategy synthesis. We introduce a neuro-symbolic framework that integrates large language models (LLMs) into the model-checking pipeline for MAS. The LLM acts as a strategy-generation oracle, proposing candidate strategies that are then formally validated by a standard MAS model checker. This generate-and-certify architecture uses LLM guidance to navigate large combinatorial strategy spaces while preserving formal soundness: generated strategies are accepted only when certified by the verifier. We instantiate the framework for bounded strategic reasoning in NatATL and introduce the first NatATL strategy-synthesis dataset, consisting of 4211 instances. Experiments with an open-weight Qwen3-32B model show that our certified pipeline achieves 92\\% accuracy on strategy-synthesis outcomes.",
+      "abstract": "Reasoning about strategic ability in Multi-Agent Systems is central but computationally costly, especially for strategy synthesis in strategic logics. We focus on bounded strategic reasoning in NatATL, where the explicit generation of natural strategies constitutes a practical bottleneck. We propose a neuro-symbolic generate-and-certify framework that integrates LLMs into MAS model checking: an LLM first proposes candidate strategies, which are then formally validated by a standard verifier. This preserves soundness, since only certified strategies are accepted, while using neural guidance to reduce exploration of large combinatorial strategy spaces. We introduce the first expert-curated NatATL strategy-synthesis dataset, with 3909 well-formed instances and verifier-certified witnesses. Using Qwen3-32B, our LLM-first pipeline returns symbolically confirmed correct outcomes on 93% of benchmark instances. The verifier post-hoc certifies either positive NatATL witnesses or negative ATL-impossibility results, while separating rejected, malformed, truncated, and unresolved cases. Results show that LLM-guided candidate generation mitigates NatATL's exhaustive natural-strategy generation bottleneck without compromising formal certification; current limits are mainly context length, token budget, and GPU memory rather than symbolic soundness.",
       "authors": [
         "Marco Aruta",
         "Vadim Malvone",
@@ -104639,7 +104711,7 @@
     {
       "id": "2606.08728",
       "title": "Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery",
-      "abstract": "Mathematical reasoning has long served as a stringent test of machine intelligence; over the past decade, it has moved from a niche problem within NLP to one of the most consequential AI frontiers. This survey provides a unified account of the field's evolution, from early rule-based math word problem (MWP) solvers and template-driven geometry systems, through neural expression generation and LLM prompting, to contemporary reasoning models, multi-agent systems, neuro-symbolic theorem provers, and verified discovery workflows. We organize the landscape along four axes: (i) informal reasoning over text and diagrams, spanning MWP solving, multimodal geometry, and VLMs; (ii) formal reasoning in proof assistants, including autoformalization, tactic prediction, compiler-guided repair, and proof search; (iii) mathematical discovery, where systems propose constructions, improve bounds, or assist attacks on open problems; and (iv) the inference and training-time techniques, including CoT prompting, tool use, process reward models, and RLVR, that increasingly connect generation with verification. We catalog major benchmarks across grade-school arithmetic, competition mathematics, geometry, formal proving, multimodal and multilingual reasoning, and expert evaluation, and we examine benchmark saturation, contamination, reporting mismatches, and the distinction between pass@1, majority voting, and verifier-assisted pass@$k$. We critically assess failure modes: brittleness under perturbation, reward hacking, multimodal grounding failures, fragile formalization, and the energy cost of reasoning-scale inference. Drawing on recent perspectives from working mathematicians, we identify future directions centered on verified-discovery workflows, reasoning efficiency, and infrastructure to make AI-assisted formalization broadly usable. Companion materials: https://github.com/Starscream-11813/awesome-AI4Math.",
+      "abstract": "Mathematical reasoning has become a central frontier of artificial intelligence (AI), yet a correct answer is weak evidence that a problem was understood: a word-problem solver can reach the right number through the wrong equation, and a proof assistant can certify a theorem that mistranslates the question. This survey organizes six decades of AI for mathematics around one question: how do systems fuse evidence from problem text, diagrams, formal libraries, sampled candidates, tools, and verifiers into a result that can be trusted? We analyze every system through a comprehension-generation-verification framework and a supervision ladder of increasingly checkable artifacts, from expression trees and programs to kernel-checked proofs and evaluated constructions. Across math word problems, geometry and visual mathematics, formal theorem proving and autoformalization, and mathematical discovery, we argue that each stronger checker certifies more of a derivation while moving the remaining uncertainty to the interfaces where a problem enters (grounding quantities, parsing diagrams, formalizing statements) and where a result is judged (selecting answers, establishing novelty and priority). Evidence within the settings supports this: annotated diagrams lift a geometry solver far more than annotated text, and kernel-accepted proofs were withdrawn for misformulated statements. We classify language-model techniques by the stage at which they act and the function they serve, compare 238 records spanning the four settings and cross-cutting resources, and report results with their protocols, separating single-sample accuracy, consensus voting, reranking, and proof-search budgets. We close with failure modes and open problems for verified discovery. Project page: https://awesome-ai4math.github.io. Companion materials: https://github.com/Starscream-11813/awesome-AI4Math.",
       "authors": [
         "Syed Rifat",
         "Mohsinul Kabir",
@@ -365913,7 +365985,7 @@
     {
       "id": "2608.16224",
       "title": "STAIR: Semantic-Temporal Automaton for Interpretable Reasoning in Temporal Question Answering",
-      "abstract": "By leveraging large-scale pretraining, LLMs can interpret diverse temporal expressions and question formulations without task-specific training. However, existing prompt-based neuro-symbolic systems continue to rely on LLMs for both semantic interpretation and exact temporal inference. Consequently, discrete decisions regarding intervals, time anchors, and ordered states remain vulnerable to probabilistic errors and difficult to verify. We present STAIR, a \\textbf{S}emantic-\\textbf{T}emporal \\textbf{A}utomaton for \\textbf{I}nterpretable \\textbf{R}easoning. STAIR separates semantic interpretation from precise temporal inference: an answer-free LLM adapter maps complex question formulations to normalized temporal intents, while a deterministic temporal automaton with finite control and guarded transitions executes the corresponding policies over canonicalized evidence. Following a rule-first design, STAIR resolves standard questions without invoking an LLM and applies semantic adaptation only when the rule path fails to produce an executable intent. This approach reduces free-form reasoning, making temporal decisions verifiable and interpretable. Specifically, guarded execution supports precise point-time containment and before/after selection, while semantic adaptation handles non-exact intervals and time-anchored queries. Across the TimeQA-Easy, TimeQA-Hard, TempReason-L2, and TempReason-L3 datasets, STAIR consistently outperforms strong baselines in the TQA task using matched model settings, achieving average F1 improvements of 16.57\\% and 3.10\\% when utilizing the Qwen2.5-7B and GPT-4o-mini models, respectively. Furthermore, ablations and diagnostic analyses demonstrate that STAIR excels at handling both boundary-sensitive and order-sensitive queries, while its guarded execution and semantic adaptation ensure precise point-time reasoning and inexact intervals, respectively.",
+      "abstract": "By leveraging large-scale pretraining, LLMs can interpret diverse temporal expressions and question formulations without task-specific training. However, existing prompt-based neuro-symbolic systems continue to rely on LLMs for both semantic interpretation and exact temporal inference. Consequently, discrete decisions regarding intervals, time anchors, and ordered states remain vulnerable to probabilistic errors and difficult to verify. We present STAIR, a Semantic-Temporal Automaton for Interpretable Reasoning. STAIR separates semantic interpretation from precise temporal inference: an answer-free LLM adapter maps complex question formulations to normalized temporal intents, while a deterministic temporal automaton with finite control and guarded transitions executes the corresponding policies over canonicalized evidence. Following a rule-first design, STAIR resolves standard questions without invoking an LLM and applies semantic adaptation only when the rule path fails to produce an executable intent. This approach reduces free-form reasoning, making temporal decisions verifiable and interpretable. Specifically, guarded execution supports precise point-time containment and before/after selection, while semantic adaptation handles non-exact intervals and time-anchored queries. Across the TimeQA-Easy, TimeQA-Hard, TempReason-L2, and TempReason-L3 datasets, STAIR consistently outperforms strong baselines in the TQA task using matched model settings, achieving average F1 improvements of 18.37% and 4.70% when utilizing the Qwen2.5-7B and GPT-4o-mini models, respectively. Furthermore, ablations and diagnostic analyses demonstrate that STAIR excels at handling both boundary-sensitive and order-sensitive queries, while its guarded execution and semantic adaptation ensure precise point-time reasoning and inexact intervals, respectively.",
       "authors": [
         "Xinlong Dai",
         "Jinchuan Zhang",
@@ -375518,7 +375590,7 @@
     {
       "id": "2609.20319",
       "title": "QEncodeBench: Can Large Language Models Encode Classical Problems into Verified Quantum Oracles?",
-      "abstract": "Grover search, amplitude amplification, and quantum counting all rely on the same reusable subroutine, a phase oracle, whose construction the algorithms literature takes as given: the classical predicate is assumed to be already encoded as a correct, resource-bounded circuit. We turn this assumption into a measured capability. QEncodeBench tasks large language models (LLMs) with encoding classical constraint problems as phase oracles and scores the generated circuits with an adversarially self-validated verifier that decides full solution-set equivalence up to a global phase, with ancillas restored and resource budgets enforced. Sampled basis-state tests, we show, systematically overestimate this ability. Measured this way, models separate sharply: code models without a reasoning mode solve essentially nothing, and enabling native reasoning on identical weights improves accuracy by an order of magnitude. The failures are overwhelmingly semantic rather than syntactic. Two architectures, a unit-verified constraint agent and a neuro-symbolic compilation pipeline, close most of the remaining gap by delegating correctness-critical composition to deterministic procedures. Ablations quantify the contribution of each component, and resource gating exposes an architecture-dependent trade-off between circuit width and depth. Finally, controlled difficulty escalation reveals architecture-specific responses to difficulty structure: different difficulty axes degrade different methods, while the neuro-symbolic pipeline passes every evaluated instance. Code and data are available at https://github.com/chexujun/QEncodeBench.",
+      "abstract": "Grover search, amplitude amplification, and quantum counting all rely on the same reusable subroutine, a phase oracle, whose construction the algorithms literature takes as given: the classical predicate is assumed to be already encoded as a correct, resource-bounded circuit. We turn this assumption into a measured capability. QEncodeBench tasks large language models (LLMs) with encoding precisely stated classical constraint problems as phase oracles and scores the generated circuits with an adversarially self-validated verifier that decides full solution-set equivalence up to a global phase, the exact notion for uncontrolled use, with ancillas restored and resource budgets enforced. Sampled basis-state tests, we show, systematically overestimate this ability. Measured this way, models separate sharply: code models without a reasoning mode solve essentially nothing, and enabling native reasoning on identical weights improves accuracy by an order of magnitude. The failures are overwhelmingly semantic rather than syntactic. Two architectures, a unit-verified constraint agent and a neuro-symbolic compilation pipeline, close most of the remaining gap by delegating correctness-critical composition to deterministic procedures. Ablations quantify the contribution of each component, and resource gating exposes an architecture-dependent trade-off between circuit width and depth. Finally, controlled difficulty escalation reveals architecture-specific responses to difficulty structure: different difficulty axes degrade different methods, while the neuro-symbolic pipeline passes every evaluated instance. Code and data are available at https://github.com/chexujun/QEncodeBench.",
       "authors": [
         "Xujun Che",
         "Hanhan Wu",
@@ -396552,7 +396624,7 @@
     {
       "id": "2612.15388",
       "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
-      "abstract": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and have achieved strong results in domains from law to planning and optimization. We present \\cog, an open Python framework that builds on these successes to provide an \\emph{integrative} agent architecture, in which designers combine several modes of neurosymbolic reasoning within a single agent. LLMs and symbolic reasoning play complementary roles: LLMs interpret and generate natural language by translating it to and from typed domain objects, while symbolic components make decisions and reason deterministically. We demonstrate the generality of \\cog with six agents spanning health-data de-identification, combinatorial problems, legal eligibility validation, policy-compliant incident triage, payments policy enforcement, and logistics price quoting. On de-identification, a \\cog agent with a local 20B-parameter model outperformed an LLM-only agent using Claude Sonnet~5.5 in every run. On the combinatorial problems, \\cog agents solved every instance within seconds on a CPU, whereas GPT-5.5's accuracy declined with complexity and its latency grew to minutes.",
+      "abstract": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and have achieved strong results in domains from law to planning and optimization. We present cognition, an open Python framework that builds on these successes to provide an integrative agent architecture, in which designers combine several modes of neurosymbolic reasoning within a single agent. LLMs and symbolic reasoning play complementary roles: LLMs interpret and generate natural language by translating it to and from typed domain objects, while symbolic components make decisions and reason deterministically. We demonstrate the generality of cognition with six agents spanning health-data de-identification, combinatorial problems, legal eligibility validation, policy-compliant incident triage, payments policy enforcement, and logistics price quoting. On de-identification, a cognition agent with a local 20B-parameter model outperformed an LLM-only agent using Claude Sonnet~5.5 in every run. On the combinatorial problems, cognition agents solved every instance within seconds on a CPU, whereas GPT-5.5's accuracy declined with complexity and its latency grew to minutes.",
       "authors": [
         "Shiwali Mohan",
         "Nate Derbinsky"
@@ -398455,6 +398527,255 @@
         },
         {
           "name": "Haitong Li",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.22994",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "abstract": "Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream symbolic reasoning. To overcome this challenge, we propose Proof-Obligation-Guided Bridging (POGB). During autoformalization, POGB maintains a grounding table that records the NL semantic grounding for each formal element. When the solver encounters an unresolved proof obligation, POGB identifies candidate semantic bridges and uses an LLM to evaluate them against the recorded grounding information, thereby recovering semantic relations missing from the formal representations. This design keeps all logical reasoning under the solver's control while restricting the LLM's role to autoformalization and the evaluation of candidate semantic bridges. By letting solvers reason and models understand, POGB leverages their complementary strengths to advance neuro-symbolic integration. Theoretical analysis proves the soundness of POGB, and extensive experiments on diverse logical reasoning benchmarks demonstrate its superior performance.",
+      "authors": [
+        "Huan Sun",
+        "Zhongyu Huang",
+        "Chaozhou Li",
+        "Zhekai Chen",
+        "Youbang Sun",
+        "ChaoChao Lu",
+        "Xia Hu"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Huan Sun",
+          "authorEntityId": "author:9b35f63bd1c1505f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Huan Sun",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Zhongyu Huang",
+          "authorEntityId": "author:c9062d5e3c94a545",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zhongyu Huang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Chaozhou Li",
+          "authorEntityId": "author:2bae8835ef2157f3",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Chaozhou Li",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Zhekai Chen",
+          "authorEntityId": "author:72a953f1c954dd3d",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zhekai Chen",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Youbang Sun",
+          "authorEntityId": "author:8914d6e3a3357a5e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Youbang Sun",
+          "rawAffiliations": []
+        },
+        {
+          "name": "ChaoChao Lu",
+          "authorEntityId": "author:905e0ce1199ad2ba",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "ChaoChao Lu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Xia Hu",
+          "authorEntityId": "author:2d20c27d78b9f895",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Xia Hu",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.LO"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-10-05",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "pdfUrl": "https://arxiv.org/pdf/2612.22994",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.22994",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:971359e150ff92d2",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Huan Sun",
+        "Zhongyu Huang",
+        "Chaozhou Li",
+        "Zhekai Chen",
+        "Youbang Sun",
+        "ChaoChao Lu",
+        "Xia Hu"
+      ],
+      "authorEntityIds": [
+        "author:9b35f63bd1c1505f",
+        "author:c9062d5e3c94a545",
+        "author:2bae8835ef2157f3",
+        "author:72a953f1c954dd3d",
+        "author:8914d6e3a3357a5e",
+        "author:905e0ce1199ad2ba",
+        "author:2d20c27d78b9f895"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Huan Sun",
+          "affiliations": []
+        },
+        {
+          "name": "Zhongyu Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Chaozhou Li",
+          "affiliations": []
+        },
+        {
+          "name": "Zhekai Chen",
+          "affiliations": []
+        },
+        {
+          "name": "Youbang Sun",
+          "affiliations": []
+        },
+        {
+          "name": "ChaoChao Lu",
+          "affiliations": []
+        },
+        {
+          "name": "Xia Hu",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2609.39561",
+      "title": "Candidate Retention for Abductive Learning",
+      "abstract": "In abductive learning (ABL), multiple valid logical explanations often entail the same symbolic target while assigning conflicting concept labels to the same inputs. Keeping a single explanation yields sharp pseudo-labels, yet early mistakes lock into self-reinforcing errors. Marginalizing over all valid explanations preserves alternatives, yet conflicting low-quality candidates dilute supervision and can cause training collapse. Weight-only truncation overlooks how candidates interact on shared coordinates. We formulate candidate retention and propose Abductive Candidate Retention (ACR), a greedy selection rule derived from a coordinate-error decomposition. Starting from the highest-weight anchor, ACR adds a candidate only when its recovered posterior mass outweighs the added coordinate uncertainty. Theoretically, we prove that every rank-preserving weight prefix (including full retention and any top-k cutoff) is confined to a rank-restriction polytope of coordinate marginals, whereas conflict-aware ACR can step outside this polytope to attain strictly lower supervision error. We also derive an exact phase boundary between partial and full retention and a cross-sample covariance identity for mass-weighted updates. Experiments across diverse neuro-symbolic benchmarks show that ACR improves concept accuracy and training stability over single-candidate ABL and A3BL.",
+      "authors": [
+        "Hao-Yuan He",
+        "Yu Liu",
+        "Ming Li"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Hao-Yuan He",
+          "authorEntityId": "author:a4dd2e855bcc14c1",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hao-Yuan He",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Yu Liu",
+          "authorEntityId": "author:1acde5cf0ec7d23f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yu Liu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Ming Li",
+          "authorEntityId": "author:a835bbc50e57c44e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ming Li",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-09-30",
+      "url": "https://arxiv.org/abs/2609.39561",
+      "pdfUrl": "https://arxiv.org/pdf/2609.39561",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2609.39561",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:3f47ba7ec51af802",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Hao-Yuan He",
+        "Yu Liu",
+        "Ming Li"
+      ],
+      "authorEntityIds": [
+        "author:a4dd2e855bcc14c1",
+        "author:1acde5cf0ec7d23f",
+        "author:a835bbc50e57c44e"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Hao-Yuan He",
+          "affiliations": []
+        },
+        {
+          "name": "Yu Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Ming Li",
           "affiliations": []
         }
       ]
