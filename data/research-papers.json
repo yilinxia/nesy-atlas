@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:35:39.698Z",
+  "generatedAt": "2026-12-21T21:24:30.413Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1995,
+  "paperCount": 1999,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1690
+      "count": 1694
     },
     {
       "id": "nesy-proceedings",
@@ -123,66 +123,12 @@
         ]
       },
       {
-        "id": "author:7f243c8123678939",
-        "name": "Pascal Hitzler",
-        "aliases": [
-          "Pascal Hitzler"
-        ],
-        "paperCount": 66,
-        "institutionIds": [
-          "institution:027af32d36728391",
-          "institution:0418834df0ffcdf2",
-          "institution:0fbadc849bc98650",
-          "institution:11591cc112c8c577",
-          "institution:13f7c73ae8019e75",
-          "institution:1ba4ddc6758a80c0",
-          "institution:1c7bbbe3e6a512da",
-          "institution:23181ae7d70d3069",
-          "institution:246fbc23666f6d0a",
-          "institution:264a79dca454cd83",
-          "institution:3a319794d25162d8",
-          "institution:3c32ebe26b9fa549",
-          "institution:40daaba93fe53990",
-          "institution:416fd3bc40ecf1d2",
-          "institution:4a9a14dbf4357b38",
-          "institution:57c99a7a8e0cbe1c",
-          "institution:62481c26d7e9053b",
-          "institution:648f5e028de2c7c8",
-          "institution:65340b3836451931",
-          "institution:65dbfd1e022f02e2",
-          "institution:696535ca6e8f4866",
-          "institution:6e51b7b0e4ab80df",
-          "institution:6f2e58faac02950c",
-          "institution:70ccb485197bbb6c",
-          "institution:741996d75ff8ec66",
-          "institution:79956f77b47a88ef",
-          "institution:836913c7a6da5c1a",
-          "institution:9227419bc2d596ef",
-          "institution:9ffc21de60b360ff",
-          "institution:a0c3927e4ddb3a39",
-          "institution:a4ba1a58bbdd3118",
-          "institution:a55a77635edc8711",
-          "institution:a5797c66ddbaf964",
-          "institution:a76d3c97c5824bc9",
-          "institution:b894721a120e58a9",
-          "institution:bb09585ba816bf49",
-          "institution:cd887bf808040e61",
-          "institution:e5d83ef42acc0488",
-          "institution:e6405787e8a9312c",
-          "institution:e828a2eae3c7fb5d",
-          "institution:f286650e7bd06be6",
-          "institution:fa9383a4bc9106e8",
-          "institution:fd5077e717b510f5",
-          "institution:fe129954d2559578"
-        ]
-      },
-      {
         "id": "author:afd67f44eeca8a55",
         "name": "Eleonora Giunchiglia",
         "aliases": [
           "Eleonora Giunchiglia"
         ],
-        "paperCount": 65,
+        "paperCount": 66,
         "institutionIds": [
           "institution:027af32d36728391",
           "institution:0418834df0ffcdf2",
@@ -233,6 +179,60 @@
           "institution:fa9383a4bc9106e8",
           "institution:fd5077e717b510f5",
           "institution:fe03b149809bcb8b",
+          "institution:fe129954d2559578"
+        ]
+      },
+      {
+        "id": "author:7f243c8123678939",
+        "name": "Pascal Hitzler",
+        "aliases": [
+          "Pascal Hitzler"
+        ],
+        "paperCount": 66,
+        "institutionIds": [
+          "institution:027af32d36728391",
+          "institution:0418834df0ffcdf2",
+          "institution:0fbadc849bc98650",
+          "institution:11591cc112c8c577",
+          "institution:13f7c73ae8019e75",
+          "institution:1ba4ddc6758a80c0",
+          "institution:1c7bbbe3e6a512da",
+          "institution:23181ae7d70d3069",
+          "institution:246fbc23666f6d0a",
+          "institution:264a79dca454cd83",
+          "institution:3a319794d25162d8",
+          "institution:3c32ebe26b9fa549",
+          "institution:40daaba93fe53990",
+          "institution:416fd3bc40ecf1d2",
+          "institution:4a9a14dbf4357b38",
+          "institution:57c99a7a8e0cbe1c",
+          "institution:62481c26d7e9053b",
+          "institution:648f5e028de2c7c8",
+          "institution:65340b3836451931",
+          "institution:65dbfd1e022f02e2",
+          "institution:696535ca6e8f4866",
+          "institution:6e51b7b0e4ab80df",
+          "institution:6f2e58faac02950c",
+          "institution:70ccb485197bbb6c",
+          "institution:741996d75ff8ec66",
+          "institution:79956f77b47a88ef",
+          "institution:836913c7a6da5c1a",
+          "institution:9227419bc2d596ef",
+          "institution:9ffc21de60b360ff",
+          "institution:a0c3927e4ddb3a39",
+          "institution:a4ba1a58bbdd3118",
+          "institution:a55a77635edc8711",
+          "institution:a5797c66ddbaf964",
+          "institution:a76d3c97c5824bc9",
+          "institution:b894721a120e58a9",
+          "institution:bb09585ba816bf49",
+          "institution:cd887bf808040e61",
+          "institution:e5d83ef42acc0488",
+          "institution:e6405787e8a9312c",
+          "institution:e828a2eae3c7fb5d",
+          "institution:f286650e7bd06be6",
+          "institution:fa9383a4bc9106e8",
+          "institution:fd5077e717b510f5",
           "institution:fe129954d2559578"
         ]
       },
@@ -2683,6 +2683,19 @@
         ]
       },
       {
+        "id": "author:cd8d976703479a71",
+        "name": "Luis C. Lamb",
+        "aliases": [
+          "Luis C Lamb",
+          "Luis C. Lamb",
+          "Luís C Lamb"
+        ],
+        "paperCount": 4,
+        "institutionIds": [
+          "institution:cbc9c466c4b27df2"
+        ]
+      },
+      {
         "id": "author:ebf75002ac2569e9",
         "name": "Marco Lippi",
         "aliases": [
@@ -4610,6 +4623,18 @@
         ]
       },
       {
+        "id": "author:cdda03014416f000",
+        "name": "Luca Andolfi",
+        "aliases": [
+          "Luca Andolfi"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:1ba4ddc6758a80c0",
+          "institution:977430a4473aa4b0"
+        ]
+      },
+      {
         "id": "author:6ff1caf542248121",
         "name": "Luca Salvatore Lorello",
         "aliases": [
@@ -4632,19 +4657,6 @@
           "institution:209034bdbec1f11d",
           "institution:7619d64a00ef2038",
           "institution:cf1c67afebae5548"
-        ]
-      },
-      {
-        "id": "author:cd8d976703479a71",
-        "name": "Luis C. Lamb",
-        "aliases": [
-          "Luis C Lamb",
-          "Luis C. Lamb",
-          "Luís C Lamb"
-        ],
-        "paperCount": 3,
-        "institutionIds": [
-          "institution:cbc9c466c4b27df2"
         ]
       },
       {
@@ -9770,18 +9782,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:cdda03014416f000",
-        "name": "Luca Andolfi",
-        "aliases": [
-          "Luca Andolfi"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:1ba4ddc6758a80c0",
-          "institution:977430a4473aa4b0"
-        ]
-      },
-      {
         "id": "author:c9cd3522835ad8db",
         "name": "Luca Arrotta",
         "aliases": [
@@ -13607,6 +13607,15 @@
         ]
       },
       {
+        "id": "author:fd27386d00b21897",
+        "name": "Yuan Sun",
+        "aliases": [
+          "Yuan Sun"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:75ce7fbaf2b7225e",
         "name": "Yubo Dong",
         "aliases": [
@@ -17330,6 +17339,15 @@
         ]
       },
       {
+        "id": "author:98a1199a0e79842b",
+        "name": "André Borrmann",
+        "aliases": [
+          "André Borrmann"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:26354736a884d37e",
         "name": "Andrea Bartolini",
         "aliases": [
@@ -17552,6 +17570,15 @@
         "institutionIds": [
           "institution:4bf0cd1941f7134b"
         ]
+      },
+      {
+        "id": "author:c8801d21832dd25f",
+        "name": "Andreas T. Ernst",
+        "aliases": [
+          "Andreas T. Ernst"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:2d1d980ab9e6da95",
@@ -17833,6 +17860,15 @@
         "name": "Angtian Wang",
         "aliases": [
           "Angtian Wang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:a8924b9de5e55892",
+        "name": "Angus Kenny",
+        "aliases": [
+          "Angus Kenny"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -41734,6 +41770,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:d4bf591faff74560",
+        "name": "Lolézio Viora Marquet",
+        "aliases": [
+          "Lolézio Viora Marquet"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:cdf9646bf49b09b1",
         "name": "Lomonova",
         "aliases": [
@@ -45190,6 +45235,15 @@
         "institutionIds": [
           "institution:4e1949918eac2d51"
         ]
+      },
+      {
+        "id": "author:bc1aef68205da6bc",
+        "name": "Meng-Ju Hsieh",
+        "aliases": [
+          "Meng-Ju Hsieh"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:10394201d9c799e1",
@@ -50459,6 +50513,15 @@
         "institutionIds": [
           "institution:0be7148ea7129394"
         ]
+      },
+      {
+        "id": "author:d62a70e08ab10ae5",
+        "name": "Pei-Yu Wu",
+        "aliases": [
+          "Pei-Yu Wu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:93e3d3dcad96ff78",
@@ -57713,6 +57776,15 @@
         ]
       },
       {
+        "id": "author:360d57f359903eec",
+        "name": "Simon Bowly",
+        "aliases": [
+          "Simon Bowly"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:54152cc7054ebf33",
         "name": "Simon Colton",
         "aliases": [
@@ -59294,6 +59366,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:0b75c2198332c671",
+        "name": "Suhyung Jang",
+        "aliases": [
+          "Suhyung Jang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:8a1c06d41a2aea48",
         "name": "Sukai Huang",
         "aliases": [
@@ -59636,6 +59717,15 @@
         "institutionIds": [
           "institution:45e36e462c3d6e43"
         ]
+      },
+      {
+        "id": "author:430166c19bd54fe0",
+        "name": "Sylvain Hellin",
+        "aliases": [
+          "Sylvain Hellin"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:58dd1aa0a7ed971b",
@@ -64400,6 +64490,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:49af5612bf3f4f92",
+        "name": "Xiaodong Li",
+        "aliases": [
+          "Xiaodong Li"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:38a7000d139fcb34",
         "name": "Xiaodong Zhang",
         "aliases": [
@@ -68267,15 +68366,6 @@
         "institutionIds": [
           "institution:87d9a45b3389372f"
         ]
-      },
-      {
-        "id": "author:fd27386d00b21897",
-        "name": "Yuan Sun",
-        "aliases": [
-          "Yuan Sun"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
       },
       {
         "id": "author:816988f38f619261",
@@ -398776,6 +398866,412 @@
         },
         {
           "name": "Ming Li",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.29823",
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "abstract": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains. In this paper, I argue that neurosymbolic AI is a natural architecture for agentic AI systems that combines LLM agility and flexibility with provable guarantees offered by symbolic formal methods like automated reasoning. I illustrate the argument by a staged software engineering-grounded workflow (NeSyOps) and two examples: an airline refund policy and Dijkstra's Dining Philosophers problem. This shows how neurosymbolic verification helps align agentic AI systems with requirements, regulations, and industry standards and demands.",
+      "authors": [
+        "Luis C. Lamb"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Luis C. Lamb",
+          "authorEntityId": "author:cd8d976703479a71",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Luis C. Lamb",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.29823",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29823",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.29823",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:bdb1570228b2f223",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Luis C. Lamb"
+      ],
+      "authorEntityIds": [
+        "author:cd8d976703479a71"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Luis C. Lamb",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.29801",
+      "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
+      "abstract": "Building information modeling (BIM) system users refer to building objects through viewports, whereas artificial intelligence (AI) agents operate on BIM data structures. This egocentric-referential and allocentric-context mismatch remains unresolved in interactive element selection, a fundamental step in agent-augmented BIM authoring. We propose the ReferBIM framework, a neuro-symbolic framework for view-conditioned element selection combining (1) large language model (LLM)-based semantic parsing, (2) view-conditioned scene graph (VCSG)-based symbolic candidate formation, (3) vision-language model (VLM)-based visual assessment, and (4) grammatical-number-aware selection and abstention. We also introduce ifc-bench-VG, a 1,000-referring expression visual-grounding benchmark covering 15 BIM models. Evaluated with the Qwen3-VL series, the ReferBIM framework achieves 83.0% exact selection accuracy after calibration and outperforms native VLM grounding by 17.0-23.8 percentage points without calibration. It reduces latency by 74.8% and abstains on 94 of 96 zero-target references. This demonstrates that neuro-symbolic composition can bridge human referential intent and BIM-linked identities with a local 4B VLM.",
+      "authors": [
+        "Meng-Ju Hsieh",
+        "Suhyung Jang",
+        "Sylvain Hellin",
+        "Pei-Yu Wu",
+        "André Borrmann"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Meng-Ju Hsieh",
+          "authorEntityId": "author:bc1aef68205da6bc",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Meng-Ju Hsieh",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Suhyung Jang",
+          "authorEntityId": "author:0b75c2198332c671",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Suhyung Jang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Sylvain Hellin",
+          "authorEntityId": "author:430166c19bd54fe0",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sylvain Hellin",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Pei-Yu Wu",
+          "authorEntityId": "author:d62a70e08ab10ae5",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Pei-Yu Wu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "André Borrmann",
+          "authorEntityId": "author:98a1199a0e79842b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "André Borrmann",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.29801",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29801",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.29801",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:3a6e9f6cdb8eaaaf",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Meng-Ju Hsieh",
+        "Suhyung Jang",
+        "Sylvain Hellin",
+        "Pei-Yu Wu",
+        "André Borrmann"
+      ],
+      "authorEntityIds": [
+        "author:bc1aef68205da6bc",
+        "author:0b75c2198332c671",
+        "author:430166c19bd54fe0",
+        "author:d62a70e08ab10ae5",
+        "author:98a1199a0e79842b"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Meng-Ju Hsieh",
+          "affiliations": []
+        },
+        {
+          "name": "Suhyung Jang",
+          "affiliations": []
+        },
+        {
+          "name": "Sylvain Hellin",
+          "affiliations": []
+        },
+        {
+          "name": "Pei-Yu Wu",
+          "affiliations": []
+        },
+        {
+          "name": "André Borrmann",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.29783",
+      "title": "Cut Generation with Large Language Models and Formal Verification",
+      "abstract": "Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic Cut Generation (NSCG) framework to automate this process. We use a large language model (LLM) to propose cut families and their separation algorithms, while Lean 4 checks their mathematical properties required. For each generated family, the LLM needs to prove that every cut is valid for the integer-feasible solutions of all problem instances. For each separator, it needs to prove that every returned cut belongs to the family and is violated by a fractional solution supplied at run time. An invalid cut cannot pass formal verification and thus cannot reach the solver. We apply NSCG to the capacitated vehicle routing problem (CVRP) and the maximum edge-disjoint paths problem. The experimental results show that NSCG can generate certified cut families with little manual effort, and that adding these cuts helps Gurobi solve both problems more efficiently than the default solver. Furthermore, after refinement with solver feedback, NSCG generates a cut family that is competitive with well-established separators for the CVRP.",
+      "authors": [
+        "Yuan Sun",
+        "Andreas T. Ernst",
+        "Xiaodong Li",
+        "Angus Kenny",
+        "Simon Bowly"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Yuan Sun",
+          "authorEntityId": "author:fd27386d00b21897",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yuan Sun",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Andreas T. Ernst",
+          "authorEntityId": "author:c8801d21832dd25f",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Andreas T. Ernst",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Xiaodong Li",
+          "authorEntityId": "author:49af5612bf3f4f92",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Xiaodong Li",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Angus Kenny",
+          "authorEntityId": "author:a8924b9de5e55892",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Angus Kenny",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Simon Bowly",
+          "authorEntityId": "author:360d57f359903eec",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Simon Bowly",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29783",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29783",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.29783",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:ad65392bb61343a0",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Yuan Sun",
+        "Andreas T. Ernst",
+        "Xiaodong Li",
+        "Angus Kenny",
+        "Simon Bowly"
+      ],
+      "authorEntityIds": [
+        "author:fd27386d00b21897",
+        "author:c8801d21832dd25f",
+        "author:49af5612bf3f4f92",
+        "author:a8924b9de5e55892",
+        "author:360d57f359903eec"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Yuan Sun",
+          "affiliations": []
+        },
+        {
+          "name": "Andreas T. Ernst",
+          "affiliations": []
+        },
+        {
+          "name": "Xiaodong Li",
+          "affiliations": []
+        },
+        {
+          "name": "Angus Kenny",
+          "affiliations": []
+        },
+        {
+          "name": "Simon Bowly",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.29621",
+      "title": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
+      "abstract": "NeuroSymbolic (NeSy) predictors need disentangled concepts to generalise robustly, yet under knowledge supervision alone they are prone to reasoning shortcuts (RSs): concept mappings that satisfy the knowledge with unintended semantics. Prototypical NeSy predictors mitigate RSs with minimal concept annotations, but ground each concept with a single prototype, which is limiting when a concept has several realisations, or modes, unknown a priori. We formalise a NeSy data-generation process with multiple latent modes per concept and propose Mode-Aware PrOtotypical NeuroSymbolic AI for Concept Learning (MOSAIC), which discovers anonymous modes from concept-level annotations alone using infinite mixtures and couples them with any NeSy reasoner. We derive its embedding update and prove that optimal mode-aware predictors ground the concepts and recover their modes up to a permutation, that query-to-prototype distances identify these predictors up to Euclidean transformations, and that mode-blind predictors instead remain mode-entangled even under full concept supervision. Empirically, MOSAIC improves concept grounding over existing RS mitigation strategies on the new Omniglot-EvenOdd benchmark and on the real-world, high-stakes autonomous driving BDD-OIA task.",
+      "authors": [
+        "Luca Andolfi",
+        "Lolézio Viora Marquet",
+        "Eleonora Giunchiglia"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Luca Andolfi",
+          "authorEntityId": "author:cdda03014416f000",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Luca Andolfi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Lolézio Viora Marquet",
+          "authorEntityId": "author:d4bf591faff74560",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Lolézio Viora Marquet",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Eleonora Giunchiglia",
+          "authorEntityId": "author:afd67f44eeca8a55",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Eleonora Giunchiglia",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic",
+        "NeSy"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29621",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29621",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.29621",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:7335c598e230f0ff",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Luca Andolfi",
+        "Lolézio Viora Marquet",
+        "Eleonora Giunchiglia"
+      ],
+      "authorEntityIds": [
+        "author:cdda03014416f000",
+        "author:d4bf591faff74560",
+        "author:afd67f44eeca8a55"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Luca Andolfi",
+          "affiliations": []
+        },
+        {
+          "name": "Lolézio Viora Marquet",
+          "affiliations": []
+        },
+        {
+          "name": "Eleonora Giunchiglia",
           "affiliations": []
         }
       ]
