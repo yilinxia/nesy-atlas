@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-21T21:24:29.848Z",
-  "cursorAt": "2026-12-21T21:24:29.848Z",
+  "generatedAt": "2026-12-22T19:46:25.703Z",
+  "cursorAt": "2026-12-22T19:46:25.703Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-20T17:35:39.150Z",
   "keywords": [
@@ -15,11 +15,189 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-20T17:35:39.150Z",
-  "windowStart": "2026-12-13T17:35:39.150Z",
+  "previousSnapshotAt": "2026-12-21T21:24:29.848Z",
+  "windowStart": "2026-12-14T21:24:29.848Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.34617",
+    "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+    "abstract": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of 240 balanced items across 4 tracks paired with a zero-dependency deterministic symbolic toolkit (turath_nusantara.py, 34/34 unit tests, 240/240 oracle self-test PASS) and a Neuro-Symbolic Guarded Auto-Tashkeel pipeline. Evaluating 4-bit open-weight models across NVIDIA L4 (aisingapore/Qwen-SEA-LION-v5-9B, NF4) and Apple M4 (mlx-community/Qwen3-8B-4bit, MLX) on v0.2 (n=240) exposes severe pure-LLM failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of Auto-Tashkeel items. Integrating our Neuro-Symbolic Guard raises overall exact accuracy to 82.08% (+58.33 pp) and 77.50% (+68.33 pp), enforces 100.00% consonant integrity, and cuts Auto-Tashkeel DER by 21.4% relative overall (0.2215 to 0.1742) and 32.6% relative on Arabic-Pegon/Jawi code-switched lines (0.4222 to 0.2847).",
+    "authors": [
+      "Ridlo Abelian"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Ridlo Abelian",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "categories": [
+      "cs.CL"
+    ],
+    "primaryCategory": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.34617",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34617",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.34534",
+    "title": "Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification",
+    "abstract": "Tabular foundation models (TFMs) predict labels for unseen instances without task-specific training, by using labelled rows as context. Beyond tabular data, TFMs have been extended successfully to time series forecasting and classification, but their application to segmentation remains underexplored. Segmentation requires two properties that TFMs do not provide out of the box: temporal information, because they treat rows as an unordered set, and label persistence, because they predict each row independently. We propose a neurosymbolic TFM approach that includes both properties at inference time. Window features give each row information from its neighbouring steps, and a symbolic decoder enforces label persistence on the TFM predictions. We evaluate the approach on subsurface stratification, the geological task of identifying layers from signals measured over depth. By substituting depth for time, stratification is formulated as a time series segmentation task. On synthetic and real data, our approach outperforms or matches segmentation models, despite only using simple domain knowledge. Our insight suggests that imposing symbolic structure at inference time is enough to turn TFMs into competitive segmenters, a route that may extend to other segmentation tasks.",
+    "authors": [
+      "Elina Syrri",
+      "Tom Van Haren",
+      "Jessa Bekker",
+      "Vincent Derkinderen"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Elina Syrri",
+        "affiliations": []
+      },
+      {
+        "name": "Tom Van Haren",
+        "affiliations": []
+      },
+      {
+        "name": "Jessa Bekker",
+        "affiliations": []
+      },
+      {
+        "name": "Vincent Derkinderen",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.34534",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34534",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neurosymbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.33722",
+    "title": "HANS: Hierarchy-Aware Neuro-Symbolic Framework for Mixed Abstraction Labels",
+    "abstract": "Hierarchical taxonomies assign labels at different levels of abstraction, mixing broad categories that have class imbalance and parent-child dependency. This paper presents HANS, a Hierarchy-Aware Neuro-Symbolic framework that combines a transformer text encoder with a parent-abstraction prior and a differentiable hierarchy-consistency constraint. HANS supports interchangeable classification, Linear, Kolmogorov-Arnold Network (KAN), Neural ODE, and Hamiltonian heads. We evaluate HANS on the Common Weakness Enumeration (CWE) descriptions across five abstraction levels. Adding the hierarchy-aware parent prior to the linear classification head improves weighted F1 from 0.719 to 0.762 and macro F1 from 0.412 to 0.638. KAN plus logic achieves an accuracy of 0.786 with SecureBERT and 0.796 with RoBERTa. In a representative fixed-test analysis, the learned models produce hierarchy-consistent predictions without a decoding-time constraint. On an ontology-derived abstraction-rank axis, many errors are structurally close to the correct level, yielding 0.924 adjacent-tolerant accuracy against exact accuracy of 0.750--0.792. These results indicate that a low-cost structural prior can be more effective than added encoder or classification-head capacity for small, imbalanced text-classification problems with hierarchical, mixed-granularity supervision.",
+    "authors": [
+      "Bipin Chhetri",
+      "Deepika Giri",
+      "Avishek Kadel",
+      "Sandesh Poudel",
+      "Akbar Siami Namin"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Bipin Chhetri",
+        "affiliations": []
+      },
+      {
+        "name": "Deepika Giri",
+        "affiliations": []
+      },
+      {
+        "name": "Avishek Kadel",
+        "affiliations": []
+      },
+      {
+        "name": "Sandesh Poudel",
+        "affiliations": []
+      },
+      {
+        "name": "Akbar Siami Namin",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-20",
+    "updated": "2026-12-20",
+    "categories": [
+      "cs.LG"
+    ],
+    "primaryCategory": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.33722",
+    "pdfUrl": "https://arxiv.org/pdf/2612.33722",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.32773",
+    "title": "NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents",
+    "abstract": "Lifelong learning in embodied agents requires continually building an understanding of the environment and turning that understanding into effective behavior, allowing experience from past tasks to improve future performance. We introduce Neurosymbolic Knowledge Compilation (NeSyKC), a lifelong learning framework for embodied agents in open-ended environments. NeSyKC maintains reusable knowledge in two forms: declarative knowledge that describes interactions with the environment and procedural knowledge that encodes learned ways of acting. It continually expands and refines declarative knowledge and incrementally compiles it into procedural knowledge. Specifically, accumulated experience is generalized into symbolic rules, which are used to derive verified procedures for compilation into neural adapters. This creates a feedback loop in which symbolic rules support deliberate reasoning, compiled neural adapters progressively enable efficient reasoning within a language model, and subsequent interactions provide new experience for learning. Across open-ended environments instantiated from four established embodied benchmarks, NeSyKC improves task performance during lifelong learning, while demonstrating generalization to unseen tasks and improved inference efficiency. Real-world experiments on two robots further show that NeSyKC continues to learn from post-deployment experience by revising its rule base and compiling procedures for reuse across task variants.",
+    "authors": [
+      "Wonje Choi",
+      "Jooyoung Kim",
+      "Sera Choi",
+      "Younguk Song",
+      "Honguk Woo"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Wonje Choi",
+        "affiliations": []
+      },
+      {
+        "name": "Jooyoung Kim",
+        "affiliations": []
+      },
+      {
+        "name": "Sera Choi",
+        "affiliations": []
+      },
+      {
+        "name": "Younguk Song",
+        "affiliations": []
+      },
+      {
+        "name": "Honguk Woo",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-20",
+    "updated": "2026-12-20",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.32773",
+    "pdfUrl": "https://arxiv.org/pdf/2612.32773",
+    "matches": {
+      "title": [
+        "neurosymbolic"
+      ],
+      "abstract": [
+        "neurosymbolic"
+      ]
+    }
+  },
   {
     "id": "2612.29823",
     "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",

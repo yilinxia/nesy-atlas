@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:24:30.413Z",
+  "generatedAt": "2026-12-22T19:46:26.413Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 1999,
+  "paperCount": 2003,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1694
+      "count": 1698
     },
     {
       "id": "nesy-proceedings",
@@ -1446,6 +1446,21 @@
         ]
       },
       {
+        "id": "author:706ef114d91d7d35",
+        "name": "Vincent Derkinderen",
+        "aliases": [
+          "Vincent Derkinderen"
+        ],
+        "paperCount": 6,
+        "institutionIds": [
+          "institution:04dbd7b6cbec9625",
+          "institution:209034bdbec1f11d",
+          "institution:7619d64a00ef2038",
+          "institution:ab830fff584165e7",
+          "institution:cf1c67afebae5548"
+        ]
+      },
+      {
         "id": "author:ff15e1a43f353a65",
         "name": "Wang-Zhou Dai",
         "aliases": [
@@ -1672,6 +1687,17 @@
         "institutionIds": [
           "institution:02e0cb0a82c051ec",
           "institution:4a7d3f60b04f6fc0"
+        ]
+      },
+      {
+        "id": "author:7310e2525097db7a",
+        "name": "Honguk Woo",
+        "aliases": [
+          "Honguk Woo"
+        ],
+        "paperCount": 5,
+        "institutionIds": [
+          "institution:e80b94c605da24ce"
         ]
       },
       {
@@ -2011,18 +2037,14 @@
         ]
       },
       {
-        "id": "author:706ef114d91d7d35",
-        "name": "Vincent Derkinderen",
+        "id": "author:ddfd72516e40aa63",
+        "name": "Wonje Choi",
         "aliases": [
-          "Vincent Derkinderen"
+          "Wonje Choi"
         ],
         "paperCount": 5,
         "institutionIds": [
-          "institution:04dbd7b6cbec9625",
-          "institution:209034bdbec1f11d",
-          "institution:7619d64a00ef2038",
-          "institution:ab830fff584165e7",
-          "institution:cf1c67afebae5548"
+          "institution:e80b94c605da24ce"
         ]
       },
       {
@@ -2528,17 +2550,6 @@
           "institution:5fbb6e2cbdd4ea21",
           "institution:9b1dca853f0d341b",
           "institution:e540a2485c3e954f"
-        ]
-      },
-      {
-        "id": "author:7310e2525097db7a",
-        "name": "Honguk Woo",
-        "aliases": [
-          "Honguk Woo"
-        ],
-        "paperCount": 4,
-        "institutionIds": [
-          "institution:e80b94c605da24ce"
         ]
       },
       {
@@ -3149,17 +3160,6 @@
           "institution:59636e31785d1e3e",
           "institution:6a821ae4cfaece76",
           "institution:bef37c90751e824e"
-        ]
-      },
-      {
-        "id": "author:ddfd72516e40aa63",
-        "name": "Wonje Choi",
-        "aliases": [
-          "Wonje Choi"
-        ],
-        "paperCount": 4,
-        "institutionIds": [
-          "institution:e80b94c605da24ce"
         ]
       },
       {
@@ -4383,6 +4383,17 @@
           "institution:26dc425a63faaaef",
           "institution:9b9bc4770bc4cf72",
           "institution:c5235efb76365de2"
+        ]
+      },
+      {
+        "id": "author:aaa79757c1b10ef4",
+        "name": "Jooyoung Kim",
+        "aliases": [
+          "Jooyoung Kim"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:e80b94c605da24ce"
         ]
       },
       {
@@ -8917,6 +8928,17 @@
         ]
       },
       {
+        "id": "author:546201057d141904",
+        "name": "Jessa Bekker",
+        "aliases": [
+          "Jessa Bekker"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:cf1c67afebae5548"
+        ]
+      },
+      {
         "id": "author:5444207aa2fb5118",
         "name": "Jia Wu",
         "aliases": [
@@ -9261,17 +9283,6 @@
         "institutionIds": [
           "institution:1d5a8bc3cc76f9f2",
           "institution:9a2cac2bde573354"
-        ]
-      },
-      {
-        "id": "author:aaa79757c1b10ef4",
-        "name": "Jooyoung Kim",
-        "aliases": [
-          "Jooyoung Kim"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:e80b94c605da24ce"
         ]
       },
       {
@@ -13571,6 +13582,17 @@
         ]
       },
       {
+        "id": "author:73ba71fd9ce9ff9e",
+        "name": "Younguk Song",
+        "aliases": [
+          "Younguk Song"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:e80b94c605da24ce"
+        ]
+      },
+      {
         "id": "author:988eb86254eb14b4",
         "name": "Yu Feng",
         "aliases": [
@@ -15561,6 +15583,15 @@
         "name": "Akash Kumar Panda",
         "aliases": [
           "Akash Kumar Panda"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:8afea548fa25fb16",
+        "name": "Akbar Siami Namin",
+        "aliases": [
+          "Akbar Siami Namin"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -19451,6 +19482,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:1ad58fbfa81d41d6",
+        "name": "Avishek Kadel",
+        "aliases": [
+          "Avishek Kadel"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:1fc6d5a9b5421294",
         "name": "Avishkar Seth",
         "aliases": [
@@ -20552,6 +20592,15 @@
         "institutionIds": [
           "institution:4ae45b121fe12e9c"
         ]
+      },
+      {
+        "id": "author:29e2d7146484850e",
+        "name": "Bipin Chhetri",
+        "aliases": [
+          "Bipin Chhetri"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:aa436748e299247d",
@@ -24798,6 +24847,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:eb65782b0be151d6",
+        "name": "Deepika Giri",
+        "aliases": [
+          "Deepika Giri"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:90642c3dd333bc0e",
         "name": "Deepmind",
         "aliases": [
@@ -26656,6 +26714,15 @@
         "institutionIds": [
           "institution:b662903bea88205b"
         ]
+      },
+      {
+        "id": "author:7ac1967adcb4228b",
+        "name": "Elina Syrri",
+        "aliases": [
+          "Elina Syrri"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:06815f220ca9baab",
@@ -34741,17 +34808,6 @@
         ],
         "paperCount": 1,
         "institutionIds": []
-      },
-      {
-        "id": "author:546201057d141904",
-        "name": "Jessa Bekker",
-        "aliases": [
-          "Jessa Bekker"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:cf1c67afebae5548"
-        ]
       },
       {
         "id": "author:82a5f009e864d4e0",
@@ -53333,6 +53389,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:4eb4b195e96e1226",
+        "name": "Ridlo Abelian",
+        "aliases": [
+          "Ridlo Abelian"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:eb69711b0015b886",
         "name": "Riikka L Puurunen",
         "aliases": [
@@ -55321,6 +55386,15 @@
         ]
       },
       {
+        "id": "author:88eeab0622cf4674",
+        "name": "Sandesh Poudel",
+        "aliases": [
+          "Sandesh Poudel"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:cf1df43786356108",
         "name": "Sang Dinh",
         "aliases": [
@@ -56052,6 +56126,15 @@
         "name": "Seoyoung Lee",
         "aliases": [
           "Seoyoung Lee"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:0314a0e53106e9c7",
+        "name": "Sera Choi",
+        "aliases": [
+          "Sera Choi"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -61282,6 +61365,15 @@
         "institutionIds": [
           "institution:696535ca6e8f4866"
         ]
+      },
+      {
+        "id": "author:257baa6d77dd8670",
+        "name": "Tom Van Haren",
+        "aliases": [
+          "Tom Van Haren"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:1efa8cf853479b69",
@@ -68070,17 +68162,6 @@
         ],
         "paperCount": 1,
         "institutionIds": []
-      },
-      {
-        "id": "author:73ba71fd9ce9ff9e",
-        "name": "Younguk Song",
-        "aliases": [
-          "Younguk Song"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:e80b94c605da24ce"
-        ]
       },
       {
         "id": "author:9605818f43bfe936",
@@ -399272,6 +399353,424 @@
         },
         {
           "name": "Eleonora Giunchiglia",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.34617",
+      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+      "abstract": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of 240 balanced items across 4 tracks paired with a zero-dependency deterministic symbolic toolkit (turath_nusantara.py, 34/34 unit tests, 240/240 oracle self-test PASS) and a Neuro-Symbolic Guarded Auto-Tashkeel pipeline. Evaluating 4-bit open-weight models across NVIDIA L4 (aisingapore/Qwen-SEA-LION-v5-9B, NF4) and Apple M4 (mlx-community/Qwen3-8B-4bit, MLX) on v0.2 (n=240) exposes severe pure-LLM failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of Auto-Tashkeel items. Integrating our Neuro-Symbolic Guard raises overall exact accuracy to 82.08% (+58.33 pp) and 77.50% (+68.33 pp), enforces 100.00% consonant integrity, and cuts Auto-Tashkeel DER by 21.4% relative overall (0.2215 to 0.1742) and 32.6% relative on Arabic-Pegon/Jawi code-switched lines (0.4222 to 0.2847).",
+      "authors": [
+        "Ridlo Abelian"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Ridlo Abelian",
+          "authorEntityId": "author:4eb4b195e96e1226",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ridlo Abelian",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34617",
+      "pdfUrl": "https://arxiv.org/pdf/2612.34617",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.34617",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:adda9f54dbb9b19e",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Ridlo Abelian"
+      ],
+      "authorEntityIds": [
+        "author:4eb4b195e96e1226"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Ridlo Abelian",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.34534",
+      "title": "Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification",
+      "abstract": "Tabular foundation models (TFMs) predict labels for unseen instances without task-specific training, by using labelled rows as context. Beyond tabular data, TFMs have been extended successfully to time series forecasting and classification, but their application to segmentation remains underexplored. Segmentation requires two properties that TFMs do not provide out of the box: temporal information, because they treat rows as an unordered set, and label persistence, because they predict each row independently. We propose a neurosymbolic TFM approach that includes both properties at inference time. Window features give each row information from its neighbouring steps, and a symbolic decoder enforces label persistence on the TFM predictions. We evaluate the approach on subsurface stratification, the geological task of identifying layers from signals measured over depth. By substituting depth for time, stratification is formulated as a time series segmentation task. On synthetic and real data, our approach outperforms or matches segmentation models, despite only using simple domain knowledge. Our insight suggests that imposing symbolic structure at inference time is enough to turn TFMs into competitive segmenters, a route that may extend to other segmentation tasks.",
+      "authors": [
+        "Elina Syrri",
+        "Tom Van Haren",
+        "Jessa Bekker",
+        "Vincent Derkinderen"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Elina Syrri",
+          "authorEntityId": "author:7ac1967adcb4228b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Elina Syrri",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Tom Van Haren",
+          "authorEntityId": "author:257baa6d77dd8670",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Tom Van Haren",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jessa Bekker",
+          "authorEntityId": "author:546201057d141904",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jessa Bekker",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Vincent Derkinderen",
+          "authorEntityId": "author:706ef114d91d7d35",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Vincent Derkinderen",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34534",
+      "pdfUrl": "https://arxiv.org/pdf/2612.34534",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.34534",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:e98e1e30e8b31d33",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Elina Syrri",
+        "Tom Van Haren",
+        "Jessa Bekker",
+        "Vincent Derkinderen"
+      ],
+      "authorEntityIds": [
+        "author:7ac1967adcb4228b",
+        "author:257baa6d77dd8670",
+        "author:546201057d141904",
+        "author:706ef114d91d7d35"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Elina Syrri",
+          "affiliations": []
+        },
+        {
+          "name": "Tom Van Haren",
+          "affiliations": []
+        },
+        {
+          "name": "Jessa Bekker",
+          "affiliations": []
+        },
+        {
+          "name": "Vincent Derkinderen",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.33722",
+      "title": "HANS: Hierarchy-Aware Neuro-Symbolic Framework for Mixed Abstraction Labels",
+      "abstract": "Hierarchical taxonomies assign labels at different levels of abstraction, mixing broad categories that have class imbalance and parent-child dependency. This paper presents HANS, a Hierarchy-Aware Neuro-Symbolic framework that combines a transformer text encoder with a parent-abstraction prior and a differentiable hierarchy-consistency constraint. HANS supports interchangeable classification, Linear, Kolmogorov-Arnold Network (KAN), Neural ODE, and Hamiltonian heads. We evaluate HANS on the Common Weakness Enumeration (CWE) descriptions across five abstraction levels. Adding the hierarchy-aware parent prior to the linear classification head improves weighted F1 from 0.719 to 0.762 and macro F1 from 0.412 to 0.638. KAN plus logic achieves an accuracy of 0.786 with SecureBERT and 0.796 with RoBERTa. In a representative fixed-test analysis, the learned models produce hierarchy-consistent predictions without a decoding-time constraint. On an ontology-derived abstraction-rank axis, many errors are structurally close to the correct level, yielding 0.924 adjacent-tolerant accuracy against exact accuracy of 0.750--0.792. These results indicate that a low-cost structural prior can be more effective than added encoder or classification-head capacity for small, imbalanced text-classification problems with hierarchical, mixed-granularity supervision.",
+      "authors": [
+        "Bipin Chhetri",
+        "Deepika Giri",
+        "Avishek Kadel",
+        "Sandesh Poudel",
+        "Akbar Siami Namin"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Bipin Chhetri",
+          "authorEntityId": "author:29e2d7146484850e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Bipin Chhetri",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Deepika Giri",
+          "authorEntityId": "author:eb65782b0be151d6",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Deepika Giri",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Avishek Kadel",
+          "authorEntityId": "author:1ad58fbfa81d41d6",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Avishek Kadel",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Sandesh Poudel",
+          "authorEntityId": "author:88eeab0622cf4674",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sandesh Poudel",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Akbar Siami Namin",
+          "authorEntityId": "author:8afea548fa25fb16",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Akbar Siami Namin",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.33722",
+      "pdfUrl": "https://arxiv.org/pdf/2612.33722",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.33722",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:d3c3af1d0dcff9c2",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Bipin Chhetri",
+        "Deepika Giri",
+        "Avishek Kadel",
+        "Sandesh Poudel",
+        "Akbar Siami Namin"
+      ],
+      "authorEntityIds": [
+        "author:29e2d7146484850e",
+        "author:eb65782b0be151d6",
+        "author:1ad58fbfa81d41d6",
+        "author:88eeab0622cf4674",
+        "author:8afea548fa25fb16"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Bipin Chhetri",
+          "affiliations": []
+        },
+        {
+          "name": "Deepika Giri",
+          "affiliations": []
+        },
+        {
+          "name": "Avishek Kadel",
+          "affiliations": []
+        },
+        {
+          "name": "Sandesh Poudel",
+          "affiliations": []
+        },
+        {
+          "name": "Akbar Siami Namin",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.32773",
+      "title": "NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents",
+      "abstract": "Lifelong learning in embodied agents requires continually building an understanding of the environment and turning that understanding into effective behavior, allowing experience from past tasks to improve future performance. We introduce Neurosymbolic Knowledge Compilation (NeSyKC), a lifelong learning framework for embodied agents in open-ended environments. NeSyKC maintains reusable knowledge in two forms: declarative knowledge that describes interactions with the environment and procedural knowledge that encodes learned ways of acting. It continually expands and refines declarative knowledge and incrementally compiles it into procedural knowledge. Specifically, accumulated experience is generalized into symbolic rules, which are used to derive verified procedures for compilation into neural adapters. This creates a feedback loop in which symbolic rules support deliberate reasoning, compiled neural adapters progressively enable efficient reasoning within a language model, and subsequent interactions provide new experience for learning. Across open-ended environments instantiated from four established embodied benchmarks, NeSyKC improves task performance during lifelong learning, while demonstrating generalization to unseen tasks and improved inference efficiency. Real-world experiments on two robots further show that NeSyKC continues to learn from post-deployment experience by revising its rule base and compiling procedures for reuse across task variants.",
+      "authors": [
+        "Wonje Choi",
+        "Jooyoung Kim",
+        "Sera Choi",
+        "Younguk Song",
+        "Honguk Woo"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Wonje Choi",
+          "authorEntityId": "author:ddfd72516e40aa63",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Wonje Choi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jooyoung Kim",
+          "authorEntityId": "author:aaa79757c1b10ef4",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jooyoung Kim",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Sera Choi",
+          "authorEntityId": "author:0314a0e53106e9c7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Sera Choi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Younguk Song",
+          "authorEntityId": "author:73ba71fd9ce9ff9e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Younguk Song",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Honguk Woo",
+          "authorEntityId": "author:7310e2525097db7a",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Honguk Woo",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neurosymbolic"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.32773",
+      "pdfUrl": "https://arxiv.org/pdf/2612.32773",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.32773",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:05ad3ad761bde1ef",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Wonje Choi",
+        "Jooyoung Kim",
+        "Sera Choi",
+        "Younguk Song",
+        "Honguk Woo"
+      ],
+      "authorEntityIds": [
+        "author:ddfd72516e40aa63",
+        "author:aaa79757c1b10ef4",
+        "author:0314a0e53106e9c7",
+        "author:73ba71fd9ce9ff9e",
+        "author:7310e2525097db7a"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Wonje Choi",
+          "affiliations": []
+        },
+        {
+          "name": "Jooyoung Kim",
+          "affiliations": []
+        },
+        {
+          "name": "Sera Choi",
+          "affiliations": []
+        },
+        {
+          "name": "Younguk Song",
+          "affiliations": []
+        },
+        {
+          "name": "Honguk Woo",
           "affiliations": []
         }
       ]
