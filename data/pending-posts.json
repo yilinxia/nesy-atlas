@@ -3544,5 +3544,14 @@
     "sourceUrl": "https://www.kognitos.com/blog/",
     "discovered": "2026-12-18",
     "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "AI Governance 12.22.2026 AML Compliance With AI Agents: The Clock Runs on Detection, Not on Capacity Read",
+    "date": "2026-12-22",
+    "url": "https://www.kognitos.com/blog/aml-compliance-ai-agents/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-22",
+    "status": "needs-review"
   }
 ]
