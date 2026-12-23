@@ -3553,5 +3553,59 @@
     "sourceUrl": "https://www.kognitos.com/blog/",
     "discovered": "2026-12-22",
     "status": "needs-review"
+  },
+  {
+    "company": "Kognitos",
+    "title": "AI Governance 12.23.2026 Model Drift: The Version You Upgraded Is a Production Change You Did Not Schedule Read",
+    "date": "2026-12-23",
+    "url": "https://www.kognitos.com/blog/model-drift/",
+    "sourceUrl": "https://www.kognitos.com/blog/",
+    "discovered": "2026-12-23",
+    "status": "needs-review"
+  },
+  {
+    "company": "Synalinks",
+    "title": "Why Three AI Agents Give Three Different Fraud Rates on the Same Data Three valid SQL queries, one question, three fraud rates: 8.19%, 9.88% and 10.62%. A reproducible example on public data, and how one verified rule fixes it. December 23, 2026 Read the article →",
+    "date": "2026-12-23",
+    "url": "https://www.synalinks.com/en/blog/three-agents-three-fraud-rates",
+    "sourceUrl": "https://www.synalinks.com/en/blog",
+    "discovered": "2026-12-23",
+    "status": "needs-review"
+  },
+  {
+    "company": "Synalinks",
+    "title": "What Is a Semantic Layer? Definition, Examples and Limits for AI Agents A semantic layer holds one definition per business term, between your databases and whoever queries them. A worked example, and what AI agents need on top. December 23, 2026 Read the article →",
+    "date": "2026-12-23",
+    "url": "https://www.synalinks.com/en/blog/what-is-a-semantic-layer",
+    "sourceUrl": "https://www.synalinks.com/en/blog",
+    "discovered": "2026-12-23",
+    "status": "needs-review"
+  },
+  {
+    "company": "Synalinks",
+    "title": "Text-to-SQL Accuracy: Why Valid SQL Is Not a Correct Answer Text-to-SQL scores rose from 21% to over 96% on Spider 2.0 in two years. Why a query that runs can still be wrong, and how to know which one, step by step. December 23, 2026 Read the article →",
+    "date": "2026-12-23",
+    "url": "https://www.synalinks.com/en/blog/text-to-sql-accuracy",
+    "sourceUrl": "https://www.synalinks.com/en/blog",
+    "discovered": "2026-12-23",
+    "status": "needs-review"
+  },
+  {
+    "company": "Synalinks",
+    "title": "How to Detect Cycles in a Bill of Materials With SQL A cycle in a bill of materials makes a recursive query run forever. Detect it with a recursive CTE, then with one logic assertion that returns the parts. December 23, 2026 Read the article →",
+    "date": "2026-12-23",
+    "url": "https://www.synalinks.com/en/blog/detect-cycles-in-a-bill-of-materials",
+    "sourceUrl": "https://www.synalinks.com/en/blog",
+    "discovered": "2026-12-23",
+    "status": "needs-review"
+  },
+  {
+    "company": "Synalinks",
+    "title": "What Is Neuro-Symbolic AI? Definition, Examples and Use Cases Neuro-symbolic AI combines a neural model that understands language with a symbolic engine that reasons and verifies. Definition, a worked example, use cases. December 23, 2026 Read the article →",
+    "date": "2026-12-23",
+    "url": "https://www.synalinks.com/en/blog/what-is-neuro-symbolic-ai",
+    "sourceUrl": "https://www.synalinks.com/en/blog",
+    "discovered": "2026-12-23",
+    "status": "needs-review"
   }
 ]

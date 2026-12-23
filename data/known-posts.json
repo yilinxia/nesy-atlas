@@ -975,7 +975,8 @@
     "https://www.kognitos.com/blog/loss-run-report/",
     "https://www.kognitos.com/blog/tribal-knowledge/",
     "https://www.kognitos.com/blog/ramp-clay-zip-kognitos-comparison/",
-    "https://www.kognitos.com/blog/aml-compliance-ai-agents/"
+    "https://www.kognitos.com/blog/aml-compliance-ai-agents/",
+    "https://www.kognitos.com/blog/model-drift/"
   ],
   "Kortexya": [],
   "KYield": [
@@ -1312,7 +1313,12 @@
     "https://www.synalinks.com/en/blog/traceable-ai-eu-ai-act-compliance",
     "https://www.synalinks.com/en/blog/what-is-a-deterministic-reasoning-layer",
     "https://www.synalinks.com/en/blog/why-ai-agents-fail-in-production",
-    "https://www.synalinks.com/en/blog/why-ai-agents-hallucinate"
+    "https://www.synalinks.com/en/blog/why-ai-agents-hallucinate",
+    "https://www.synalinks.com/en/blog/three-agents-three-fraud-rates",
+    "https://www.synalinks.com/en/blog/what-is-a-semantic-layer",
+    "https://www.synalinks.com/en/blog/text-to-sql-accuracy",
+    "https://www.synalinks.com/en/blog/detect-cycles-in-a-bill-of-materials",
+    "https://www.synalinks.com/en/blog/what-is-neuro-symbolic-ai"
   ],
   "Synfini": [
     "https://synfini.com/press/synfini-introduces-integrated-microscale-purification-delivering-assay-ready-compounds-in-hours-instead-of-days/",
