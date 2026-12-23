@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:46:26.413Z",
+  "generatedAt": "2026-12-23T19:25:48.970Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 2003,
+  "paperCount": 2007,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1698
+      "count": 1702
     },
     {
       "id": "nesy-proceedings",
@@ -1274,6 +1274,18 @@
         ]
       },
       {
+        "id": "author:1a4b58a151f44c62",
+        "name": "Hamid Rezatofighi",
+        "aliases": [
+          "Hamid Rezatofighi"
+        ],
+        "paperCount": 6,
+        "institutionIds": [
+          "institution:02e0cb0a82c051ec",
+          "institution:4a7d3f60b04f6fc0"
+        ]
+      },
+      {
         "id": "author:44fee329b9f2be8c",
         "name": "Hanchen Yang",
         "aliases": [
@@ -1675,18 +1687,6 @@
           "institution:785524761b1973dc",
           "institution:e424af2f3049860b",
           "institution:eae9350f0863a373"
-        ]
-      },
-      {
-        "id": "author:1a4b58a151f44c62",
-        "name": "Hamid Rezatofighi",
-        "aliases": [
-          "Hamid Rezatofighi"
-        ],
-        "paperCount": 5,
-        "institutionIds": [
-          "institution:02e0cb0a82c051ec",
-          "institution:4a7d3f60b04f6fc0"
         ]
       },
       {
@@ -2654,6 +2654,19 @@
           "institution:831496456e0b589c",
           "institution:997b7dba4bce5bf7",
           "institution:cfa700ced2569523"
+        ]
+      },
+      {
+        "id": "author:466457775690397b",
+        "name": "Jun Zhao",
+        "aliases": [
+          "Jun Zhao"
+        ],
+        "paperCount": 4,
+        "institutionIds": [
+          "institution:3afb6cc453e0a8d9",
+          "institution:69309405e04976ec",
+          "institution:87d9a45b3389372f"
         ]
       },
       {
@@ -4394,19 +4407,6 @@
         "paperCount": 3,
         "institutionIds": [
           "institution:e80b94c605da24ce"
-        ]
-      },
-      {
-        "id": "author:466457775690397b",
-        "name": "Jun Zhao",
-        "aliases": [
-          "Jun Zhao"
-        ],
-        "paperCount": 3,
-        "institutionIds": [
-          "institution:3afb6cc453e0a8d9",
-          "institution:69309405e04976ec",
-          "institution:87d9a45b3389372f"
         ]
       },
       {
@@ -7282,6 +7282,17 @@
         ],
         "paperCount": 2,
         "institutionIds": []
+      },
+      {
+        "id": "author:4195dcb7adcca644",
+        "name": "Chenyuan Zhang",
+        "aliases": [
+          "Chenyuan Zhang"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:4a7d3f60b04f6fc0"
+        ]
       },
       {
         "id": "author:ab437249b1225892",
@@ -10354,6 +10365,17 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:bc2d0360f799dacd"
+        ]
+      },
+      {
+        "id": "author:589b43b797e2ea2b",
+        "name": "Mor Vered",
+        "aliases": [
+          "Mor Vered"
+        ],
+        "paperCount": 2,
+        "institutionIds": [
+          "institution:4a7d3f60b04f6fc0"
         ]
       },
       {
@@ -21173,6 +21195,15 @@
         ]
       },
       {
+        "id": "author:32d62cd39292909e",
+        "name": "Buser Say",
+        "aliases": [
+          "Buser Say"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:29dafee59293df6f",
         "name": "Busheng Zhang",
         "aliases": [
@@ -21524,6 +21555,15 @@
         "institutionIds": [
           "institution:61069ad8b656fff9"
         ]
+      },
+      {
+        "id": "author:954d88615b7a73d0",
+        "name": "Carmen Peláez-Moreno",
+        "aliases": [
+          "Carmen Peláez-Moreno"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:c34228a59afca33a",
@@ -21900,6 +21940,15 @@
           "institution:178deba6a6649eca",
           "institution:d1fc408fc6c11498"
         ]
+      },
+      {
+        "id": "author:724c18e953a2f660",
+        "name": "Chao Li",
+        "aliases": [
+          "Chao Li"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:18f3fe1e88faec53",
@@ -22471,17 +22520,6 @@
         "paperCount": 1,
         "institutionIds": [
           "institution:e433baf78e80004b"
-        ]
-      },
-      {
-        "id": "author:4195dcb7adcca644",
-        "name": "Chenyuan Zhang",
-        "aliases": [
-          "Chenyuan Zhang"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:4a7d3f60b04f6fc0"
         ]
       },
       {
@@ -26902,6 +26940,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:ae0f38038cefdd18",
+        "name": "Emma Reyner-Fuentes",
+        "aliases": [
+          "Emma Reyner-Fuentes"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:6fa4dfcd45d2c6fe",
         "name": "Emmanuel Anaya Gonzalez",
         "aliases": [
@@ -28411,6 +28458,15 @@
         "institutionIds": [
           "institution:23181ae7d70d3069"
         ]
+      },
+      {
+        "id": "author:ce3c65fae6e06cb0",
+        "name": "Francisco J. Valverde-Albacete",
+        "aliases": [
+          "Francisco J. Valverde-Albacete"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:c1b87dd5cc83c828",
@@ -30046,6 +30102,15 @@
         ]
       },
       {
+        "id": "author:557f15606fe1fd00",
+        "name": "Guang Hu",
+        "aliases": [
+          "Guang Hu"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:103c13d207640499",
         "name": "Guang Lin",
         "aliases": [
@@ -31279,6 +31344,15 @@
         "name": "Haocheng Yang",
         "aliases": [
           "Haocheng Yang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:cb1d063b3a79fa24",
+        "name": "Haochong Luo",
+        "aliases": [
+          "Haochong Luo"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -35698,6 +35772,15 @@
         "name": "Jiapu Wang",
         "aliases": [
           "Jiapu Wang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:70612b6f880f1ace",
+        "name": "Jiaqi Wu",
+        "aliases": [
+          "Jiaqi Wu"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -47241,17 +47324,6 @@
         ],
         "paperCount": 1,
         "institutionIds": []
-      },
-      {
-        "id": "author:589b43b797e2ea2b",
-        "name": "Mor Vered",
-        "aliases": [
-          "Mor Vered"
-        ],
-        "paperCount": 1,
-        "institutionIds": [
-          "institution:4a7d3f60b04f6fc0"
-        ]
       },
       {
         "id": "author:2db0d3bac0e1123d",
@@ -62079,6 +62151,15 @@
         ]
       },
       {
+        "id": "author:24bbee41e2f0f4bd",
+        "name": "Vansh Sharma",
+        "aliases": [
+          "Vansh Sharma"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:cdcd6210891883a8",
         "name": "Varun Balaji",
         "aliases": [
@@ -62176,6 +62257,15 @@
         "name": "Venkat R Dasari",
         "aliases": [
           "Venkat R Dasari"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:5c46c2227e11a393",
+        "name": "Venkat Raman",
+        "aliases": [
+          "Venkat Raman"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -65328,6 +65418,15 @@
         "institutionIds": [
           "institution:c107a95b6cb53ac5"
         ]
+      },
+      {
+        "id": "author:af21584924930bb4",
+        "name": "Xinyu Wang",
+        "aliases": [
+          "Xinyu Wang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:05b6778095aafad4",
@@ -70189,6 +70288,15 @@
         ]
       },
       {
+        "id": "author:a5e9d4c667497cf7",
+        "name": "Zenan Huang",
+        "aliases": [
+          "Zenan Huang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:196c9bfa6bb961b2",
         "name": "Zengfeng Huang",
         "aliases": [
@@ -70669,6 +70777,15 @@
         ]
       },
       {
+        "id": "author:3badd98422091c1c",
+        "name": "Zheng Guo",
+        "aliases": [
+          "Zheng Guo"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:df591c79ea528e7a",
         "name": "Zheng Kui Lin",
         "aliases": [
@@ -71060,6 +71177,15 @@
         "name": "Zhihai Wang",
         "aliases": [
           "Zhihai Wang"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:e5d130ddedfdbff8",
+        "name": "Zhihao Tang",
+        "aliases": [
+          "Zhihao Tang"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -399771,6 +399897,474 @@
         },
         {
           "name": "Honguk Woo",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.37372",
+      "title": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
+      "abstract": "Scientific program synthesis requires translating physical descriptions into executable sequences of numerical operations. A substantial part of this process involves resolving implementation choices that are constrained by the physical quantities and computational procedures involved. Here we introduce PANSci, a physics-aware neuro-symbolic framework that combines language-model reasoning with type-directed symbolic search. The language model proposes a program structure and alternative implementations, while symbolic synthesis resolves physically compatible arguments, evaluates candidate programs and provides execution diagnostics for subsequent repair. Across five scientific domains, PANSci more than tripled the fraction of successful runs, from 22% to 68%, while reducing completion-token expenditure per accepted program by 89\\% under a common token budget. Across seven combustion calculations and three language models, PANSci maintained similar aggregate acceptance rates while reducing completion-token expenditure by 71-74% under the tested budgets. Reconstructing the candidate spaces revealed that 14 of 17 unsuccessful searches exhausted all available implementations. Furthermore, in 57% of successful runs involving multiple candidate executions, the first numerical result already satisfied all reference tests. These findings demonstrate that physical constraints and symbolic enumeration can substantially improve the efficiency of scientific program synthesis, even when numerical errors provide little guidance towards a correct implementation.",
+      "authors": [
+        "Vansh Sharma",
+        "Zheng Guo",
+        "Xinyu Wang",
+        "Venkat Raman"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Vansh Sharma",
+          "authorEntityId": "author:24bbee41e2f0f4bd",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Vansh Sharma",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Zheng Guo",
+          "authorEntityId": "author:3badd98422091c1c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zheng Guo",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Xinyu Wang",
+          "authorEntityId": "author:af21584924930bb4",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Xinyu Wang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Venkat Raman",
+          "authorEntityId": "author:5c46c2227e11a393",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Venkat Raman",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.SC",
+        "cs.AI",
+        "cs.CL",
+        "physics.comp-ph"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37372",
+      "pdfUrl": "https://arxiv.org/pdf/2612.37372",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.37372",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:226a140119b85437",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Vansh Sharma",
+        "Zheng Guo",
+        "Xinyu Wang",
+        "Venkat Raman"
+      ],
+      "authorEntityIds": [
+        "author:24bbee41e2f0f4bd",
+        "author:3badd98422091c1c",
+        "author:af21584924930bb4",
+        "author:5c46c2227e11a393"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Vansh Sharma",
+          "affiliations": []
+        },
+        {
+          "name": "Zheng Guo",
+          "affiliations": []
+        },
+        {
+          "name": "Xinyu Wang",
+          "affiliations": []
+        },
+        {
+          "name": "Venkat Raman",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.36894",
+      "title": "A systems-level perspective on C. elegans sensorium through entropy triangles and concept lattices",
+      "abstract": "Caenorhabditis elegans encodes diverse chemicals with eleven sensory neuron pairs through graded, distributed responses that vary with stimulus intensity. How this code is organized remains unclear. Analysis requires tracking each stimulus and neuron across response strengths. We introduce CLasIC (Concept Lattices as Information Channels), a neuro-symbolic framework that treats each K-Formal Concept Analysis lattice as an information channel from odorants to neurons. Varying the threshold of existence $φ$ maps the graded odorant-neuron matrix to trajectories in four entropy triangles that quantify information storage and transmission at each activation level. To isolate method effects, we compare trajectories against two baselines: random contexts revealing lattice closure constraints and randomizations preserving neuronal specificity, odorant sparsity or both. In calcium recordings for 23 odorants at three concentrations, the trajectories classify neurons by tuning breadth and polarity. Neuronal specificity largely determines information structure on both sides of the channel. The sensorium thus uses far fewer odorant-neuron configurations than random contexts of equal density, yielding redundancy and reproducibility across virtual individuals. Distinctions vary by level, resolving all odorants jointly but never at one level. Deviations from margin-preserving contexts reveal which lattices depend most on specific odorant-neuron pairings. All three concentrations follow the same informational path. AWC-centred inhibition provides a coarse, concentration-independent signal of odorant presence. Entropy triangles locate changes in information structure, while lattices explain them through the odorants, neurons and relations involved. CLasIC links graded neural responses to testable hypotheses reproducibly and explainably and applies to other graded relational data.",
+      "authors": [
+        "Emma Reyner-Fuentes",
+        "Carmen Peláez-Moreno",
+        "Francisco J. Valverde-Albacete"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Emma Reyner-Fuentes",
+          "authorEntityId": "author:ae0f38038cefdd18",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Emma Reyner-Fuentes",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Carmen Peláez-Moreno",
+          "authorEntityId": "author:954d88615b7a73d0",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Carmen Peláez-Moreno",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Francisco J. Valverde-Albacete",
+          "authorEntityId": "author:ce3c65fae6e06cb0",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Francisco J. Valverde-Albacete",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.IT",
+        "q-bio.NC"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36894",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36894",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.36894",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:06c9ad35a61e096d",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Emma Reyner-Fuentes",
+        "Carmen Peláez-Moreno",
+        "Francisco J. Valverde-Albacete"
+      ],
+      "authorEntityIds": [
+        "author:ae0f38038cefdd18",
+        "author:954d88615b7a73d0",
+        "author:ce3c65fae6e06cb0"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Emma Reyner-Fuentes",
+          "affiliations": []
+        },
+        {
+          "name": "Carmen Peláez-Moreno",
+          "affiliations": []
+        },
+        {
+          "name": "Francisco J. Valverde-Albacete",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.36429",
+      "title": "Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems",
+      "abstract": "Clinical decision systems must sometimes withhold a conclusion when evidence is incomplete or contradictory. They must also preserve a justified conclusion when the evidence strengthens. We study decision robustness under imperfect evidence in neuro-symbolic systems that apply clinical rules to observations extracted by language models. We introduce MedRust, a formally verified Rust framework that checks both individual evidence states and how decisions respond to specified changes in evidence. An audit across eight cancer types reveals 22 distinct defects in evidence handling and rule implementation. Across 1,102 historical clinical states, the evaluated engines agree on all 3,306 component outputs, yet replay exposes none of the 22 defects. In two analyses of repeated language-model extractions from breast and prostate cancer records, transitions between determinate and uncertain outcomes outnumber changes between distinct exact codes by factors of 23 and 26. We construct 3,555 paired inputs from historical states using six families of evidence changes. The deployed rules pass all 521 tests that remove core evidence but fail 35.6% of the remaining 3,034 tests. MedRust in strict mode passes all 3,555 tests. On a benchmark of 22 production defects and 16 synthetic mutations, Verus detects all 38. Random testing and metamorphic fuzzing each detect 18 of the 22 production defects across five seeds. These findings show how checking decisions across related evidence states can expose failures that agreement on historical records conceals.",
+      "authors": [
+        "Zenan Huang",
+        "Chao Li",
+        "Zhihao Tang",
+        "Jiaqi Wu",
+        "Jun Zhao"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Zenan Huang",
+          "authorEntityId": "author:a5e9d4c667497cf7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zenan Huang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Chao Li",
+          "authorEntityId": "author:724c18e953a2f660",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Chao Li",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Zhihao Tang",
+          "authorEntityId": "author:e5d130ddedfdbff8",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zhihao Tang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jiaqi Wu",
+          "authorEntityId": "author:70612b6f880f1ace",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jiaqi Wu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Jun Zhao",
+          "authorEntityId": "author:466457775690397b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Jun Zhao",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36429",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36429",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.36429",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:40430e297d20ac97",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Zenan Huang",
+        "Chao Li",
+        "Zhihao Tang",
+        "Jiaqi Wu",
+        "Jun Zhao"
+      ],
+      "authorEntityIds": [
+        "author:a5e9d4c667497cf7",
+        "author:724c18e953a2f660",
+        "author:e5d130ddedfdbff8",
+        "author:70612b6f880f1ace",
+        "author:466457775690397b"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Zenan Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Chao Li",
+          "affiliations": []
+        },
+        {
+          "name": "Zhihao Tang",
+          "affiliations": []
+        },
+        {
+          "name": "Jiaqi Wu",
+          "affiliations": []
+        },
+        {
+          "name": "Jun Zhao",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.36094",
+      "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+      "abstract": "Social deduction games demand reasoning and decision-making under uncertainty and deception. Existing LLM-based and neuro-symbolic agents track beliefs over hidden roles, but they select actions by prompting, heuristics, or policies trained for a single game rather than by planning over their beliefs. We formulate these games as Partially Observable Stochastic Games. Taking the perspective of a single controlled agent with opponent models of the others, we reduce the problem to a POMDP over the hidden roles, in which the agent plans over its beliefs. This yields, to our knowledge, the first principled way to integrate LLMs with symbolic reasoning in social deduction games for both inference and action selection. An LLM supplies the likelihood of each opponent's actions, a symbolic tracker turns it into an explicit posterior over roles, and the same likelihood drives the planner that selects information-gathering actions. Across games, a Bayesian profile of each player adapts this opponent model to recurring opponents. We evaluate the agent on two social deduction games, Tofu Kingdom and The Resistance. It outperforms LLM-only and neuro-symbolic baselines, and belief-guided planning selects better actions than an LLM given the same belief. The cross-game profiles bring large further gains.",
+      "authors": [
+        "Chenyuan Zhang",
+        "Haochong Luo",
+        "Guang Hu",
+        "Hamid Rezatofighi",
+        "Buser Say",
+        "Mor Vered"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Chenyuan Zhang",
+          "authorEntityId": "author:4195dcb7adcca644",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Chenyuan Zhang",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Haochong Luo",
+          "authorEntityId": "author:cb1d063b3a79fa24",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Haochong Luo",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Guang Hu",
+          "authorEntityId": "author:557f15606fe1fd00",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Guang Hu",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Hamid Rezatofighi",
+          "authorEntityId": "author:1a4b58a151f44c62",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hamid Rezatofighi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Buser Say",
+          "authorEntityId": "author:32d62cd39292909e",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Buser Say",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Mor Vered",
+          "authorEntityId": "author:589b43b797e2ea2b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Mor Vered",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36094",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36094",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.36094",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:39a0a1eec6ce4925",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Chenyuan Zhang",
+        "Haochong Luo",
+        "Guang Hu",
+        "Hamid Rezatofighi",
+        "Buser Say",
+        "Mor Vered"
+      ],
+      "authorEntityIds": [
+        "author:4195dcb7adcca644",
+        "author:cb1d063b3a79fa24",
+        "author:557f15606fe1fd00",
+        "author:1a4b58a151f44c62",
+        "author:32d62cd39292909e",
+        "author:589b43b797e2ea2b"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Chenyuan Zhang",
+          "affiliations": []
+        },
+        {
+          "name": "Haochong Luo",
+          "affiliations": []
+        },
+        {
+          "name": "Guang Hu",
+          "affiliations": []
+        },
+        {
+          "name": "Hamid Rezatofighi",
+          "affiliations": []
+        },
+        {
+          "name": "Buser Say",
+          "affiliations": []
+        },
+        {
+          "name": "Mor Vered",
           "affiliations": []
         }
       ]

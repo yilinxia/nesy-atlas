@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-22T19:46:25.703Z",
-  "cursorAt": "2026-12-22T19:46:25.703Z",
+  "generatedAt": "2026-12-23T19:25:48.517Z",
+  "cursorAt": "2026-12-23T19:25:48.517Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-20T17:35:39.150Z",
   "keywords": [
@@ -15,11 +15,209 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-21T21:24:29.848Z",
-  "windowStart": "2026-12-14T21:24:29.848Z",
+  "previousSnapshotAt": "2026-12-22T19:46:25.703Z",
+  "windowStart": "2026-12-15T19:46:25.703Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.37372",
+    "title": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
+    "abstract": "Scientific program synthesis requires translating physical descriptions into executable sequences of numerical operations. A substantial part of this process involves resolving implementation choices that are constrained by the physical quantities and computational procedures involved. Here we introduce PANSci, a physics-aware neuro-symbolic framework that combines language-model reasoning with type-directed symbolic search. The language model proposes a program structure and alternative implementations, while symbolic synthesis resolves physically compatible arguments, evaluates candidate programs and provides execution diagnostics for subsequent repair. Across five scientific domains, PANSci more than tripled the fraction of successful runs, from 22% to 68%, while reducing completion-token expenditure per accepted program by 89\\% under a common token budget. Across seven combustion calculations and three language models, PANSci maintained similar aggregate acceptance rates while reducing completion-token expenditure by 71-74% under the tested budgets. Reconstructing the candidate spaces revealed that 14 of 17 unsuccessful searches exhausted all available implementations. Furthermore, in 57% of successful runs involving multiple candidate executions, the first numerical result already satisfied all reference tests. These findings demonstrate that physical constraints and symbolic enumeration can substantially improve the efficiency of scientific program synthesis, even when numerical errors provide little guidance towards a correct implementation.",
+    "authors": [
+      "Vansh Sharma",
+      "Zheng Guo",
+      "Xinyu Wang",
+      "Venkat Raman"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Vansh Sharma",
+        "affiliations": []
+      },
+      {
+        "name": "Zheng Guo",
+        "affiliations": []
+      },
+      {
+        "name": "Xinyu Wang",
+        "affiliations": []
+      },
+      {
+        "name": "Venkat Raman",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "categories": [
+      "cs.SC",
+      "cs.AI",
+      "cs.CL",
+      "physics.comp-ph"
+    ],
+    "primaryCategory": "cs.SC",
+    "url": "https://arxiv.org/abs/2612.37372",
+    "pdfUrl": "https://arxiv.org/pdf/2612.37372",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.36894",
+    "title": "A systems-level perspective on C. elegans sensorium through entropy triangles and concept lattices",
+    "abstract": "Caenorhabditis elegans encodes diverse chemicals with eleven sensory neuron pairs through graded, distributed responses that vary with stimulus intensity. How this code is organized remains unclear. Analysis requires tracking each stimulus and neuron across response strengths. We introduce CLasIC (Concept Lattices as Information Channels), a neuro-symbolic framework that treats each K-Formal Concept Analysis lattice as an information channel from odorants to neurons. Varying the threshold of existence $φ$ maps the graded odorant-neuron matrix to trajectories in four entropy triangles that quantify information storage and transmission at each activation level. To isolate method effects, we compare trajectories against two baselines: random contexts revealing lattice closure constraints and randomizations preserving neuronal specificity, odorant sparsity or both. In calcium recordings for 23 odorants at three concentrations, the trajectories classify neurons by tuning breadth and polarity. Neuronal specificity largely determines information structure on both sides of the channel. The sensorium thus uses far fewer odorant-neuron configurations than random contexts of equal density, yielding redundancy and reproducibility across virtual individuals. Distinctions vary by level, resolving all odorants jointly but never at one level. Deviations from margin-preserving contexts reveal which lattices depend most on specific odorant-neuron pairings. All three concentrations follow the same informational path. AWC-centred inhibition provides a coarse, concentration-independent signal of odorant presence. Entropy triangles locate changes in information structure, while lattices explain them through the odorants, neurons and relations involved. CLasIC links graded neural responses to testable hypotheses reproducibly and explainably and applies to other graded relational data.",
+    "authors": [
+      "Emma Reyner-Fuentes",
+      "Carmen Peláez-Moreno",
+      "Francisco J. Valverde-Albacete"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Emma Reyner-Fuentes",
+        "affiliations": []
+      },
+      {
+        "name": "Carmen Peláez-Moreno",
+        "affiliations": []
+      },
+      {
+        "name": "Francisco J. Valverde-Albacete",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "categories": [
+      "cs.IT",
+      "q-bio.NC"
+    ],
+    "primaryCategory": "cs.IT",
+    "url": "https://arxiv.org/abs/2612.36894",
+    "pdfUrl": "https://arxiv.org/pdf/2612.36894",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.36429",
+    "title": "Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems",
+    "abstract": "Clinical decision systems must sometimes withhold a conclusion when evidence is incomplete or contradictory. They must also preserve a justified conclusion when the evidence strengthens. We study decision robustness under imperfect evidence in neuro-symbolic systems that apply clinical rules to observations extracted by language models. We introduce MedRust, a formally verified Rust framework that checks both individual evidence states and how decisions respond to specified changes in evidence. An audit across eight cancer types reveals 22 distinct defects in evidence handling and rule implementation. Across 1,102 historical clinical states, the evaluated engines agree on all 3,306 component outputs, yet replay exposes none of the 22 defects. In two analyses of repeated language-model extractions from breast and prostate cancer records, transitions between determinate and uncertain outcomes outnumber changes between distinct exact codes by factors of 23 and 26. We construct 3,555 paired inputs from historical states using six families of evidence changes. The deployed rules pass all 521 tests that remove core evidence but fail 35.6% of the remaining 3,034 tests. MedRust in strict mode passes all 3,555 tests. On a benchmark of 22 production defects and 16 synthetic mutations, Verus detects all 38. Random testing and metamorphic fuzzing each detect 18 of the 22 production defects across five seeds. These findings show how checking decisions across related evidence states can expose failures that agreement on historical records conceals.",
+    "authors": [
+      "Zenan Huang",
+      "Chao Li",
+      "Zhihao Tang",
+      "Jiaqi Wu",
+      "Jun Zhao"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Zenan Huang",
+        "affiliations": []
+      },
+      {
+        "name": "Chao Li",
+        "affiliations": []
+      },
+      {
+        "name": "Zhihao Tang",
+        "affiliations": []
+      },
+      {
+        "name": "Jiaqi Wu",
+        "affiliations": []
+      },
+      {
+        "name": "Jun Zhao",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.36429",
+    "pdfUrl": "https://arxiv.org/pdf/2612.36429",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.36094",
+    "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+    "abstract": "Social deduction games demand reasoning and decision-making under uncertainty and deception. Existing LLM-based and neuro-symbolic agents track beliefs over hidden roles, but they select actions by prompting, heuristics, or policies trained for a single game rather than by planning over their beliefs. We formulate these games as Partially Observable Stochastic Games. Taking the perspective of a single controlled agent with opponent models of the others, we reduce the problem to a POMDP over the hidden roles, in which the agent plans over its beliefs. This yields, to our knowledge, the first principled way to integrate LLMs with symbolic reasoning in social deduction games for both inference and action selection. An LLM supplies the likelihood of each opponent's actions, a symbolic tracker turns it into an explicit posterior over roles, and the same likelihood drives the planner that selects information-gathering actions. Across games, a Bayesian profile of each player adapts this opponent model to recurring opponents. We evaluate the agent on two social deduction games, Tofu Kingdom and The Resistance. It outperforms LLM-only and neuro-symbolic baselines, and belief-guided planning selects better actions than an LLM given the same belief. The cross-game profiles bring large further gains.",
+    "authors": [
+      "Chenyuan Zhang",
+      "Haochong Luo",
+      "Guang Hu",
+      "Hamid Rezatofighi",
+      "Buser Say",
+      "Mor Vered"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Chenyuan Zhang",
+        "affiliations": []
+      },
+      {
+        "name": "Haochong Luo",
+        "affiliations": []
+      },
+      {
+        "name": "Guang Hu",
+        "affiliations": []
+      },
+      {
+        "name": "Hamid Rezatofighi",
+        "affiliations": []
+      },
+      {
+        "name": "Buser Say",
+        "affiliations": []
+      },
+      {
+        "name": "Mor Vered",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.36094",
+    "pdfUrl": "https://arxiv.org/pdf/2612.36094",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.34617",
     "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
