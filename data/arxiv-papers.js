@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-23T19:25:48.517Z",
-  "cursorAt": "2026-12-23T19:25:48.517Z",
+  "generatedAt": "2026-12-24T19:21:27.049Z",
+  "cursorAt": "2026-12-24T19:21:27.049Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-20T17:35:39.150Z",
   "keywords": [
@@ -15,11 +15,197 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-22T19:46:25.703Z",
-  "windowStart": "2026-12-15T19:46:25.703Z",
+  "previousSnapshotAt": "2026-12-23T19:25:48.517Z",
+  "windowStart": "2026-12-16T19:25:48.517Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.38842",
+    "title": "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs",
+    "abstract": "Reverse-engineering an unknown audio processor from active paired dry/wet recordings into standalone, real-time, editable digital signal processing (DSP) code couples discrete topology search with sensitive continuous parameters over non-differentiable execution. Fixed-rack optimizers tune only static chains, while multimodal LLMs (MLLMs) stall by listening alone (4.25 dB multi-resolution STFT after 9 rounds on a 4-task subset). We introduce a training-free bi-level neuro-symbolic framework for single-track effects and symbolic-to-audio synths: an outer LLM synthesizes signal graphs from task-agnostic probes and API lookup, while an inner compiled engine fits parameters via derivative-free search over a phase-tolerant spectral-modulation loss, returning residuals and bound flags. Across 228 InvAFx-12 runs (12 stereo effects, including pure-JS black boxes, on four disjoint songs), our method cuts GPT-6.3-Astra audio-only error by 44.0% (4.43 to 2.48 +/- 0.03 dB, p < 0.001), beats 540-eval fixed-rack CMA-ES (p = 0.027) and Coord+ES (p = 0.042) at RTF 0.047, cuts Best-of-3 std 5.0x, lets audio-blind DeepSeek-Flash beat native-audio MLLMs (p = 0.005), and transfers to polyphonic synths (InvSynth-4, 4.77 dB).",
+    "authors": [
+      "Zhengyang Ma"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Zhengyang Ma",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "categories": [
+      "cs.SD"
+    ],
+    "primaryCategory": "cs.SD",
+    "url": "https://arxiv.org/abs/2612.38842",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38842",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.38552",
+    "title": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search",
+    "abstract": "Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical. In enterprise settings, a natural application is supporting decision-making over meeting archives. Such archives face two distinct retrieval needs: gathering broad evidence across meetings, and finding historical precedents from a current situation and task alone. Unstructured summaries blend context, actions, and outcomes into one vector, whereas open entity-relation graphs add extraction and LLM cost without fixed type boundaries. We study a Schema-Fixed, Content-Open neuro-symbolic episodic memory that structures episodes into utterance-grounded Situation ($S$), Task ($T$), Action ($A$), and Result ($R$) types, forming the STAR schema, and extracts STAR-typed concept tags separately from $S$ and $T$ at write time. Across two within-series dense-retrieval benchmarks on 55 International Computer Science Institute (ICSI) meetings totaling 1,145 episodes, structuring reveals a task- and budget-dependent trade-off. For broad evidence gathering, unstructured summaries achieved the highest criterion recall under dense retrieval at the largest retrieval budget we tested, whereas BM25 and hybrid search showed no such advantage. In an exploratory precedent-retrieval study, combining episode text with concept tags from STAR's $S$ and $T$ fields achieved the highest Recall@1 in our main comparison. STAR $S,T$ tags also substantially beat untyped summary tags, and swapping $S,T$ alignments reduced Recall@1. These results suggest typed schemas best serve queries targeting specific episode parts, while unstructured text remains a strong default for broad dense evidence gathering. Finally, we share an enterprise use case and preliminary expert evaluation on real organizational decision-support data.",
+    "authors": [
+      "Takumi Yamaguchi",
+      "Kazuki Takasan",
+      "Daisuke Hashimoto"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Takumi Yamaguchi",
+        "affiliations": []
+      },
+      {
+        "name": "Kazuki Takasan",
+        "affiliations": []
+      },
+      {
+        "name": "Daisuke Hashimoto",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "categories": [
+      "cs.IR",
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.IR",
+    "url": "https://arxiv.org/abs/2612.38552",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38552",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.38138",
+    "title": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+    "abstract": "Learning an action from few demonstrations requires distinguishing what the observations establish from what is assumed by the learner's representation. We present a controlled symbolic framework that retains all evidence-consistent action programs, certifies target predictions when their outputs agree, and requests additional demonstrations or abstains otherwise. We compare four acquisition policies under a shared 324-program role-based grammar and derive an exact worst-case acquisition policy and an identifiability criterion for finite deterministic query pools. Across 400 synthetic tasks, with a budget of three demonstrations, target-directed EC$^2$ certifies all 16 requested predictions in 80.5\\% of ordinary tasks and 55.5\\% of initially aliased tasks, compared with 48.0\\% and 32.5\\% for global entropy. Earlier target certification reduces label use but leaves other contexts less accurately predicted. A controlled omitted-condition experiment further shows that complete agreement within a misspecified grammar can coexist with 59.55\\% incorrect predictions. These results distinguish evidence sufficiency, action-model identification, and representation adequacy. The framework provides a reproducible preliminary reference for developing evidence-aware neuro-symbolic learners; its guarantees assume exact symbolic inputs, correct labels, and inclusion of the true rule in the hypothesis class.",
+    "authors": [
+      "Yashas Hariprasad"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Yashas Hariprasad",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.38138",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38138",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.36094",
+    "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+    "abstract": "Social deduction games demand reasoning and decision-making under uncertainty and deception. Existing LLM-based and neuro-symbolic agents track beliefs over hidden roles, but they select actions by prompting, heuristics, or policies trained for a single game rather than by planning over their beliefs. We formulate these games as Partially Observable Stochastic Games. Taking the perspective of a single controlled agent with opponent models of the others, we reduce the problem to a POMDP over the hidden roles, in which the agent plans over its beliefs. This yields, to our knowledge, the first principled way to integrate LLMs with symbolic reasoning in social deduction games for both inference and action selection. An LLM supplies the likelihood of each opponent's actions, a symbolic tracker turns it into an explicit posterior over roles, and the same likelihood drives the planner that selects information-gathering actions. Across games, a Bayesian profile of each player adapts this opponent model to recurring opponents. We evaluate the agent on two social deduction games, Tofu Kingdom and The Resistance. It outperforms LLM-only and neuro-symbolic baselines, and belief-guided planning selects better actions than an LLM given the same belief. The cross-game profiles bring large further gains.",
+    "authors": [
+      "Chenyuan Zhang",
+      "Haochong Luo",
+      "Guang Hu",
+      "Hamid Rezatofighi",
+      "Buser Say",
+      "Mor Vered"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Chenyuan Zhang",
+        "affiliations": []
+      },
+      {
+        "name": "Haochong Luo",
+        "affiliations": []
+      },
+      {
+        "name": "Guang Hu",
+        "affiliations": []
+      },
+      {
+        "name": "Hamid Rezatofighi",
+        "affiliations": []
+      },
+      {
+        "name": "Buser Say",
+        "affiliations": []
+      },
+      {
+        "name": "Mor Vered",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "updated": "2026-12-23",
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.36094",
+    "pdfUrl": "https://arxiv.org/pdf/2612.36094",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.37933",
+    "title": "Adaptive Semantic Event Chains for Manipulation Understanding: Task-Guided Relational and Temporal Refinement",
+    "abstract": "Event-based relational representations of manipulation trade descriptive detail against the cost of evidence acquisition. Fixed event partitions can conceal task-relevant motion changes, whereas exhaustive enrichment evaluates relations regardless of their utility. We introduce Adaptive-eSEC, a neuro-symbolic framework coupling selective evidence acquisition with event refinement. From an enriched semantic event chain (eSEC)-inspired core, a learned estimator predicts the signed task-loss reduction from querying a supplementary relation on an entity pair and event, separating relational gain from the incremental gain of attempting a temporal split. A symbolic operator admits boundaries supported by acquired evidence, retains a fixed vocabulary, and distinguishes unqueried from unknown evidence. Across five training seeds on the H2O and EPIC-KITCHENS-100 validation splits, mean action Macro-F1 increases by 4.95 and 3.12 percentage points (pp) over Core, respectively. Scores are 0.26 and 0.14 pp below exhaustive relational--temporal enrichment while attempting 23.4\\% and 24.8\\% of its supplementary entries. On EPIC-KITCHENS-100, action anticipation improves mean class-averaged Recall@5 by 2.62 pp over Core. Conservative, model-conditional seed-level 95\\% interval envelopes remain positive for both recognition contrasts against Core; smaller policy contrasts and noninferiority to exhaustive enrichment remain unresolved. Common-state interventions and same-ledger replay examine contextual utility and boundary placement. The findings support selective relational abstraction on the evaluated splits, with increased inference latency; participant-level generalization remains unestablished.",
+    "authors": [
+      "Fatemeh Ziaeetabar"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Fatemeh Ziaeetabar",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "categories": [
+      "cs.CV"
+    ],
+    "primaryCategory": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.37933",
+    "pdfUrl": "https://arxiv.org/pdf/2612.37933",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.37372",
     "title": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
@@ -152,63 +338,6 @@ globalThis.ARXIV_PAPERS = [
     "primaryCategory": "cs.AI",
     "url": "https://arxiv.org/abs/2612.36429",
     "pdfUrl": "https://arxiv.org/pdf/2612.36429",
-    "matches": {
-      "title": [
-        "neuro-symbolic"
-      ],
-      "abstract": [
-        "neuro-symbolic"
-      ]
-    }
-  },
-  {
-    "id": "2612.36094",
-    "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
-    "abstract": "Social deduction games demand reasoning and decision-making under uncertainty and deception. Existing LLM-based and neuro-symbolic agents track beliefs over hidden roles, but they select actions by prompting, heuristics, or policies trained for a single game rather than by planning over their beliefs. We formulate these games as Partially Observable Stochastic Games. Taking the perspective of a single controlled agent with opponent models of the others, we reduce the problem to a POMDP over the hidden roles, in which the agent plans over its beliefs. This yields, to our knowledge, the first principled way to integrate LLMs with symbolic reasoning in social deduction games for both inference and action selection. An LLM supplies the likelihood of each opponent's actions, a symbolic tracker turns it into an explicit posterior over roles, and the same likelihood drives the planner that selects information-gathering actions. Across games, a Bayesian profile of each player adapts this opponent model to recurring opponents. We evaluate the agent on two social deduction games, Tofu Kingdom and The Resistance. It outperforms LLM-only and neuro-symbolic baselines, and belief-guided planning selects better actions than an LLM given the same belief. The cross-game profiles bring large further gains.",
-    "authors": [
-      "Chenyuan Zhang",
-      "Haochong Luo",
-      "Guang Hu",
-      "Hamid Rezatofighi",
-      "Buser Say",
-      "Mor Vered"
-    ],
-    "authorAffiliations": [
-      {
-        "name": "Chenyuan Zhang",
-        "affiliations": []
-      },
-      {
-        "name": "Haochong Luo",
-        "affiliations": []
-      },
-      {
-        "name": "Guang Hu",
-        "affiliations": []
-      },
-      {
-        "name": "Hamid Rezatofighi",
-        "affiliations": []
-      },
-      {
-        "name": "Buser Say",
-        "affiliations": []
-      },
-      {
-        "name": "Mor Vered",
-        "affiliations": []
-      }
-    ],
-    "affiliations": [],
-    "published": "2026-12-22",
-    "updated": "2026-12-22",
-    "categories": [
-      "cs.AI",
-      "cs.MA"
-    ],
-    "primaryCategory": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.36094",
-    "pdfUrl": "https://arxiv.org/pdf/2612.36094",
     "matches": {
       "title": [
         "neuro-symbolic"

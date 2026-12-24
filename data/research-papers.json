@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:25:48.970Z",
+  "generatedAt": "2026-12-24T19:21:27.572Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 2007,
+  "paperCount": 2011,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1702
+      "count": 1706
     },
     {
       "id": "nesy-proceedings",
@@ -3884,6 +3884,17 @@
           "institution:2b2872b51709c5d7",
           "institution:4bd4d8f94385c981",
           "institution:f7141cf590c2077e"
+        ]
+      },
+      {
+        "id": "author:e87e0bdbb8c63583",
+        "name": "Fatemeh Ziaeetabar",
+        "aliases": [
+          "Fatemeh Ziaeetabar"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:94b8a5d1845fe11d"
         ]
       },
       {
@@ -8058,17 +8069,6 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:ef17585f771af4bd"
-        ]
-      },
-      {
-        "id": "author:e87e0bdbb8c63583",
-        "name": "Fatemeh Ziaeetabar",
-        "aliases": [
-          "Fatemeh Ziaeetabar"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:94b8a5d1845fe11d"
         ]
       },
       {
@@ -23790,6 +23790,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:945835d7a0a66727",
+        "name": "Daisuke Hashimoto",
+        "aliases": [
+          "Daisuke Hashimoto"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:c468f213d6a4c228",
         "name": "Daisuke Yamada",
         "aliases": [
@@ -39284,6 +39293,15 @@
         "name": "Kaya Stechly",
         "aliases": [
           "Kaya Stechly"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:33670cca5a6550dd",
+        "name": "Kazuki Takasan",
+        "aliases": [
+          "Kazuki Takasan"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -60062,6 +60080,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:df61caf67b9598bb",
+        "name": "Takumi Yamaguchi",
+        "aliases": [
+          "Takumi Yamaguchi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:8b57ee1f5f3b07f0",
         "name": "Talal Rahwan",
         "aliases": [
@@ -66715,6 +66742,15 @@
         ]
       },
       {
+        "id": "author:a08b011363bc5ef7",
+        "name": "Yashas Hariprasad",
+        "aliases": [
+          "Yashas Hariprasad"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:ace403f0b2471a6f",
         "name": "Yasir Ghunaim",
         "aliases": [
@@ -70932,6 +70968,15 @@
         "institutionIds": [
           "institution:0fbadc849bc98650"
         ]
+      },
+      {
+        "id": "author:9d126a5038fd6f2c",
+        "name": "Zhengyang Ma",
+        "aliases": [
+          "Zhengyang Ma"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:97bd307616522415",
@@ -400365,6 +400410,289 @@
         },
         {
           "name": "Mor Vered",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.38842",
+      "title": "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs",
+      "abstract": "Reverse-engineering an unknown audio processor from active paired dry/wet recordings into standalone, real-time, editable digital signal processing (DSP) code couples discrete topology search with sensitive continuous parameters over non-differentiable execution. Fixed-rack optimizers tune only static chains, while multimodal LLMs (MLLMs) stall by listening alone (4.25 dB multi-resolution STFT after 9 rounds on a 4-task subset). We introduce a training-free bi-level neuro-symbolic framework for single-track effects and symbolic-to-audio synths: an outer LLM synthesizes signal graphs from task-agnostic probes and API lookup, while an inner compiled engine fits parameters via derivative-free search over a phase-tolerant spectral-modulation loss, returning residuals and bound flags. Across 228 InvAFx-12 runs (12 stereo effects, including pure-JS black boxes, on four disjoint songs), our method cuts GPT-6.3-Astra audio-only error by 44.0% (4.43 to 2.48 +/- 0.03 dB, p < 0.001), beats 540-eval fixed-rack CMA-ES (p = 0.027) and Coord+ES (p = 0.042) at RTF 0.047, cuts Best-of-3 std 5.0x, lets audio-blind DeepSeek-Flash beat native-audio MLLMs (p = 0.005), and transfers to polyphonic synths (InvSynth-4, 4.77 dB).",
+      "authors": [
+        "Zhengyang Ma"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Zhengyang Ma",
+          "authorEntityId": "author:9d126a5038fd6f2c",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Zhengyang Ma",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.SD"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38842",
+      "pdfUrl": "https://arxiv.org/pdf/2612.38842",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.38842",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:851990b68a42a17c",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Zhengyang Ma"
+      ],
+      "authorEntityIds": [
+        "author:9d126a5038fd6f2c"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Zhengyang Ma",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.38552",
+      "title": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search",
+      "abstract": "Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical. In enterprise settings, a natural application is supporting decision-making over meeting archives. Such archives face two distinct retrieval needs: gathering broad evidence across meetings, and finding historical precedents from a current situation and task alone. Unstructured summaries blend context, actions, and outcomes into one vector, whereas open entity-relation graphs add extraction and LLM cost without fixed type boundaries. We study a Schema-Fixed, Content-Open neuro-symbolic episodic memory that structures episodes into utterance-grounded Situation ($S$), Task ($T$), Action ($A$), and Result ($R$) types, forming the STAR schema, and extracts STAR-typed concept tags separately from $S$ and $T$ at write time. Across two within-series dense-retrieval benchmarks on 55 International Computer Science Institute (ICSI) meetings totaling 1,145 episodes, structuring reveals a task- and budget-dependent trade-off. For broad evidence gathering, unstructured summaries achieved the highest criterion recall under dense retrieval at the largest retrieval budget we tested, whereas BM25 and hybrid search showed no such advantage. In an exploratory precedent-retrieval study, combining episode text with concept tags from STAR's $S$ and $T$ fields achieved the highest Recall@1 in our main comparison. STAR $S,T$ tags also substantially beat untyped summary tags, and swapping $S,T$ alignments reduced Recall@1. These results suggest typed schemas best serve queries targeting specific episode parts, while unstructured text remains a strong default for broad dense evidence gathering. Finally, we share an enterprise use case and preliminary expert evaluation on real organizational decision-support data.",
+      "authors": [
+        "Takumi Yamaguchi",
+        "Kazuki Takasan",
+        "Daisuke Hashimoto"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Takumi Yamaguchi",
+          "authorEntityId": "author:df61caf67b9598bb",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Takumi Yamaguchi",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Kazuki Takasan",
+          "authorEntityId": "author:33670cca5a6550dd",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Kazuki Takasan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Daisuke Hashimoto",
+          "authorEntityId": "author:945835d7a0a66727",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Daisuke Hashimoto",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38552",
+      "pdfUrl": "https://arxiv.org/pdf/2612.38552",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.38552",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:ef5f967a6d1beaa2",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Takumi Yamaguchi",
+        "Kazuki Takasan",
+        "Daisuke Hashimoto"
+      ],
+      "authorEntityIds": [
+        "author:df61caf67b9598bb",
+        "author:33670cca5a6550dd",
+        "author:945835d7a0a66727"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Takumi Yamaguchi",
+          "affiliations": []
+        },
+        {
+          "name": "Kazuki Takasan",
+          "affiliations": []
+        },
+        {
+          "name": "Daisuke Hashimoto",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.38138",
+      "title": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+      "abstract": "Learning an action from few demonstrations requires distinguishing what the observations establish from what is assumed by the learner's representation. We present a controlled symbolic framework that retains all evidence-consistent action programs, certifies target predictions when their outputs agree, and requests additional demonstrations or abstains otherwise. We compare four acquisition policies under a shared 324-program role-based grammar and derive an exact worst-case acquisition policy and an identifiability criterion for finite deterministic query pools. Across 400 synthetic tasks, with a budget of three demonstrations, target-directed EC$^2$ certifies all 16 requested predictions in 80.5\\% of ordinary tasks and 55.5\\% of initially aliased tasks, compared with 48.0\\% and 32.5\\% for global entropy. Earlier target certification reduces label use but leaves other contexts less accurately predicted. A controlled omitted-condition experiment further shows that complete agreement within a misspecified grammar can coexist with 59.55\\% incorrect predictions. These results distinguish evidence sufficiency, action-model identification, and representation adequacy. The framework provides a reproducible preliminary reference for developing evidence-aware neuro-symbolic learners; its guarantees assume exact symbolic inputs, correct labels, and inclusion of the true rule in the hypothesis class.",
+      "authors": [
+        "Yashas Hariprasad"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Yashas Hariprasad",
+          "authorEntityId": "author:a08b011363bc5ef7",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Yashas Hariprasad",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38138",
+      "pdfUrl": "https://arxiv.org/pdf/2612.38138",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.38138",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:1bb71db62c16bd73",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Yashas Hariprasad"
+      ],
+      "authorEntityIds": [
+        "author:a08b011363bc5ef7"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Yashas Hariprasad",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.37933",
+      "title": "Adaptive Semantic Event Chains for Manipulation Understanding: Task-Guided Relational and Temporal Refinement",
+      "abstract": "Event-based relational representations of manipulation trade descriptive detail against the cost of evidence acquisition. Fixed event partitions can conceal task-relevant motion changes, whereas exhaustive enrichment evaluates relations regardless of their utility. We introduce Adaptive-eSEC, a neuro-symbolic framework coupling selective evidence acquisition with event refinement. From an enriched semantic event chain (eSEC)-inspired core, a learned estimator predicts the signed task-loss reduction from querying a supplementary relation on an entity pair and event, separating relational gain from the incremental gain of attempting a temporal split. A symbolic operator admits boundaries supported by acquired evidence, retains a fixed vocabulary, and distinguishes unqueried from unknown evidence. Across five training seeds on the H2O and EPIC-KITCHENS-100 validation splits, mean action Macro-F1 increases by 4.95 and 3.12 percentage points (pp) over Core, respectively. Scores are 0.26 and 0.14 pp below exhaustive relational--temporal enrichment while attempting 23.4\\% and 24.8\\% of its supplementary entries. On EPIC-KITCHENS-100, action anticipation improves mean class-averaged Recall@5 by 2.62 pp over Core. Conservative, model-conditional seed-level 95\\% interval envelopes remain positive for both recognition contrasts against Core; smaller policy contrasts and noninferiority to exhaustive enrichment remain unresolved. Common-state interventions and same-ledger replay examine contextual utility and boundary placement. The findings support selective relational abstraction on the evaluated splits, with increased inference latency; participant-level generalization remains unestablished.",
+      "authors": [
+        "Fatemeh Ziaeetabar"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Fatemeh Ziaeetabar",
+          "authorEntityId": "author:e87e0bdbb8c63583",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Fatemeh Ziaeetabar",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37933",
+      "pdfUrl": "https://arxiv.org/pdf/2612.37933",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.37933",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:3cf1d41079b8f0f1",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Fatemeh Ziaeetabar"
+      ],
+      "authorEntityIds": [
+        "author:e87e0bdbb8c63583"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Fatemeh Ziaeetabar",
           "affiliations": []
         }
       ]
