@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-24T19:21:27.049Z",
-  "cursorAt": "2026-12-24T19:21:27.049Z",
+  "generatedAt": "2026-12-25T19:09:19.904Z",
+  "cursorAt": "2026-12-25T19:09:19.904Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-20T17:35:39.150Z",
   "keywords": [
@@ -15,11 +15,125 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-23T19:25:48.517Z",
-  "windowStart": "2026-12-16T19:25:48.517Z",
+  "previousSnapshotAt": "2026-12-24T19:21:27.049Z",
+  "windowStart": "2026-12-17T19:21:27.049Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.40337",
+    "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles",
+    "abstract": "Specification-Driven Development (SDD) has emerged as a promising paradigm in software development. This trend is fueled by recent advances in large language models (LLMs) to generate code from user intents expressed in natural language. However, the reliance on natural language specifications introduces ambiguity and challenges in ensuring correctness. To address these problems, we present Expecto, a system that automatically extracts trustworthy formal specifications from natural language intents. Expecto employs a neuro-symbolic approach, combining the strengths of LLMs and program synthesis techniques. Our key idea is to adopt a top-down, modular specification synthesis algorithm that breaks down the complex task of specification extraction into manageable units. The specifications are written in a domain-specific language (DSL) designed to succinctly express formal specifications of functional requirements. This modular synthesis with a concise DSL reduces the reasoning complexity for LLMs and enhances the accuracy of the extracted specifications. Our results demonstrate that Expecto significantly improves the accuracy and reliability of extracted specifications compared to a monolithic, purely LLM-based approach. Furthermore, when applied to real-world buggy programs in Defects4J, Expecto successfully generates formal specifications that detect more bugs than the baselines.",
+    "authors": [
+      "Dongjae Lee",
+      "Kihong Heo"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Dongjae Lee",
+        "affiliations": []
+      },
+      {
+        "name": "Kihong Heo",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "categories": [
+      "cs.SE",
+      "cs.PL"
+    ],
+    "primaryCategory": "cs.SE",
+    "url": "https://arxiv.org/abs/2612.40337",
+    "pdfUrl": "https://arxiv.org/pdf/2612.40337",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.40263",
+    "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+    "abstract": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
+    "authors": [
+      "Lei Zhang"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Lei Zhang",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "categories": [
+      "cs.CR",
+      "cs.SE"
+    ],
+    "primaryCategory": "cs.CR",
+    "url": "https://arxiv.org/abs/2612.40263",
+    "pdfUrl": "https://arxiv.org/pdf/2612.40263",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.39932",
+    "title": "Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification",
+    "abstract": "Systems-on-chip (SoCs) combine many functions on one chip and offer high performance at low power and area. Design and verification effort is directed mainly at these goals, and security is often treated as an afterthought. Verifying security is complex and time-consuming, requires expertise and lengthens the design cycle and time-to-market. Security gaps left in a design can be exploited to expose or modify the assets it stores or to violate access control, compromising the confidentiality, integrity and availability of the system. Security should therefore be verified as early as possible, before fabrication, when correcting a flaw is least costly. Traditional methods, such as information flow tracking, simulation, formal verification and fuzzing, require substantial manual expertise for each design, and large language models (LLMs) have shown promise in reducing this effort. LLMs, however, hallucinate, lack verifiable domain knowledge, produce results that vary across runs, work within finite context windows and cannot guarantee a correct or explainable verdict. Neurosymbolic (NeSy) AI, which combines neural models with symbolic reasoning, has shown promise in making the decisions of AI systems explainable. We examine how NeSy can support reliable LLM-based hardware security verification. We identify the requirements of reliable LLM-based security verification and the problems that stand in their way, show how NeSy approaches address them, and outline a blueprint for a NeSy verification framework in which the LLM proposes and symbolic components decide. Case studies from a prototype for finite state machine security goals, compared with an LLM-only baseline, show that NeSy makes the steps from design files to security policies more consistent, less costly and traceable. We discuss the challenges of adopting the symbolic layer, their mitigation, and directions for future research.",
+    "authors": [
+      "Md Shah Imran Shovon",
+      "Shuvagata Saha",
+      "Farimah Farahmandi",
+      "Mark Tehranipoor"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Md Shah Imran Shovon",
+        "affiliations": []
+      },
+      {
+        "name": "Shuvagata Saha",
+        "affiliations": []
+      },
+      {
+        "name": "Farimah Farahmandi",
+        "affiliations": []
+      },
+      {
+        "name": "Mark Tehranipoor",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "categories": [
+      "cs.CR"
+    ],
+    "primaryCategory": "cs.CR",
+    "url": "https://arxiv.org/abs/2612.39932",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39932",
+    "matches": {
+      "title": [
+        "neurosymbolic"
+      ],
+      "abstract": [
+        "neurosymbolic",
+        "NeSy"
+      ]
+    }
+  },
   {
     "id": "2612.38842",
     "title": "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs",
