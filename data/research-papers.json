@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T17:54:11.109Z",
+  "generatedAt": "2026-12-27T18:19:43.142Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 2014,
+  "paperCount": 2015,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1709
+      "count": 1710
     },
     {
       "id": "nesy-proceedings",
@@ -33928,6 +33928,15 @@
         ]
       },
       {
+        "id": "author:cf310f28c3096bfb",
+        "name": "Ivo D. Dinov",
+        "aliases": [
+          "Ivo D. Dinov"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:e25a77ccfd8cb8d4",
         "name": "Ivor W Tsang",
         "aliases": [
@@ -38517,15 +38526,6 @@
         "institutionIds": [
           "institution:e540a2485c3e954f"
         ]
-      },
-      {
-        "id": "author:6d8da027fdf68442",
-        "name": "Junsheng Fu",
-        "aliases": [
-          "Junsheng Fu"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
       },
       {
         "id": "author:05b869a0af2054ff",
@@ -47286,6 +47286,15 @@
         "institutionIds": [
           "institution:5d8a75c45c7dbfa4"
         ]
+      },
+      {
+        "id": "author:4ec71a4187c8b6fe",
+        "name": "Mohsen Arjmandi",
+        "aliases": [
+          "Mohsen Arjmandi"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:135a73d1315a66cd",
@@ -57566,15 +57575,6 @@
         ]
       },
       {
-        "id": "author:03cbdd42ed41c3d3",
-        "name": "Shuangshuang Gao",
-        "aliases": [
-          "Shuangshuang Gao"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:feaa405d4df24f6a",
         "name": "Shuangxiang Kan",
         "aliases": [
@@ -57979,6 +57979,15 @@
         "institutionIds": [
           "institution:65b2fc9ee88ea012"
         ]
+      },
+      {
+        "id": "author:962826fe13283104",
+        "name": "Simeone Marino",
+        "aliases": [
+          "Simeone Marino"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:c4c7a0b27f98eb33",
@@ -114371,7 +114380,7 @@
     {
       "id": "2605.16153",
       "title": "An Algebraic Exposition of the Theory of Dyadic Morality",
-      "abstract": "This paper provides an algebraic exposition of the theory of dyadic morality (TDM), a psychological model of moral judgment grounded in a simple two-node template: an intentional agent causing harm to a vulnerable patient. We formalize TDM using structural causal modeling (SCM) notation and identify three psychological operators (typecasting operator, completion operator, and valence-dependent inference mechanism) that extend standard SCM to capture how people compute moral judgments under constraints. We address scalability challenges arising from TDM's dyadic limitation, showing how moral cognition compresses multi-node scenarios through node collapse and sequential processing. Drawing on this algebraic framework, we demonstrate concrete applications to AI policy design: detecting conflicting obligations, structuring helpfulness policies to preserve user agency, and designing post-failure communication as causal interventions. Finally, we recommend scoped, contextual measurement of mind perception over universal averaging to operationalize the theory empirically. This algebraic formalization enables neurosymbolic AI systems to compute morality in a way that is both mathematically rigorous and faithful to human moral cognition.",
+      "abstract": "This paper provides an algebraic exposition of the theory of dyadic morality (TDM), a psychological model of moral judgment grounded in a two-node template: an intentional agent causing harm to a vulnerable patient. We formalize TDM using structural causal modeling (SCM) notation and identify three psychological operators (typecasting operator, completion operator, and valence-dependent inference mechanism) that extend standard SCM to capture how people compute moral judgments under constraints. We address scalability challenges arising from TDM's dyadic limitation, showing how moral cognition compresses multi-node scenarios through node collapse and sequential processing. Drawing on this algebraic framework, we demonstrate a concrete application to AI safety and policy that enables neurosymbolic AI systems to compute morality in a way that is both mathematically rigorous and faithful to human moral cognition. Finally, we recommend scoped, contextual measurement of mind perception over universal averaging to operationalize the theory in a pluralistic manner.",
       "authors": [
         "Kush R Varshney"
       ],
@@ -114755,7 +114764,7 @@
     {
       "id": "2605.15131",
       "title": "Natural Synthesis: Outperforming Reactive Synthesis Tools with Large Reasoning Models",
-      "abstract": "Reactive synthesis, the problem of automatically constructing a hardware circuit from a logical specification, is a long-standing challenge in formal verification. It is elusive for two reasons: It is algorithmically hard, and writing formal specifications by hand is notoriously difficult. In this paper, we tackle both sides of the problem. For the algorithmic side, we present a neuro-symbolic approach to reactive synthesis that couples large reasoning models with model checkers to iteratively repair a synthesized Verilog implementation via sound symbolic feedback. Our approach solves more benchmarks than the best dedicated tools in the annual synthesis competition and extends to constructing parameterized systems, a problem known to be undecidable. On the specification side, we introduce an autoformalization step that shifts the specification task from temporal logic to natural language by introducing a hand-authored dataset of natural-language specifications for evaluation. We demonstrate performance comparable to that of starting from formal specifications, establishing natural synthesis as a viable end-to-end workflow.",
+      "abstract": "Reactive synthesis, the problem of automatically constructing a hardware circuit from a logical specification, is a long-standing challenge in formal verification. It is elusive for two reasons: It is algorithmically hard, and writing formal specifications by hand is notoriously difficult. In this paper, we tackle both sides of the problem. For the algorithmic side, we present a neuro-symbolic approach to reactive synthesis that couples large reasoning models with model checkers to iteratively repair a synthesized Verilog implementation via sound symbolic feedback. Our approach solves more benchmarks than the best dedicated tools in the annual synthesis competition and extends to constructing parameterized systems, a problem known to be undecidable. On the specification side, we introduce an autoformalization step that shifts the specification task from temporal logic to natural language and introduce a hand-authored dataset of natural-language specifications for evaluation. We demonstrate that this step enables formal verification while retaining performance, establishing natural synthesis as a viable end-to-end workflow.",
       "authors": [
         "Frederik Schmitt",
         "Matthias Cosler",
@@ -368179,7 +368188,7 @@
     {
       "id": "2505.02763",
       "title": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
-      "abstract": "One of the central promises of legal AI is to automate drudgery -- the formal, repetitive tasks of lawyers' work that consume time without calling for much discretion. Yet it remains an open question how well AI models actually perform on such tasks. This article presents the first empirical examination of AI performance on perhaps the most ubiquitous and lamented form of legal drudgery: citation formatting under the Bluebook. We make four contributions. First, we develop a new benchmark of 2,058 Bluebook queries and show that, on average, frontier language models produce a fully compliant legal citation only 42.6% of the time in a zero-shot setting. Second, we conduct an experiment with five top law reviews and show that even a \"reasoning\" model falls far below the average score of the human candidates in these journals' annual editor-selection competitions. Third, we show that simply providing the models with the rules offers only modest improvements, calling into question the ability of retrieval-augmented generation (RAG) to ensure rule-following alone. Finally, we develop an approach that does meaningfully improve compliance: a neuro-symbolic system that first uses a model to parse natural language into structured citation elements, and then delegates the formatting to a deterministic rule-execution engine. This approach achieves an average accuracy increase of 32.4 percentage points and total accuracy of up to 85.5% on our benchmark. These results point toward a reorientation for legal AI. The original promise of automating drudgery still remains out of reach for even frontier language models on their own -- but pairing them with symbolic rule engines may offer a tractable path forward.",
+      "abstract": "One of the central promises of legal AI is to automate drudgery -- the formal, repetitive tasks that consume lawyers' time but require little discretion. Yet it remains an open question how well AI models actually perform on such tasks. This article presents the first empirical examination of AI performance on perhaps the most ubiquitous and lamented form of legal drudgery: citation formatting under the Bluebook. We make four contributions. First, we assemble the first Bluebook benchmark (n = 1,997) and show that, as of late 2026, frontier language models from OpenAI, Anthropic, and Google are reasonably adept at legal citation, averaging 82.6% on our tasks. Second, we characterize how quickly this ability has emerged: in an experiment with five top law reviews, OpenAI's flagship model in 2025 far underperformed humans, but we estimate that many models' Bluebooking abilities have since roughly doubled. Third, we show that providing the Bluebook rules improves performance, but retrieval-augmented generation (RAG) alone does not ensure full compliance. Fourth, we demonstrate a significantly cheaper approach that does better: a neuro-symbolic system that first uses a model to parse a citation query into structured elements, and then delegates the formatting to a deterministic rule-execution engine. This technique achieves a total accuracy of up to 97.2% on our benchmark and, with a cheaper model, matches the performance of a frontier model furnished with the rules at less than 1% of the inference cost. These results suggest a broader reorientation for legal AI: for tasks demanding absolute fidelity to rules, pairing language models with symbolic rule engines may offer the most reliable path forward.",
       "authors": [
         "Matthew Dahl",
         "Eric Martínez"
@@ -393360,85 +393369,6 @@
       ]
     },
     {
-      "id": "2611.38722",
-      "title": "TraceLift: Execution-Distilled Binary Deobfuscation via Temporal Waypoint Repair and Two-Link Verification",
-      "abstract": "Composite binary obfuscation combines Control-Flow Flattening (FLA), Bogus Control Flow (BCF), Mixed Boolean-Arithmetic (MBA), and runtime Self-Modifying Code (SMC), severely degrading heuristic and LLM decompilers. Lifting execution traces into source loops fails across two interface bottlenecks: self-erasing packers ($a@v_1 \\to a@v_2 \\to \\mathtt{0x00}$) and algebraic taint laundering pollute backward slices, while multi-round bitwise avalanche scrambles end-to-end I/O residuals ($\\approx w/2$ Hamming distance) and hides single-step loop faults. We present TraceLift, a training-free neuro-symbolic deobfuscation framework. For extraction, TraceLift captures per-fetch epoch snapshots before code erasure and prunes control-scaffolding and taint-laundering subgraphs prior to SiMBA algebraic canonicalization. For repair, TraceLift introduces Temporal Waypoint Alignment to compare binary loop back-edge snapshots against candidate states and isolate the earliest divergent round $r^*$ before avalanche diffusion, certified by a two-link verification chain (trace-projected Z3 equivalence plus a relative AST branch guard and 100 unseen fuzzing inputs). Across 48 compiled GCC (-O0 to -O3) binaries, TraceLift prunes 59.8% of dynamic instructions and cuts CFG cyclomatic complexity by 60.0%-87.5% (mean 76.8%). On local Qwen2.5-Coder-7B, TraceLift raises functional equivalence from 0.0% (0/12 under static one-shot and a SymDec-style feedback baseline) to 91.7% (11/12) within 3 turns.",
-      "authors": [
-        "Junsheng Fu",
-        "Shuangshuang Gao"
-      ],
-      "authorAffiliations": [
-        {
-          "name": "Junsheng Fu",
-          "authorEntityId": "author:6d8da027fdf68442",
-          "affiliations": [],
-          "affiliationEntityIds": [],
-          "rawName": "Junsheng Fu",
-          "rawAffiliations": []
-        },
-        {
-          "name": "Shuangshuang Gao",
-          "authorEntityId": "author:03cbdd42ed41c3d3",
-          "affiliations": [],
-          "affiliationEntityIds": [],
-          "rawName": "Shuangshuang Gao",
-          "rawAffiliations": []
-        }
-      ],
-      "authorIds": [],
-      "affiliations": [],
-      "keywords": [
-        "neuro-symbolic"
-      ],
-      "categories": [
-        "cs.CR",
-        "cs.PL"
-      ],
-      "venue": "arXiv",
-      "conference": "",
-      "year": 2026,
-      "published": "2026-11-28",
-      "url": "https://arxiv.org/abs/2611.38722",
-      "pdfUrl": "https://arxiv.org/pdf/2611.38722",
-      "doi": "",
-      "doiUrl": "",
-      "arxivId": "2611.38722",
-      "primaryArea": "",
-      "paperType": "",
-      "tldr": "",
-      "award": "",
-      "sourceType": "arxiv",
-      "sourceIds": [
-        "arxiv-keywords"
-      ],
-      "resolutionStatus": "source-pdf",
-      "resolutionMethod": "",
-      "resolvedArxivUrl": "",
-      "metadataComplete": false,
-      "extractionStatus": "not-extracted",
-      "entityId": "paper:80927922ac33c787",
-      "rawAffiliations": [],
-      "affiliationEntityIds": [],
-      "rawAuthors": [
-        "Junsheng Fu",
-        "Shuangshuang Gao"
-      ],
-      "authorEntityIds": [
-        "author:6d8da027fdf68442",
-        "author:03cbdd42ed41c3d3"
-      ],
-      "rawAuthorAffiliations": [
-        {
-          "name": "Junsheng Fu",
-          "affiliations": []
-        },
-        {
-          "name": "Shuangshuang Gao",
-          "affiliations": []
-        }
-      ]
-    },
-    {
       "id": "2611.38400",
       "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
       "abstract": "Automated vehicles still fail in the long tail of rare and ambiguous situations, where a conservative planner either breaks a rule unsafely or freezes in place. Vision language action models (VLAs) can reason about such scenes, but they are slow, carry no safety guarantee, and lack training data for rare events. We present Patronus, a hybrid neuro-symbolic architecture with an online and an offline part. Online, IRONMAN pairs a deterministic planner and safety layer (TONY) with an asynchronous VLA, Alpamayo 1.5 (JARVIS). JARVIS chooses among trajectories that TONY has already verified, any request outside that set takes effect only if TONY's physics corroborates it, an attentiveness monitor schedules reasoning by scene risk, and an escalation controller resolves deadlocks onboard with short escape sequences executed at creep speed. Offline, Dr.~STRANGE, under development, recreates hard encounters and their counterfactual variations and keeps a reasoning correction for preference fine-tuning only if re-simulation confirms it. IRONMAN runs in closed loop in CARLA with the 10B-parameter VLA live on a single consumer GPU. An audit of 36 episodes (39,207 control ticks) shows where intent and behavior diverge: the veto never triggered, the vehicle executed the default lane-keeping option on 91\\% of ticks, and 23\\% of ticks were spent waiting for an escape plan. We describe the fixes these findings motivate and an evaluation protocol on Bench2Drive.",
@@ -401008,6 +400938,151 @@
         },
         {
           "name": "Mark Tehranipoor",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.35554",
+      "title": "Bridging Common Data Models and AI: A Hybrid Neuro-Symbolic Architecture for Biomedical Interoperability",
+      "abstract": "Biomedical interoperability is commonly pursued by transforming heterogeneous data into common data elements, controlled terminologies, ontologies, or common data models. These schema-first approaches remain indispensable for reproducible analysis, regulatory reporting, and explicit provenance, but they require costly early commitment to shared definitions and often lag behind rapidly changing, multimodal data. Modern representation models, large language models, retrieval-augmented generation, vector indexes, and knowledge graphs support a complementary form of semantic interoperability where candidate correspondences and relevant records are identified at query time rather than exhaustively encoded before use. This article develops a rigorous hybrid framework for that transition. The framework distinguishes discoverability, semantic comparability, statistical comparability, and decision-grade reproducibility; formalizes data-element descriptions, probabilistic mapping relations, transformation rules, calibrated abstention, and hybrid retrieval; and separates federated search, federated statistical analysis, and federated model training. A reference architecture combines immutable source data, a minimal typed anchor, a semantic representation layer, an auditable mapping registry, policy-aware query planning, site-local execution, and protected aggregation. The framework does not treat vector proximity or language-model output as proof of semantic equivalence. Instead, AI components generate and rank hypotheses that must satisfy datatype, unit, value-domain, temporal, population, and provenance constraints and must be validated at the level required by the intended use. This architecture provides a viable alternative to universal up-front harmonization for discovery and data onboarding while preserving structured models wherever exact semantics, estimands, and auditability are required.",
+      "authors": [
+        "Ivo D. Dinov",
+        "Simeone Marino"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Ivo D. Dinov",
+          "authorEntityId": "author:cf310f28c3096bfb",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ivo D. Dinov",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Simeone Marino",
+          "authorEntityId": "author:962826fe13283104",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Simeone Marino",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.DB",
+        "cs.LG"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-07-13",
+      "url": "https://arxiv.org/abs/2612.35554",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35554",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.35554",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:58d35d3221485e26",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Ivo D. Dinov",
+        "Simeone Marino"
+      ],
+      "authorEntityIds": [
+        "author:cf310f28c3096bfb",
+        "author:962826fe13283104"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Ivo D. Dinov",
+          "affiliations": []
+        },
+        {
+          "name": "Simeone Marino",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2607.11951",
+      "title": "GRID: Grammar-Railed Decoding for Verifiable, Auditable Constrained Generation",
+      "abstract": "Deploying LLM code generation where correctness is contractual -- enterprise SQL under role- and schema-level policy -- requires outputs valid and policy-compliant by construction, explicit assumptions, and an auditable record. We present GRID (Grammar-Railed Decoding), a neuro-symbolic constrained-decoding engine that keys exact next-token masks on parser configurations (lexer scan state x LALR(1) stack) rather than token sequences, using the incrementally advanced parser as a viable-prefix oracle. A byte-level trie walk bridges LLM tokens to grammar terminals, and a context-independent/context-dependent split guarantees cache-key soundness by construction. Role-based access control is compiled into the language: role projections subset grammar productions and schema lexicons restrict identifiers, making forbidden verbs and tables unreachable at mask level. We state soundness, completeness, termination, and flat per-token cost with explicit preconditions, separating what is proved, checked, and measured. On Spider dev (n=1,034, paired 95% intervals), the mask raises execution accuracy by 13.7 points at 0.5B ([10.7, 16.6]) and 11.6 on held-out test databases. At 7B, its effect is within noise on dev and slightly negative on test, and the 2.5-point gain of GRID with one repair round matches unconstrained output: for capable models, the mask buys policy, not accuracy. With one forbidden table per database, prompt instructions leak it in 86% of 7B answers that need it (22% when hidden); the mask leaks in 0 of 2,068 outputs at no accuracy cost elsewhere. Column-level policy is outside exact mask reach (not context-free under unbounded aliases), so GRID checks it post-parse and retries. Rust kernels achieve 3.6-6.7 us median per-token masking, with a bit-identical hash-chained audit trail. GRID verifies syntactic and policy correctness, not functional correctness.",
+      "authors": [
+        "Mohsen Arjmandi"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Mohsen Arjmandi",
+          "authorEntityId": "author:4ec71a4187c8b6fe",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Mohsen Arjmandi",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.FL",
+        "cs.PL"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-07-11",
+      "url": "https://arxiv.org/abs/2607.11951",
+      "pdfUrl": "https://arxiv.org/pdf/2607.11951",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2607.11951",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:0ec2a73f866f440c",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Mohsen Arjmandi"
+      ],
+      "authorEntityIds": [
+        "author:4ec71a4187c8b6fe"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Mohsen Arjmandi",
           "affiliations": []
         }
       ]
