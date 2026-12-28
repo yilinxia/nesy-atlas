@@ -3607,5 +3607,23 @@
     "sourceUrl": "https://www.synalinks.com/en/blog",
     "discovered": "2026-12-23",
     "status": "needs-review"
+  },
+  {
+    "company": "Rippletide",
+    "title": "Technical 2026-04-04 Context Engineering in 2026: From Karpathy&#x27;s Tweet to Production Infrastructure Everyone talks about context engineering. Nobody says how to build it. The context graph is the missing implementation. Not an opinion. An architecture. Patrick Joubert ↗",
+    "date": "2026-04-04",
+    "url": "https://www.rippletide.com/resources/blog/context-engineering-2026-from-tweet-to-infrastructure",
+    "sourceUrl": "https://www.rippletide.com/resources/blog/",
+    "discovered": "2026-12-28",
+    "status": "needs-review"
+  },
+  {
+    "company": "Uniphore",
+    "title": "Achieving AI ROI in 2027",
+    "date": "2026-12-28",
+    "url": "https://www.uniphore.com/blog/ai-roi/",
+    "sourceUrl": "https://www.uniphore.com/blog/",
+    "discovered": "2026-12-28",
+    "status": "needs-review"
   }
 ]
