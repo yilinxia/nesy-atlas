@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-28T23:09:14.664Z",
-  "cursorAt": "2026-12-28T23:09:14.664Z",
+  "generatedAt": "2026-12-29T20:35:09.734Z",
+  "cursorAt": "2026-12-29T20:35:09.734Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-27T18:19:42.562Z",
   "keywords": [
@@ -15,11 +15,171 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-27T18:19:42.562Z",
-  "windowStart": "2026-12-20T18:19:42.562Z",
+  "previousSnapshotAt": "2026-12-28T23:09:14.664Z",
+  "windowStart": "2026-12-21T23:09:14.664Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.45335",
+    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+    "abstract": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional visual question answering that adaptively collects uncertain visual evidence. PROVE preserves perception uncertainty with calibrated probabilistic logic facts that define a Bayesian network, then answers the query by exact inference with ProbLog. Under matched components on five benchmarks, PROVE outperforms the best of six training-free compositional methods by up to 21.2 points and improves over the non-thinking VLMs it is built on by up to 34.6 points. A deterministic ablation that rounds each perception to true or false shows that preserving uncertainty adds up to 6.8 points, with the gain rising to 8.3 points on questions with the most borderline perceptions. PROVE also inherits gains in LLM reasoning, as thinking mode alone adds up to 26.0 points.",
+    "authors": [
+      "Maxwell Nickell",
+      "Zhi Tu",
+      "Jimson Huang",
+      "Tianyi Zhang"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Maxwell Nickell",
+        "affiliations": []
+      },
+      {
+        "name": "Zhi Tu",
+        "affiliations": []
+      },
+      {
+        "name": "Jimson Huang",
+        "affiliations": []
+      },
+      {
+        "name": "Tianyi Zhang",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primaryCategory": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.45335",
+    "pdfUrl": "https://arxiv.org/pdf/2612.45335",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.43827",
+    "title": "OWL Consistency Checking with Logical Neural Networks",
+    "abstract": "The Web Ontology Language (OWL) is a Semantic Web language that serves as a framework for Semantic Reasoning. One of the challenges when working with OWL is ontology consistency verification. In this paper, we review ontology consistency verification in conjunction with Logical Neural Networks (LNNs) and other selected neuro-symbolic approaches to analyse whether they are suited to consistency verification. Neuro-symbolic approaches combine the strengths of traditional neural networks with logical reasoning capabilities. They utilise a framework that allows for both learning from data and symbolic logic. We experiment with the NCBO BioPortal dataset and pipeline introduced in GLaMoR. In addition, we modify a synthetic dataset, namely LUBM, following the GLaMoR pipeline. The results show that LNNs are much more efficient than established baselines (SVM, Logistic Regression, Language Models) for ontology consistency verification. On the LUBM100 dataset, neuro-symbolic models perform much better and even match or outperform GLaMoR or ModernBERT. The LNNs generally do not outperform the standard baseline metrics in terms of accuracy and precision on the NCBO BioPortal. However, the strong speed-up to training and inference time makes LNNs viable for reasoning on systems where time and computational resources are rather restricted.",
+    "authors": [
+      "Luis Vincent Niederberger",
+      "Ansgar Scherp"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Luis Vincent Niederberger",
+        "affiliations": []
+      },
+      {
+        "name": "Ansgar Scherp",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primaryCategory": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.43827",
+    "pdfUrl": "https://arxiv.org/pdf/2612.43827",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.42001",
+    "title": "V2X-NeSy: Learning What Not to Transmit in Cooperative 3D Perception",
+    "abstract": "Cooperative 3D perception lets vehicles and roadside units see through occlusions, yet sharing dense, sparse, or codebook feature maps wastes bandwidth on receiver-visible regions, blurs moving objects under delay and pose drift, and breaks under wireless packet loss. We propose V2X-NeSy, a differentiable neuro-symbolic framework that transmits only an ego-conditioned irredundant core of physical object propositions with optional compact residual tokens. Using a lightweight periodic ego beacon, collaborators locally align delayed and pose-drifted detections, prune ego-derivable and duplicate objects via annealed soft deductive closure, and splat surviving core objects onto the ego bird's-eye-view grid without spatial bitmaps. Across V2XSet and real-world heterogeneous DAIR-V2X-C against nine end-to-end baseline families, V2X-NeSy raises three-seed noisy AP@0.7 by 2.58 points over peak CoAlign-8x (68.51\\% vs.\\ 65.93\\%) at 323-fold lower bandwidth, leads by 17.65 points under 5\\% packet erasure, and matches uncompressed 14.1 MiB dense fusion on ideal channels.",
+    "authors": [
+      "Hu Xu",
+      "Jianfeng Xu"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Hu Xu",
+        "affiliations": []
+      },
+      {
+        "name": "Jianfeng Xu",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-25",
+    "updated": "2026-12-25",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.SC"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.42001",
+    "pdfUrl": "https://arxiv.org/pdf/2612.42001",
+    "matches": {
+      "title": [
+        "NeSy"
+      ],
+      "abstract": [
+        "NeSy",
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.41839",
+    "title": "TRIAD: A Tri-Layer Embodied Knowledge Graph for Precondition-Grounded Long-Horizon Planning",
+    "abstract": "Large language model planners often generate physically infeasible long-horizon plans in indoor environments due to weak spatiotemporal state tracking and unverified action preconditions. We present Tri-Layer Representation for Integrated Action and Decision, a neuro-symbolic framework anchored on a persistent tri-layer embodied knowledge graph that decouples dynamic object topology, open-vocabulary affordances, and deterministic precondition-effect schemas. The proposed framework integrates dual-pathway topological search for disambiguated grounding, recursive precondition backtracking for occluded objects and implicit tool dependencies, and execute-monitor-update closed-loop repair for runtime recovery. Evaluated across 556 episodes of the Tri-Layer Semantic Benchmark in a physics-based indoor simulation environment with three large language model backbones, the framework achieves 77.3% oracle and 60.0% non-oracle navigation success with a success weighted by path length of 0.595. For manipulation, it attains 99.0% success on implicit tasks with 0.00% precondition violations, 89.2% goal recall on long-horizon tasks with 1.39% violations, and 98.0% success under 30% rule deletion versus 50.5% for an open-loop large language model paired with Planning Domain Definition Language. A proof-of-concept wheeled-arm robot deployment further confirms platform-agnostic real-world transferability.",
+    "authors": [
+      "Gang Li",
+      "Changhao Gong",
+      "Shuo Jiang"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Gang Li",
+        "affiliations": []
+      },
+      {
+        "name": "Changhao Gong",
+        "affiliations": []
+      },
+      {
+        "name": "Shuo Jiang",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-25",
+    "updated": "2026-12-25",
+    "categories": [
+      "cs.RO"
+    ],
+    "primaryCategory": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.41839",
+    "pdfUrl": "https://arxiv.org/pdf/2612.41839",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.40337",
     "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles",
