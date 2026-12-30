@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-29T20:35:09.734Z",
-  "cursorAt": "2026-12-29T20:35:09.734Z",
+  "generatedAt": "2026-12-30T23:30:37.579Z",
+  "cursorAt": "2026-12-30T23:30:37.579Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-27T18:19:42.562Z",
   "keywords": [
@@ -15,11 +15,130 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-28T23:09:14.664Z",
-  "windowStart": "2026-12-21T23:09:14.664Z",
+  "previousSnapshotAt": "2026-12-29T20:35:09.734Z",
+  "windowStart": "2026-12-22T20:35:09.734Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.47064",
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "abstract": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.",
+    "authors": [
+      "Kai Ruan",
+      "Hao Sun"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Kai Ruan",
+        "affiliations": []
+      },
+      {
+        "name": "Hao Sun",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.47064",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47064",
+    "matches": {
+      "title": [],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.46532",
+    "title": "Merging Optical Networking Specialist and Data-Driven Knowledge via Neuro-Symbolic AI",
+    "abstract": "Data-driven models can learn shortcuts that mislead decisions. We propose neuro-symbolic models merging monitoring data with specialist knowledge. In QoT estimation, ours matches test accuracy, cuts resource-assignment query errors 2.7x-6.9x, and improves modulation format decisions.",
+    "authors": [
+      "Carlos Natalino",
+      "Omran Ayoub"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Carlos Natalino",
+        "affiliations": []
+      },
+      {
+        "name": "Omran Ayoub",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.AI",
+      "cs.NI",
+      "cs.SC"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.46532",
+    "pdfUrl": "https://arxiv.org/pdf/2612.46532",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
+  {
+    "id": "2612.45919",
+    "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+    "abstract": "The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria. Because revised stages cannot be derived from earlier stages by a fixed mapping, existing cohorts must be restaged case by case, and automated restaging is clinically useful only if accurate, adaptable to guideline revisions, and verifiable by clinicians. We present EndoRetoMaton(ERM), to our knowledge the first neuro-symbolic approach to endometrial cancer staging, within a pipeline that assigns FIGO 2023 stages to unstructured pathology reports. A vLM transcribes scanned reports and a locally deployed LLM extracts the staging-relevant findings and classifies the extent of disease, which determines the guideline prompt and the knowledge base(KB). ERM assigns stage by coupling the LLM with a retrieval automaton constructed over a KB of FIGO 2023 staging cases and interpolates the retrieved next-token distribution with that of the LLM at every decoding step. Staging knowledge is held outside the model parameters, where it can be revised without retraining and each token traced to its supporting KB entries. We show analytically that interpolation is a bounded and selective correction of the LLM: with interpolation weight λ, retrieval can change a decoding decision only if the margin of the LLM is below λ/(1 - λ), and when the retrieved entries encode valid stages, it does not increase the probability of a label outside the guideline. On 95 held-out TCGA reports annotated by gynecologic oncologists, the full system attains a substage accuracy of 92.63%, versus 56.84% without guidelines and 90.53% with guidelines but no retrieval. Error analysis traces residual errors to hierarchical staging criteria, weak stage boundaries, missing findings in legacy reports, and reference-label variability.",
+    "authors": [
+      "Rushitha Santhoshi Mamidala",
+      "Adrian Kohut",
+      "John Michael Templeton",
+      "Ankur Mali"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Rushitha Santhoshi Mamidala",
+        "affiliations": []
+      },
+      {
+        "name": "Adrian Kohut",
+        "affiliations": []
+      },
+      {
+        "name": "John Michael Templeton",
+        "affiliations": []
+      },
+      {
+        "name": "Ankur Mali",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.45919",
+    "pdfUrl": "https://arxiv.org/pdf/2612.45919",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.45335",
     "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",

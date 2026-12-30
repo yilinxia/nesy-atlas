@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:35:10.340Z",
+  "generatedAt": "2026-12-30T23:30:38.316Z",
   "yearRange": {
     "from": 2023,
     "to": 2026
@@ -13,7 +13,7 @@
     "neural symbolic",
     "NeSy"
   ],
-  "paperCount": 2019,
+  "paperCount": 2022,
   "completeMetadataCount": 1374,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "revision": "",
       "license": "unspecified",
       "status": "ok",
-      "count": 1714
+      "count": 1717
     },
     {
       "id": "nesy-proceedings",
@@ -2198,6 +2198,19 @@
         ]
       },
       {
+        "id": "author:074986bfef222d41",
+        "name": "Ankur Mali",
+        "aliases": [
+          "Ankur Mali"
+        ],
+        "paperCount": 4,
+        "institutionIds": [
+          "institution:1c7bbbe3e6a512da",
+          "institution:836913c7a6da5c1a",
+          "institution:fa9383a4bc9106e8"
+        ]
+      },
+      {
         "id": "author:1f533aeec4d6c370",
         "name": "Anthony Hunter",
         "aliases": [
@@ -3457,19 +3470,6 @@
         "institutionIds": [
           "institution:b9ea4b426550e6d6",
           "institution:e897b676e22fa06e"
-        ]
-      },
-      {
-        "id": "author:074986bfef222d41",
-        "name": "Ankur Mali",
-        "aliases": [
-          "Ankur Mali"
-        ],
-        "paperCount": 3,
-        "institutionIds": [
-          "institution:1c7bbbe3e6a512da",
-          "institution:836913c7a6da5c1a",
-          "institution:fa9383a4bc9106e8"
         ]
       },
       {
@@ -5316,6 +5316,17 @@
         "paperCount": 3,
         "institutionIds": [
           "institution:6897907a26009a77"
+        ]
+      },
+      {
+        "id": "author:e3ab7b04cd0db73b",
+        "name": "Rushitha Santhoshi Mamidala",
+        "aliases": [
+          "Rushitha Santhoshi Mamidala"
+        ],
+        "paperCount": 3,
+        "institutionIds": [
+          "institution:836913c7a6da5c1a"
         ]
       },
       {
@@ -8577,6 +8588,15 @@
         ]
       },
       {
+        "id": "author:0a9d9c0e78a49539",
+        "name": "Hao Sun",
+        "aliases": [
+          "Hao Sun"
+        ],
+        "paperCount": 2,
+        "institutionIds": []
+      },
+      {
         "id": "author:f61520554552b25e",
         "name": "Hao Wu",
         "aliases": [
@@ -11398,17 +11418,6 @@
         "paperCount": 2,
         "institutionIds": [
           "institution:adc4b93dfe897098"
-        ]
-      },
-      {
-        "id": "author:e3ab7b04cd0db73b",
-        "name": "Rushitha Santhoshi Mamidala",
-        "aliases": [
-          "Rushitha Santhoshi Mamidala"
-        ],
-        "paperCount": 2,
-        "institutionIds": [
-          "institution:836913c7a6da5c1a"
         ]
       },
       {
@@ -15274,6 +15283,15 @@
         "name": "Adrian Kaiser",
         "aliases": [
           "Adrian Kaiser"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:0dcdf282e4b9f175",
+        "name": "Adrian Kohut",
+        "aliases": [
+          "Adrian Kohut"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -21548,6 +21566,15 @@
         "name": "Carlos Garcia-Hernandez",
         "aliases": [
           "Carlos Garcia-Hernandez"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
+        "id": "author:b61f575b866166ed",
+        "name": "Carlos Natalino",
+        "aliases": [
+          "Carlos Natalino"
         ],
         "paperCount": 1,
         "institutionIds": []
@@ -31325,15 +31352,6 @@
         "institutionIds": []
       },
       {
-        "id": "author:0a9d9c0e78a49539",
-        "name": "Hao Sun",
-        "aliases": [
-          "Hao Sun"
-        ],
-        "paperCount": 1,
-        "institutionIds": []
-      },
-      {
         "id": "author:3496354aa03f4d03",
         "name": "Hao Tan",
         "aliases": [
@@ -37306,6 +37324,15 @@
         "institutionIds": []
       },
       {
+        "id": "author:2b160e9f5cc7e000",
+        "name": "John Michael Templeton",
+        "aliases": [
+          "John Michael Templeton"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
+      },
+      {
         "id": "author:d0c0981eae9611ad",
         "name": "John Rogers",
         "aliases": [
@@ -38856,6 +38883,15 @@
         "institutionIds": [
           "institution:6e3493399ce76a7d"
         ]
+      },
+      {
+        "id": "author:3235761a2ebcb3f0",
+        "name": "Kai Ruan",
+        "aliases": [
+          "Kai Ruan"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:4c872fd8b72cfda9",
@@ -49785,6 +49821,15 @@
         "institutionIds": [
           "institution:ed72534d79b73fac"
         ]
+      },
+      {
+        "id": "author:d6ac4331af232f6d",
+        "name": "Omran Ayoub",
+        "aliases": [
+          "Omran Ayoub"
+        ],
+        "paperCount": 1,
+        "institutionIds": []
       },
       {
         "id": "author:9a147cb8e7119e75",
@@ -401519,6 +401564,273 @@
         },
         {
           "name": "Shuo Jiang",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.47064",
+      "title": "Discovering Efficient Formulas from Code World Models",
+      "abstract": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.",
+      "authors": [
+        "Kai Ruan",
+        "Hao Sun"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Kai Ruan",
+          "authorEntityId": "author:3235761a2ebcb3f0",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Kai Ruan",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Hao Sun",
+          "authorEntityId": "author:0a9d9c0e78a49539",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Hao Sun",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47064",
+      "pdfUrl": "https://arxiv.org/pdf/2612.47064",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.47064",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:fcc213adebefa42d",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Kai Ruan",
+        "Hao Sun"
+      ],
+      "authorEntityIds": [
+        "author:3235761a2ebcb3f0",
+        "author:0a9d9c0e78a49539"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Kai Ruan",
+          "affiliations": []
+        },
+        {
+          "name": "Hao Sun",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.46532",
+      "title": "Merging Optical Networking Specialist and Data-Driven Knowledge via Neuro-Symbolic AI",
+      "abstract": "Data-driven models can learn shortcuts that mislead decisions. We propose neuro-symbolic models merging monitoring data with specialist knowledge. In QoT estimation, ours matches test accuracy, cuts resource-assignment query errors 2.7x-6.9x, and improves modulation format decisions.",
+      "authors": [
+        "Carlos Natalino",
+        "Omran Ayoub"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Carlos Natalino",
+          "authorEntityId": "author:b61f575b866166ed",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Carlos Natalino",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Omran Ayoub",
+          "authorEntityId": "author:d6ac4331af232f6d",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Omran Ayoub",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.NI",
+        "cs.SC"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46532",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46532",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.46532",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:84fca70261ccbc8c",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Carlos Natalino",
+        "Omran Ayoub"
+      ],
+      "authorEntityIds": [
+        "author:b61f575b866166ed",
+        "author:d6ac4331af232f6d"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Carlos Natalino",
+          "affiliations": []
+        },
+        {
+          "name": "Omran Ayoub",
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "2612.45919",
+      "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "abstract": "The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria. Because revised stages cannot be derived from earlier stages by a fixed mapping, existing cohorts must be restaged case by case, and automated restaging is clinically useful only if accurate, adaptable to guideline revisions, and verifiable by clinicians. We present EndoRetoMaton(ERM), to our knowledge the first neuro-symbolic approach to endometrial cancer staging, within a pipeline that assigns FIGO 2023 stages to unstructured pathology reports. A vLM transcribes scanned reports and a locally deployed LLM extracts the staging-relevant findings and classifies the extent of disease, which determines the guideline prompt and the knowledge base(KB). ERM assigns stage by coupling the LLM with a retrieval automaton constructed over a KB of FIGO 2023 staging cases and interpolates the retrieved next-token distribution with that of the LLM at every decoding step. Staging knowledge is held outside the model parameters, where it can be revised without retraining and each token traced to its supporting KB entries. We show analytically that interpolation is a bounded and selective correction of the LLM: with interpolation weight λ, retrieval can change a decoding decision only if the margin of the LLM is below λ/(1 - λ), and when the retrieved entries encode valid stages, it does not increase the probability of a label outside the guideline. On 95 held-out TCGA reports annotated by gynecologic oncologists, the full system attains a substage accuracy of 92.63%, versus 56.84% without guidelines and 90.53% with guidelines but no retrieval. Error analysis traces residual errors to hierarchical staging criteria, weak stage boundaries, missing findings in legacy reports, and reference-label variability.",
+      "authors": [
+        "Rushitha Santhoshi Mamidala",
+        "Adrian Kohut",
+        "John Michael Templeton",
+        "Ankur Mali"
+      ],
+      "authorAffiliations": [
+        {
+          "name": "Rushitha Santhoshi Mamidala",
+          "authorEntityId": "author:e3ab7b04cd0db73b",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Rushitha Santhoshi Mamidala",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Adrian Kohut",
+          "authorEntityId": "author:0dcdf282e4b9f175",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Adrian Kohut",
+          "rawAffiliations": []
+        },
+        {
+          "name": "John Michael Templeton",
+          "authorEntityId": "author:2b160e9f5cc7e000",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "John Michael Templeton",
+          "rawAffiliations": []
+        },
+        {
+          "name": "Ankur Mali",
+          "authorEntityId": "author:074986bfef222d41",
+          "affiliations": [],
+          "affiliationEntityIds": [],
+          "rawName": "Ankur Mali",
+          "rawAffiliations": []
+        }
+      ],
+      "authorIds": [],
+      "affiliations": [],
+      "keywords": [
+        "neuro-symbolic"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "venue": "arXiv",
+      "conference": "",
+      "year": 2026,
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.45919",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45919",
+      "doi": "",
+      "doiUrl": "",
+      "arxivId": "2612.45919",
+      "primaryArea": "",
+      "paperType": "",
+      "tldr": "",
+      "award": "",
+      "sourceType": "arxiv",
+      "sourceIds": [
+        "arxiv-keywords"
+      ],
+      "resolutionStatus": "source-pdf",
+      "resolutionMethod": "",
+      "resolvedArxivUrl": "",
+      "metadataComplete": false,
+      "extractionStatus": "not-extracted",
+      "entityId": "paper:49ab3102101f1b9e",
+      "rawAffiliations": [],
+      "affiliationEntityIds": [],
+      "rawAuthors": [
+        "Rushitha Santhoshi Mamidala",
+        "Adrian Kohut",
+        "John Michael Templeton",
+        "Ankur Mali"
+      ],
+      "authorEntityIds": [
+        "author:e3ab7b04cd0db73b",
+        "author:0dcdf282e4b9f175",
+        "author:2b160e9f5cc7e000",
+        "author:074986bfef222d41"
+      ],
+      "rawAuthorAffiliations": [
+        {
+          "name": "Rushitha Santhoshi Mamidala",
+          "affiliations": []
+        },
+        {
+          "name": "Adrian Kohut",
+          "affiliations": []
+        },
+        {
+          "name": "John Michael Templeton",
+          "affiliations": []
+        },
+        {
+          "name": "Ankur Mali",
           "affiliations": []
         }
       ]
