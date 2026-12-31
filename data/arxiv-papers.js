@@ -2,8 +2,8 @@
 globalThis.ARXIV_PAPERS_META = {
   "source": "arXiv",
   "sourceUrl": "https://arxiv.org/",
-  "generatedAt": "2026-12-30T23:30:37.579Z",
-  "cursorAt": "2026-12-30T23:30:37.579Z",
+  "generatedAt": "2026-12-31T20:22:01.059Z",
+  "cursorAt": "2026-12-31T20:22:01.059Z",
   "refreshMode": "incremental",
   "lastFullRefreshAt": "2026-12-27T18:19:42.562Z",
   "keywords": [
@@ -15,11 +15,57 @@ globalThis.ARXIV_PAPERS_META = {
     "NeSy"
   ],
   "inclusion": "Title or abstract contains at least one keyword.",
-  "previousSnapshotAt": "2026-12-29T20:35:09.734Z",
-  "windowStart": "2026-12-22T20:35:09.734Z",
+  "previousSnapshotAt": "2026-12-30T23:30:37.579Z",
+  "windowStart": "2026-12-23T23:30:37.579Z",
   "lookbackDays": 7
 };
 globalThis.ARXIV_PAPERS = [
+  {
+    "id": "2612.45919",
+    "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+    "abstract": "The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria. Because revised stages cannot be derived from earlier stages by a fixed mapping, existing cohorts must be restaged case by case, and automated restaging is clinically useful only if accurate, adaptable to guideline revisions, and verifiable by clinicians. We present EndoRetoMaton(ERM), to our knowledge the first neuro-symbolic approach to endometrial cancer staging, within a pipeline that assigns FIGO 2023 stages to unstructured pathology reports. A vLM transcribes scanned reports and a locally deployed LLM extracts the staging-relevant findings and classifies the extent of disease, which determines the guideline prompt and the knowledge base(KB). ERM assigns stage by coupling the LLM with a retrieval automaton constructed over a KB of FIGO 2023 staging cases and interpolates the retrieved next-token distribution with that of the LLM at every decoding step. Staging knowledge is held outside the model parameters, where it can be revised without retraining and each token traced to its supporting KB entries. We show analytically that interpolation is a bounded and selective correction of the LLM: with interpolation weight λ, retrieval can change a decoding decision only if the margin of the LLM is below λ/(1 - λ), and when the retrieved entries encode valid stages, it does not increase the probability of a label outside the guideline. On 95 held-out TCGA reports annotated by gynecologic oncologists, the full system attains a substage accuracy of 92.63%, versus 56.84% without guidelines and 90.53% with guidelines but no retrieval. Error analysis traces residual errors to hierarchical staging criteria, weak stage boundaries, missing findings in legacy reports, and reference-label variability.",
+    "authors": [
+      "Rushitha Santhoshi Mamidala",
+      "Adrian Kohut",
+      "John Michael Templeton",
+      "Ankur Mali"
+    ],
+    "authorAffiliations": [
+      {
+        "name": "Rushitha Santhoshi Mamidala",
+        "affiliations": []
+      },
+      {
+        "name": "Adrian Kohut",
+        "affiliations": []
+      },
+      {
+        "name": "John Michael Templeton",
+        "affiliations": []
+      },
+      {
+        "name": "Ankur Mali",
+        "affiliations": []
+      }
+    ],
+    "affiliations": [],
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "categories": [
+      "cs.AI"
+    ],
+    "primaryCategory": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.45919",
+    "pdfUrl": "https://arxiv.org/pdf/2612.45919",
+    "matches": {
+      "title": [
+        "neuro-symbolic"
+      ],
+      "abstract": [
+        "neuro-symbolic"
+      ]
+    }
+  },
   {
     "id": "2612.47064",
     "title": "Discovering Efficient Formulas from Code World Models",
@@ -84,52 +130,6 @@ globalThis.ARXIV_PAPERS = [
     "primaryCategory": "cs.AI",
     "url": "https://arxiv.org/abs/2612.46532",
     "pdfUrl": "https://arxiv.org/pdf/2612.46532",
-    "matches": {
-      "title": [
-        "neuro-symbolic"
-      ],
-      "abstract": [
-        "neuro-symbolic"
-      ]
-    }
-  },
-  {
-    "id": "2612.45919",
-    "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
-    "abstract": "The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria. Because revised stages cannot be derived from earlier stages by a fixed mapping, existing cohorts must be restaged case by case, and automated restaging is clinically useful only if accurate, adaptable to guideline revisions, and verifiable by clinicians. We present EndoRetoMaton(ERM), to our knowledge the first neuro-symbolic approach to endometrial cancer staging, within a pipeline that assigns FIGO 2023 stages to unstructured pathology reports. A vLM transcribes scanned reports and a locally deployed LLM extracts the staging-relevant findings and classifies the extent of disease, which determines the guideline prompt and the knowledge base(KB). ERM assigns stage by coupling the LLM with a retrieval automaton constructed over a KB of FIGO 2023 staging cases and interpolates the retrieved next-token distribution with that of the LLM at every decoding step. Staging knowledge is held outside the model parameters, where it can be revised without retraining and each token traced to its supporting KB entries. We show analytically that interpolation is a bounded and selective correction of the LLM: with interpolation weight λ, retrieval can change a decoding decision only if the margin of the LLM is below λ/(1 - λ), and when the retrieved entries encode valid stages, it does not increase the probability of a label outside the guideline. On 95 held-out TCGA reports annotated by gynecologic oncologists, the full system attains a substage accuracy of 92.63%, versus 56.84% without guidelines and 90.53% with guidelines but no retrieval. Error analysis traces residual errors to hierarchical staging criteria, weak stage boundaries, missing findings in legacy reports, and reference-label variability.",
-    "authors": [
-      "Rushitha Santhoshi Mamidala",
-      "Adrian Kohut",
-      "John Michael Templeton",
-      "Ankur Mali"
-    ],
-    "authorAffiliations": [
-      {
-        "name": "Rushitha Santhoshi Mamidala",
-        "affiliations": []
-      },
-      {
-        "name": "Adrian Kohut",
-        "affiliations": []
-      },
-      {
-        "name": "John Michael Templeton",
-        "affiliations": []
-      },
-      {
-        "name": "Ankur Mali",
-        "affiliations": []
-      }
-    ],
-    "affiliations": [],
-    "published": "2026-12-29",
-    "updated": "2026-12-29",
-    "categories": [
-      "cs.AI"
-    ],
-    "primaryCategory": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.45919",
-    "pdfUrl": "https://arxiv.org/pdf/2612.45919",
     "matches": {
       "title": [
         "neuro-symbolic"
